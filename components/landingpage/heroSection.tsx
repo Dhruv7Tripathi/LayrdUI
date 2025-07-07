@@ -1,234 +1,147 @@
 "use client"
-
-import { CardHoverEffectDemo } from "../ui/card"
-import Image from "next/image"
-import Footer from "./footer"
+import * as React from "react"
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
 import Navbar from "./navbar"
-import Link from "next/link"
-import { motion } from "framer-motion"
 
-const HeroSection = () => {
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 0.1,
-      },
-    },
-  }
+export const HeroSection = () => {
+    return (
+        <div>
+            <Navbar />
+            <main>
+                <div
+                    aria-hidden
+                    className="z-[2] absolute inset-0 pointer-events-none isolate opacity-50 contain-strict hidden lg:block">
+                    <div className="w-[35rem] h-[80rem] -translate-y-87.5 absolute left-0 top-0 -rotate-45 rounded-full bg-[radial-gradient(68.54%_68.72%_at_55.02%_31.46%,hsla(0,0%,85%,.08)_0,hsla(0,0%,55%,.02)_50%,hsla(0,0%,45%,0)_80%)]" />
+                    <div className="h-[80rem] absolute left-0 top-0 w-56 -rotate-45 rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.06)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)] [translate:5%_-50%]" />
+                    <div className="h-[80rem] -translate-y-87.5 absolute left-0 top-0 w-56 -rotate-45 bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.04)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)]" />
+                </div>
 
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-      },
-    },
-  }
+                <section className="overflow-hidden min-h-screen bg-white dark:bg-transparent">
+                    <div className="relative mx-auto max-w-5xl px-6 py-28 lg:py-24">
+                        <div className="relative z-10 mx-auto max-w-2xl text-center">
+                            <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl">Ship faster with Stunning UI Blocks</h1>
+                            <p className="mx-auto my-8 max-w-2xl text-xl">Many Components and Templates in Typescript,TailwindCSS and FramerMotion which helps to reduce Many hours.</p>
 
-  const imageVariants = {
-    hidden: { opacity: 0, scale: 0.8, x: 50 },
-    visible: {
-      opacity: 1,
-      scale: 1,
-      x: 0,
-      transition: {
-        duration: 0.8,
-      },
-    },
-  }
+                            <Button
+                                asChild
+                                size="lg">
+                                <Link href="#">
+                                    <span className="btn-label">Start Building</span>
+                                </Link>
+                            </Button>
+                        </div>
+                    </div>
 
-  const sectionVariants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.8,
-      },
-    },
-  }
-
-  const ctaVariants = {
-    hidden: { opacity: 0, scale: 0.9 },
-    visible: {
-      opacity: 1,
-      scale: 1,
-      transition: {
-        duration: 0.6,
-      },
-    },
-  }
-
-  return (
-    <div className="bg-white dark:bg-black">
-      <Navbar />
-      <div className="min-h-screen bg-white dark:bg-black" style={{ marginLeft: "350px", marginRight: "350px" }}>
-        <motion.section
-          className="flex items-center justify-center text-black dark:text-white px-6 py-12"
-          initial="hidden"
-          animate="visible"
-          variants={containerVariants}
-        >
-          <div className="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-            <motion.div className="space-y-6 mt-12" variants={containerVariants}>
-              <motion.h1
-                className="text-4xl md:text-5xl sm:text-3xl lg:text-6xl font-bold leading-tight"
-                variants={itemVariants}
-                whileHover={{
-                  scale: 1.05,
-                  transition: { duration: 0.2 },
-                }}
-              >
-                Phoenix
-              </motion.h1>
-              <motion.h2
-                className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 leading-relaxed"
-                variants={itemVariants}
-              >
-                Full Stack Developer passionate about building scalable web applications and delightful user
-                experiences.
-              </motion.h2>
-              <motion.p
-                className="text-lg text-gray-700 dark:text-gray-400 leading-relaxed max-w-lg"
-                variants={itemVariants}
-              >
-                Hi, I&apos;m Phoenix! I love turning ideas into reality with code. Whether it&apos;s crafting robust backends or
-                sleek frontends, I enjoy solving problems and learning new technologies. Let&apos;s build something amazing
-                together!
-              </motion.p>
-            </motion.div>
-            <motion.div
-              className="flex justify-center md:justify-end"
-              variants={imageVariants}
-              whileHover={{
-                scale: 1.05,
-                rotate: 2,
-                transition: { duration: 0.3 },
-              }}
-            >
-              <Image
-                src="/phoenix2.jpg"
-                alt="Phoenix"
-                width={300}
-                height={300}
-                className="rounded-2xl shadow-2xl object-cover"
-              />
-            </motion.div>
-          </div>
-        </motion.section>
-
-        <motion.section
-          className="px-6 py-12"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.3 }}
-          variants={sectionVariants}
-        >
-          <div className="max-w-6xl mx-auto">
-            <div className="mb-12">
-              <motion.h2
-                className="text-3xl md:text-4xl font-bold text-black dark:text-white leading-tight"
-                variants={itemVariants}
-              >
-                Check Out My Latest Work
-              </motion.h2>
-              <motion.div className="w-full" variants={itemVariants} transition={{ delay: 0.2 }}>
-                <CardHoverEffectDemo />
-              </motion.div>
-            </div>
-          </div>
-        </motion.section>
-
-        <motion.section
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.5 }}
-          variants={ctaVariants}
-        >
-          <motion.div
-            className="max-w-6xl mb-6 bg-zinc-300 dark:bg-zinc-900 text-black dark:text-white rounded-xl shadow-lg py-8 text-center"
-            whileHover={{
-              scale: 1.02,
-              boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
-              transition: { duration: 0.3 },
-            }}
-          >
-            <motion.h1
-              className="text-2xl md:text-3xl font-bold leading-tight"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
-              Let&apos;s create Something meaningful-work that stand out
-            </motion.h1>
-            <motion.p
-              className="text-gray-400 mt-2 text-sm md:text-base"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-            >
-              Freelance, full-time, or just vibing with an idea - I&apos;m all ears.
-            </motion.p>
-            <motion.div
-              className="mt-4 text-sm md:text-base text-gray-300 flex justify-center items-center gap-2"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-            >
-              <motion.span
-                animate={{
-                  x: [0, 5, 0],
-                  transition: {
-                    duration: 2,
-                    repeat: Number.POSITIVE_INFINITY,
-                    ease: "easeInOut",
-                  },
-                }}
-              >
-                👉
-              </motion.span>
-              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Link
-                  href={"mailto:youremail.com"}
-                  className="hover:underline underline-offset-4 text-white font-medium"
-                >
-                  Email me
-                </Link>
-              </motion.div>
-              <span>or</span>
-              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                <Link
-                  href="https://twitter.com/dhruvtripathi77"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline underline-offset-4 text-white font-medium"
-                >
-                  Connect on Twitter
-                </Link>
-              </motion.div>
-            </motion.div>
-          </motion.div>
-        </motion.section>
-
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
-          <Footer />
-        </motion.div>
-      </div>
-    </div>
-  )
+                    {/* <div className="mx-auto -mt-16 max-w-7xl [mask-image:linear-gradient(to_bottom,black_50%,transparent_100%)]">
+                        <div className="[perspective:1200px] [mask-image:linear-gradient(to_right,black_50%,transparent_100%)] -mr-16 pl-16 lg:-mr-56 lg:pl-56">
+                            <div className="[transform:rotateX(20deg);]">
+                                <div className="lg:h-[44rem] relative skew-x-[.36rad]">
+                                    <img
+                                        className="rounded-[--radius] z-[2] relative border dark:hidden"
+                                        src="https://tailark.com/_next/image?url=%2Fcard.png&w=3840&q=75"
+                                        alt="Tailark hero section"
+                                        width={2880}
+                                        height={2074}
+                                    />
+                                    <img
+                                        className="rounded-[--radius] z-[2] relative hidden border dark:block"
+                                        src="https://tailark.com/_next/image?url=%2Fdark-card.webp&w=3840&q=75"
+                                        alt="Tailark hero section"
+                                        width={2880}
+                                        height={2074}
+                                    />
+                                </div>
+                            </div>
+                        </div>
+                    </div> */}
+                </section>
+                <section className="bg-background relative z-10 py-16">
+                    <div className="m-auto max-w-5xl px-6">
+                        <h2 className="text-center text-lg font-medium">Your favorite companies are our partners.</h2>
+                        <div className="mx-auto mt-20 flex max-w-4xl flex-wrap items-center justify-center gap-x-12 gap-y-8 sm:gap-x-16 sm:gap-y-12">
+                            <img
+                                className="h-5 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/nvidia.svg"
+                                alt="Nvidia Logo"
+                                height="20"
+                                width="auto"
+                            />
+                            <img
+                                className="h-4 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/column.svg"
+                                alt="Column Logo"
+                                height="16"
+                                width="auto"
+                            />
+                            <img
+                                className="h-4 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/github.svg"
+                                alt="GitHub Logo"
+                                height="16"
+                                width="auto"
+                            />
+                            <img
+                                className="h-5 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/nike.svg"
+                                alt="Nike Logo"
+                                height="20"
+                                width="auto"
+                            />
+                            <img
+                                className="h-4 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/laravel.svg"
+                                alt="Laravel Logo"
+                                height="16"
+                                width="auto"
+                            />
+                            <img
+                                className="h-7 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/lilly.svg"
+                                alt="Lilly Logo"
+                                height="28"
+                                width="auto"
+                            />
+                            <img
+                                className="h-5 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/lemonsqueezy.svg"
+                                alt="Lemon Squeezy Logo"
+                                height="20"
+                                width="auto"
+                            />
+                            <img
+                                className="h-6 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/openai.svg"
+                                alt="OpenAI Logo"
+                                height="24"
+                                width="auto"
+                            />
+                            <img
+                                className="h-4 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/tailwindcss.svg"
+                                alt="Tailwind CSS Logo"
+                                height="16"
+                                width="auto"
+                            />
+                            <img
+                                className="h-5 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/vercel.svg"
+                                alt="Vercel Logo"
+                                height="20"
+                                width="auto"
+                            />
+                            <img
+                                className="h-5 w-fit dark:invert"
+                                src="https://html.tailus.io/blocks/customers/zapier.svg"
+                                alt="Zapier Logo"
+                                height="20"
+                                width="auto"
+                            />
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    )
 }
 
-export default HeroSection

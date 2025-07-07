@@ -8,25 +8,18 @@ import { Menu, X } from 'lucide-react';
 import { Button } from '../ui/button';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
+import { Themetoggle } from '../ui/themetoggle';
 
 const menuItems = [
   { name: 'Home', href: '/' },
-  { name: 'Posts', href: '/allpost' },
-  { name: 'write', href: '/write' },
+  { name: 'Templates', href: '/Templates' },
+  { name: 'Pricing', href: '/pricing' },
 ]
 
 const Navbar = () => {
   const { data: session } = useSession();
   const [menuState, setMenuState] = React.useState(false)
-  const [isScrolled, setIsScrolled] = React.useState(false)
-
-  // React.useEffect(() => {
-  //   const handleScroll = () => {
-  //     setIsScrolled(window.scrollY > 50)
-  //   }
-  //   window.addEventListener('scroll', handleScroll)
-  //   return () => window.removeEventListener('scroll', handleScroll)
-  // }, [])
+  const [isScrolled,] = React.useState(false)
   return (
     <header>
       <nav
@@ -58,7 +51,7 @@ const Navbar = () => {
                   <li key={index}>
                     <Link
                       href={item.href}
-                      className="text-black text-2xl dark:text-white hover:text-accent-foreground duration-150">
+                      className="text-black text-xl dark:text-white hover:text-accent-foreground duration-150">
                       <span>{item.name}</span>
                     </Link>
                   </li>
@@ -81,6 +74,7 @@ const Navbar = () => {
                 </ul>
               </div>
               <div className="flex w-full flex-col space-y-3 sm:flex-row sm:gap-3 sm:space-y-0 md:w-fit">
+                <Themetoggle />
                 <Button
                   asChild
                   variant="outline"

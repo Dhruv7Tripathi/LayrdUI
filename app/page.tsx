@@ -1,5 +1,5 @@
 // import HeroSection from "@/components/landingpage/heroSection";
-import { HeroSection } from '@/components/hero-section-9';
+import { HeroSection } from '@/components/landingpage/heroSection';
 export default function Home() {
   return (
     <>

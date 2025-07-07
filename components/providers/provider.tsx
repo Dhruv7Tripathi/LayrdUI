@@ -7,11 +7,8 @@ type Props = {
 
 const Provider = ({ children }: Props) => {
   return (
-
     <SessionProvider>
-
       {children}
-
     </SessionProvider>
   );
 };
