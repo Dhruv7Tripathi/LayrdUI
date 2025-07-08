@@ -3,6 +3,8 @@ import * as React from "react"
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import Navbar from "./navbar"
+import { Cover } from "../ui/cover"
+import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react";
 
 export const HeroSection = () => {
     return (
@@ -17,44 +19,43 @@ export const HeroSection = () => {
                     <div className="h-[80rem] -translate-y-87.5 absolute left-0 top-0 w-56 -rotate-45 bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.04)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)]" />
                 </div>
 
-                <section className="overflow-hidden min-h-screen bg-white dark:bg-transparent">
-                    <div className="relative mx-auto max-w-5xl px-6 py-28 lg:py-24">
-                        <div className="relative z-10 mx-auto max-w-2xl text-center">
-                            <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl">Ship faster with Stunning UI Blocks</h1>
+                <section className="overflow-hidden lg:min-h-screen bg-white dark:bg-transparent">
+                    <div className="relative mx-auto mt-18 px-6 py-28 lg:py-28">
+                        <div className=" z-10 mx-auto max-w-4xl text-center">
+                            <h1 className="text-4xl font-semibold md:text-5xl lg:text-7xl">Ship
+                                <Cover> Faster
+                                </Cover>
+                                <br />
+                                with Stunning UI Blocks</h1>
                             <p className="mx-auto my-8 max-w-2xl text-xl">Many Components and Templates in Typescript,TailwindCSS and FramerMotion which helps to reduce Many hours.</p>
-
-                            <Button
-                                asChild
-                                size="lg">
-                                <Link href="#">
-                                    <span className="btn-label">Start Building</span>
-                                </Link>
-                            </Button>
+                            <div className="flex items-center justify-center gap-4">
+                                <Button
+                                    asChild
+                                    size="lg">
+                                    <Link href="#">
+                                        <span className="btn-label">Start Building</span>
+                                    </Link>
+                                </Button>
+                                <Button
+                                    asChild
+                                    size="lg">
+                                    <Link href="#">
+                                        <span className="btn-label">Browse Docs</span>
+                                    </Link>
+                                </Button>
+                            </div>
                         </div>
-                    </div>
-
-                    {/* <div className="mx-auto -mt-16 max-w-7xl [mask-image:linear-gradient(to_bottom,black_50%,transparent_100%)]">
-                        <div className="[perspective:1200px] [mask-image:linear-gradient(to_right,black_50%,transparent_100%)] -mr-16 pl-16 lg:-mr-56 lg:pl-56">
-                            <div className="[transform:rotateX(20deg);]">
-                                <div className="lg:h-[44rem] relative skew-x-[.36rad]">
-                                    <img
-                                        className="rounded-[--radius] z-[2] relative border dark:hidden"
-                                        src="https://tailark.com/_next/image?url=%2Fcard.png&w=3840&q=75"
-                                        alt="Tailark hero section"
-                                        width={2880}
-                                        height={2074}
-                                    />
-                                    <img
-                                        className="rounded-[--radius] z-[2] relative hidden border dark:block"
-                                        src="https://tailark.com/_next/image?url=%2Fdark-card.webp&w=3840&q=75"
-                                        alt="Tailark hero section"
-                                        width={2880}
-                                        height={2074}
-                                    />
+                        <div className="relative mx-auto mt-10 max-w-4xl">
+                            <div className="flex flex-col items-center justify-center gap-8 lg:flex-row">
+                                <div className="flex items-center justify-center gap-4">
+                                    <IconBrandNextjs size={38} />
+                                    <IconBrandReact size={38} />
+                                    <IconBrandTypescript size={38} />
+                                    <IconBrandTailwind size={38} />
                                 </div>
                             </div>
                         </div>
-                    </div> */}
+                    </div>
                 </section>
                 <section className="bg-background relative z-10 py-16">
                     <div className="m-auto max-w-5xl px-6">
