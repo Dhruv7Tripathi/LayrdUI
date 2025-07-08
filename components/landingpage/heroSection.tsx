@@ -1,148 +1,131 @@
 "use client"
-import * as React from "react"
-import Link from 'next/link'
-import { Button } from '@/components/ui/button'
+import Link from "next/link"
+import { Button } from "@/components/ui/button"
 import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
-import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react";
+import { Footer } from "./footer"
+import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react"
+import { motion } from "framer-motion"
 
 export const HeroSection = () => {
     return (
-        <div>
+        <div className="relative min-h-screen">
             <Navbar />
-            <main>
-                <div
-                    aria-hidden
-                    className="z-[2] absolute inset-0 pointer-events-none isolate opacity-50 contain-strict hidden lg:block">
-                    <div className="w-[35rem] h-[80rem] -translate-y-87.5 absolute left-0 top-0 -rotate-45 rounded-full bg-[radial-gradient(68.54%_68.72%_at_55.02%_31.46%,hsla(0,0%,85%,.08)_0,hsla(0,0%,55%,.02)_50%,hsla(0,0%,45%,0)_80%)]" />
-                    <div className="h-[80rem] absolute left-0 top-0 w-56 -rotate-45 rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.06)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)] [translate:5%_-50%]" />
-                    <div className="h-[80rem] -translate-y-87.5 absolute left-0 top-0 w-56 -rotate-45 bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.04)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)]" />
-                </div>
 
-                <section className="overflow-hidden lg:min-h-screen bg-white dark:bg-transparent">
-                    <div className="relative mx-auto mt-18 px-6 py-28 lg:py-28">
-                        <div className=" z-10 mx-auto max-w-4xl text-center">
-                            <h1 className="text-4xl font-semibold md:text-5xl lg:text-7xl">Ship
-                                <Cover> Faster
-                                </Cover>
-                                <br />
-                                with Stunning UI Blocks</h1>
-                            <p className="mx-auto my-8 max-w-2xl text-xl">Many Components and Templates in Typescript,TailwindCSS and FramerMotion which helps to reduce Many hours.</p>
-                            <div className="flex items-center justify-center gap-4">
-                                <Button
-                                    asChild
-                                    size="lg">
-                                    <Link href="#">
-                                        <span className="btn-label">Start Building</span>
-                                    </Link>
+            <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 1.5, ease: "easeOut" }}
+                    className="absolute -top-40 -left-40 w-80 h-80 bg-gradient-radial from-gray-200/20 via-gray-100/10 to-transparent rounded-full blur-3xl"
+                />
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 1.5, delay: 0.3, ease: "easeOut" }}
+                    className="absolute top-20 -right-40 w-96 h-96 bg-gradient-radial from-blue-200/15 via-blue-100/5 to-transparent rounded-full blur-3xl"
+                />
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 1.5, delay: 0.6, ease: "easeOut" }}
+                    className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-gradient-radial from-purple-200/10 via-purple-100/5 to-transparent rounded-full blur-3xl"
+                />
+            </div>
+
+            <main className="relative z-10">
+                <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
+                    <div className="mx-auto max-w-6xl text-center">
+                        <motion.h1
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+                            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight"
+                        >
+                            Ship <Cover>Faster</Cover>
+                            <br />
+                            with Stunning UI Blocks
+                        </motion.h1>
+
+                        <motion.p
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
+                            className="mx-auto mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg md:text-xl text-muted-foreground lg:mt-8 px-4"
+                        >
+                            Many Components and Templates in TypeScript, TailwindCSS and Framer Motion which helps to reduce many
+                            hours of development time.
+                        </motion.p>
+
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.6, delay: 0.7, ease: "easeOut" }}
+                            className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 sm:justify-center lg:mt-12 px-4"
+                        >
+                            <motion.div
+                                whileHover={{ scale: 1.05, y: -2 }}
+                                whileTap={{ scale: 0.95 }}
+                                transition={{ type: "spring", stiffness: 400, damping: 17 }}
+                            >
+                                <Button asChild size="lg" className="text-base w-full sm:w-auto">
+                                    <Link href="#">Start Building</Link>
                                 </Button>
-                                <Button
-                                    asChild
-                                    size="lg">
-                                    <Link href="#">
-                                        <span className="btn-label">Browse Docs</span>
-                                    </Link>
+                            </motion.div>
+                            <motion.div
+                                whileHover={{ scale: 1.05, y: -2 }}
+                                whileTap={{ scale: 0.95 }}
+                                transition={{ type: "spring", stiffness: 400, damping: 17 }}
+                            >
+                                <Button asChild variant="outline" size="lg" className="text-base bg-transparent w-full sm:w-auto">
+                                    <Link href="#">Browse Docs</Link>
                                 </Button>
+                            </motion.div>
+                        </motion.div>
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.8, delay: 0.9, ease: "easeOut" }}
+                            className="mt-12 sm:mt-16 lg:mt-20"
+                        >
+                            <motion.p
+                                initial={{ opacity: 0 }}
+                                animate={{ opacity: 1 }}
+                                transition={{ duration: 0.6, delay: 1.1 }}
+                                className="text-xs sm:text-sm font-medium text-muted-foreground mb-4 sm:mb-6"
+                            >
+                                Built with modern technologies
+                            </motion.p>
+                            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
+                                {[
+                                    { icon: IconBrandNextjs, name: "Next.js" },
+                                    { icon: IconBrandReact, name: "React" },
+                                    { icon: IconBrandTypescript, name: "TypeScript" },
+                                    { icon: IconBrandTailwind, name: "Tailwind" },
+                                ].map((tech, index) => (
+                                    <motion.div
+                                        key={tech.name}
+                                        initial={{ opacity: 0, y: 20 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        transition={{ duration: 0.5, delay: 1.2 + index * 0.1 }}
+                                        whileHover={{
+                                            scale: 1.1,
+                                            y: -5,
+                                            transition: { type: "spring", stiffness: 400, damping: 10 },
+                                        }}
+                                        className="flex flex-col sm:flex-row items-center gap-1 sm:gap-2 cursor-pointer"
+                                    >
+                                        <tech.icon size={28} />
+                                        <span className="text-xs sm:text-sm font-medium">{tech.name}</span>
+                                    </motion.div>
+                                ))}
                             </div>
-                        </div>
-                        <div className="relative mx-auto mt-10 max-w-4xl">
-                            <div className="flex flex-col items-center justify-center gap-8 lg:flex-row">
-                                <div className="flex items-center justify-center gap-4">
-                                    <IconBrandNextjs size={38} />
-                                    <IconBrandReact size={38} />
-                                    <IconBrandTypescript size={38} />
-                                    <IconBrandTailwind size={38} />
-                                </div>
-                            </div>
-                        </div>
+                        </motion.div>
                     </div>
                 </section>
-                <section className="bg-background relative z-10 py-16">
-                    <div className="m-auto max-w-5xl px-6">
-                        <h2 className="text-center text-lg font-medium">Your favorite companies are our partners.</h2>
-                        <div className="mx-auto mt-20 flex max-w-4xl flex-wrap items-center justify-center gap-x-12 gap-y-8 sm:gap-x-16 sm:gap-y-12">
-                            <img
-                                className="h-5 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/nvidia.svg"
-                                alt="Nvidia Logo"
-                                height="20"
-                                width="auto"
-                            />
-                            <img
-                                className="h-4 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/column.svg"
-                                alt="Column Logo"
-                                height="16"
-                                width="auto"
-                            />
-                            <img
-                                className="h-4 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/github.svg"
-                                alt="GitHub Logo"
-                                height="16"
-                                width="auto"
-                            />
-                            <img
-                                className="h-5 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/nike.svg"
-                                alt="Nike Logo"
-                                height="20"
-                                width="auto"
-                            />
-                            <img
-                                className="h-4 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/laravel.svg"
-                                alt="Laravel Logo"
-                                height="16"
-                                width="auto"
-                            />
-                            <img
-                                className="h-7 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/lilly.svg"
-                                alt="Lilly Logo"
-                                height="28"
-                                width="auto"
-                            />
-                            <img
-                                className="h-5 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/lemonsqueezy.svg"
-                                alt="Lemon Squeezy Logo"
-                                height="20"
-                                width="auto"
-                            />
-                            <img
-                                className="h-6 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/openai.svg"
-                                alt="OpenAI Logo"
-                                height="24"
-                                width="auto"
-                            />
-                            <img
-                                className="h-4 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/tailwindcss.svg"
-                                alt="Tailwind CSS Logo"
-                                height="16"
-                                width="auto"
-                            />
-                            <img
-                                className="h-5 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/vercel.svg"
-                                alt="Vercel Logo"
-                                height="20"
-                                width="auto"
-                            />
-                            <img
-                                className="h-5 w-fit dark:invert"
-                                src="https://html.tailus.io/blocks/customers/zapier.svg"
-                                alt="Zapier Logo"
-                                height="20"
-                                width="auto"
-                            />
-                        </div>
-                    </div>
-                </section>
+
+                <Footer />
             </main>
         </div>
     )
 }
-
