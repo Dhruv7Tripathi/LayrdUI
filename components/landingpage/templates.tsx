@@ -26,6 +26,10 @@ export default function Templates() {
               <Button asChild variant="outline" className="mt-4">
                 <Link href="https://portfolio-temp-seven-alpha.vercel.app/">Live Preview</Link>
               </Button>
+              <Button asChild variant="default" className="mt-4 ml-2">
+                <Link href={"/LayrdUI.zip"}>
+                  Download</Link>
+              </Button>
             </div>
             <div className="flex flex-wrap items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
               {[

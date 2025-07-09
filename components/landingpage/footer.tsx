@@ -184,7 +184,7 @@ import {
   IconBrandFacebook,
   IconBrandInstagram,
 } from "@tabler/icons-react"
-
+import Image from "next/image"
 const footerLinks = {
   pages: [
     { name: "All Components", href: "#" },
@@ -256,12 +256,23 @@ export const Footer = () => {
         >
           <motion.div variants={itemVariants} className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
-                <span className="text-white dark:text-black font-bold text-lg">U</span>
-              </div>
-              <span className="text-xl text-black dark:text-white font-bold">UIBlocks</span>
+              <Link
+                href="/"
+                aria-label="home"
+                className=" flex items-center space-x-2">
+                <Image
+                  src="/layrd.png"
+                  alt="Bloggify Logo"
+                  width={40}
+                  height={40}
+                  className="h-10 w-10 rounded-full object-cover lg:h-10 lg:w-10 md:h-10 md:w-10 sm:h-8 sm:w-8"
+                  priority
+                />
+                <span className='text-2xl font-bold'>LayrdUI</span>
+              </Link>
             </div>
-            <p className="text-gray-400 text-sm leading-relaxed">© copyright UIBlocks 2024. All rights reserved.</p>
+            <p className="text-gray-400 text-sm leading-relaxed"> Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship
+              faster with our production-ready blocks.</p>
           </motion.div>
 
           <motion.div variants={itemVariants} className="lg:col-span-1">

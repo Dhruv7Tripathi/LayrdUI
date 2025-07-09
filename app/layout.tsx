@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Layrd",
-  description: "Created for showcasing my work and skills",
+  title: "LayrdUI - Beautiful UI Components",
+  description: " Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship faster with our production-ready blocks.",
 };
 
 export default function RootLayout({
