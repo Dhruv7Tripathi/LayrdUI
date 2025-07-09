@@ -7,13 +7,11 @@ import { Footer } from "./footer"
 import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
 import Templates from "./templates"
-
+import { FAQSection } from "./faq"
 export const HeroSection = () => {
     return (
         <div className="relative min-h-screen">
             <Navbar />
-
-            {/* Background Gradients */}
             <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -45,7 +43,7 @@ export const HeroSection = () => {
                             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
                             className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight"
                         >
-                            Ship <Cover className="font-sans">Faster</Cover>
+                            Ship <Cover className="font-serif">Faster</Cover>
                             <br />
                             with Stunning UI Blocks
                         </motion.h1>
@@ -122,6 +120,7 @@ export const HeroSection = () => {
                 </section>
 
                 <Templates />
+                <FAQSection />
 
                 <Footer />
             </main>

@@ -9,6 +9,7 @@
 // import { cn } from '@/lib/utils';
 // import Image from 'next/image';
 // import { Themetoggle } from '../ui/themetoggle';
+// import { SiX } from "react-icons/si";
 
 // // const menuItems = [
 // //   { name: 'Home', href: '/' },
@@ -40,7 +41,7 @@
 //                   className="h-10 w-10 rounded-full object-cover lg:h-10 lg:w-10 md:h-10 md:w-10 sm:h-8 sm:w-8"
 //                   priority
 //                 />
-//                 <span className='text-2xl font-bold'>Layrd</span>
+//                 <span className='text-2xl font-bold'>LayrdUI</span>
 //               </Link>
 
 //               <button
@@ -82,6 +83,8 @@
 //               </div> */}
 //               <div className="flex w-full flex-col space-y-3 sm:flex-row sm:gap-3 sm:space-y-0 md:w-fit">
 //                 <Themetoggle />
+//                 <SiX size={18} className='mt-2' />
+
 //                 {/* <Button
 //                   asChild
 //                   variant="outline"
@@ -111,6 +114,8 @@ import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
+import { Themetoggle } from '../ui/themetoggle';
+import { SiX, SiGithub } from "react-icons/si";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -122,9 +127,12 @@ export default function Navbar() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       className="relative z-20  bg-background/80 backdrop-blur-sm"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-7xl">
         <div className="flex h-16 items-center justify-between">
-          <div>
+          <div className="flex items-center space-x-4">
+            <div className="bg-white w-10 h-10 backdrop-blur-md rounded-full flex items-center justify-center">
+              <span className="font-bold text-white dark:text-black text-xl">U</span>
+            </div>
             <Link href="/" className="text-xl font-bold">
               UIBlocks
             </Link>
@@ -149,12 +157,11 @@ export default function Navbar() {
             ))}
           </motion.div>
 
-          {/* Desktop CTA Buttons */}
           <div
 
             className="hidden md:flex items-center space-x-4"
           >
-            <div >
+            {/* <div >
               <Button variant="ghost" size="sm" asChild>
                 <Link href="#">Sign In</Link>
               </Button>
@@ -163,6 +170,11 @@ export default function Navbar() {
               <Button size="sm" asChild>
                 <Link href="#">Get Started</Link>
               </Button>
+            </div> */}
+            <div className="flex items-center gap-2 space-x-2">
+              <Themetoggle />
+              <SiX size={18} />
+              <SiGithub size={20} />
             </div>
           </div>
 
@@ -211,7 +223,7 @@ export default function Navbar() {
                 <div
                   className="pt-4 border-t space-y-2"
                 >
-                  <div >
+                  {/* <div >
                     <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
                       <Link href="#" onClick={() => setIsMenuOpen(false)}>
                         Sign In
@@ -224,6 +236,12 @@ export default function Navbar() {
                         Get Started
                       </Link>
                     </Button>
+                  </div> */}
+                  <div>
+                    <Themetoggle />
+                    <SiX size={18} />
+                    <SiGithub size={24} />
+
                   </div>
                 </div>
               </motion.div>
