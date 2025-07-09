@@ -16,30 +16,10 @@ import {
 export const Footer = () => {
   return (
     <footer className="bg-background border-t">
-      {/* Newsletter Section */}
-      {/* <div className="border-b">
-        <div className="mx-auto max-w-6xl px-6 py-12 lg:py-16">
-          <div className="text-center">
-            <h3 className="text-2xl font-bold mb-4">Stay Updated</h3>
-            <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Get the latest updates on new components, templates, and features delivered straight to your inbox.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
-              <Input type="email" placeholder="Enter your email" className="flex-1" />
-              <Button type="submit" className="sm:w-auto">
-                Subscribe
-              </Button>
-            </div>
-          </div>
-        </div>
-      </div> */}
-
-      {/* Main Footer Content */}
       <div className="mx-auto max-w-6xl px-6 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-          {/* Company Info */}
           <div className="lg:col-span-1">
-            <Link href="/" className="text-2xl font-bold mb-4 block">
+            <Link href="/" className="text-4xl font-bold mb-4 ">
               UIBlocks
             </Link>
             <p className="text-muted-foreground mb-6 text-sm leading-relaxed">
@@ -110,7 +90,6 @@ export const Footer = () => {
             </ul>
           </div>
 
-          {/* Resources Links */}
           <div>
             <h4 className="font-semibold mb-4">Resources</h4>
             <ul className="space-y-3 text-sm">
@@ -142,7 +121,6 @@ export const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Info */}
           <div>
             <h4 className="font-semibold mb-4">Contact</h4>
             <ul className="space-y-3 text-sm">
@@ -182,25 +160,13 @@ export const Footer = () => {
         </div>
       </div>
 
-      {/* Bottom Bar */}
       <div className="border-t">
-        <div className="mx-auto max-w-6xl px-6 py-6">
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-muted-foreground text-center sm:text-left">
-              © 2024 UIBlocks. All rights reserved.
-            </p>
-            <div className="flex flex-wrap justify-center sm:justify-end gap-6 text-sm">
-              <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                Privacy Policy
-              </Link>
-              <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                Terms of Service
-              </Link>
-              <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                Cookie Policy
-              </Link>
-            </div>
-          </div>
+        <div className="mx-auto max-w-6xl px-6 py-6 flex justify-center items-center">
+          <h1 className="flex items-center gap-2 text-center">
+            Made with
+            <span className="animate-pulse">❤️</span>
+            heart by Dhruv Tripathi
+          </h1>
         </div>
       </div>
     </footer>

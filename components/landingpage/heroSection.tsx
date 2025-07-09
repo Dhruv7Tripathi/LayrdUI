@@ -6,12 +6,14 @@ import { Cover } from "../ui/cover"
 import { Footer } from "./footer"
 import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
+import Templates from "./templates"
 
 export const HeroSection = () => {
     return (
         <div className="relative min-h-screen">
             <Navbar />
 
+            {/* Background Gradients */}
             <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -34,6 +36,7 @@ export const HeroSection = () => {
             </div>
 
             <main className="relative z-10">
+                {/* Hero Section */}
                 <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto max-w-6xl text-center">
                         <motion.h1
@@ -42,7 +45,7 @@ export const HeroSection = () => {
                             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
                             className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight"
                         >
-                            Ship <Cover>Faster</Cover>
+                            Ship <Cover className="font-sans">Faster</Cover>
                             <br />
                             with Stunning UI Blocks
                         </motion.h1>
@@ -82,20 +85,14 @@ export const HeroSection = () => {
                                 </Button>
                             </motion.div>
                         </motion.div>
+
+                        {/* Tech Stack Icons */}
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.9, ease: "easeOut" }}
                             className="mt-12 sm:mt-16 lg:mt-20"
                         >
-                            <motion.p
-                                initial={{ opacity: 0 }}
-                                animate={{ opacity: 1 }}
-                                transition={{ duration: 0.6, delay: 1.1 }}
-                                className="text-xs sm:text-sm font-medium text-muted-foreground mb-4 sm:mb-6"
-                            >
-                                Built with modern technologies
-                            </motion.p>
                             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
                                 {[
                                     { icon: IconBrandNextjs, name: "Next.js" },
@@ -123,6 +120,8 @@ export const HeroSection = () => {
                         </motion.div>
                     </div>
                 </section>
+
+                <Templates />
 
                 <Footer />
             </main>

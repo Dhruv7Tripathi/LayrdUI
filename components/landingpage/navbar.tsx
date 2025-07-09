@@ -124,15 +124,11 @@ export default function Navbar() {
     >
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex h-16 items-center justify-between">
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-          >
+          <div>
             <Link href="/" className="text-xl font-bold">
               UIBlocks
             </Link>
-          </motion.div>
+          </div>
 
           {/* Desktop Navigation */}
           <motion.div
@@ -142,55 +138,44 @@ export default function Navbar() {
             className="hidden md:flex items-center space-x-8"
           >
             {["Components", "Templates", "Docs", "Pricing"].map((item, index) => (
-              <motion.div
+              <div
                 key={item}
-                initial={{ opacity: 0, y: -10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.3, delay: 0.4 + index * 0.1 }}
-                whileHover={{ y: -2 }}
-                whileTap={{ y: 0 }}
+
               >
                 <Link href="#" className="text-sm font-medium hover:text-primary transition-colors">
                   {item}
                 </Link>
-              </motion.div>
+              </div>
             ))}
           </motion.div>
 
           {/* Desktop CTA Buttons */}
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 0.5 }}
+          <div
+
             className="hidden md:flex items-center space-x-4"
           >
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            <div >
               <Button variant="ghost" size="sm" asChild>
                 <Link href="#">Sign In</Link>
               </Button>
-            </motion.div>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            </div>
+            <div>
               <Button size="sm" asChild>
                 <Link href="#">Get Started</Link>
               </Button>
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
 
           {/* Mobile Menu Button */}
-          <motion.button
+          <button
             className="md:hidden p-2"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.3, delay: 0.6 }}
           >
-            <motion.div animate={{ rotate: isMenuOpen ? 180 : 0 }} transition={{ duration: 0.3 }}>
+            <div >
               {isMenuOpen ? <IconX size={24} /> : <IconMenu2 size={24} />}
-            </motion.div>
-          </motion.button>
+            </div>
+          </button>
         </div>
 
         {/* Mobile Navigation */}
@@ -211,12 +196,8 @@ export default function Navbar() {
                 className="px-2 py-4 space-y-2"
               >
                 {["Components", "Templates", "Docs", "Pricing"].map((item, index) => (
-                  <motion.div
+                  <div
                     key={item}
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 0.3, delay: 0.1 + index * 0.1 }}
-                    whileHover={{ x: 4 }}
                   >
                     <Link
                       href="#"
@@ -225,29 +206,26 @@ export default function Navbar() {
                     >
                       {item}
                     </Link>
-                  </motion.div>
+                  </div>
                 ))}
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.3, delay: 0.5 }}
+                <div
                   className="pt-4 border-t space-y-2"
                 >
-                  <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
+                  <div >
                     <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
                       <Link href="#" onClick={() => setIsMenuOpen(false)}>
                         Sign In
                       </Link>
                     </Button>
-                  </motion.div>
-                  <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
+                  </div>
+                  <div >
                     <Button size="sm" className="w-full" asChild>
                       <Link href="#" onClick={() => setIsMenuOpen(false)}>
                         Get Started
                       </Link>
                     </Button>
-                  </motion.div>
-                </motion.div>
+                  </div>
+                </div>
               </motion.div>
             </motion.div>
           )}
