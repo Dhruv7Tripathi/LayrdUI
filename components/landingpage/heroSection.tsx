@@ -3,10 +3,12 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
-import { Footer } from "./footer"
+// import { Footer } from "./footer"
 import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
-import Templates from "./templates"
+// import Templates from "./templates"
+import { FeaturesSectionWithHoverEffects } from "./feature-section"
+import { Footer } from "../footer-section"
 import { FAQSection } from "./faq"
 export const HeroSection = () => {
     return (
@@ -70,7 +72,7 @@ export const HeroSection = () => {
                                 transition={{ type: "spring", stiffness: 400, damping: 17 }}
                             >
                                 <Button asChild size="lg" className="text-base w-full sm:w-auto">
-                                    <Link href="#">Start Building</Link>
+                                    <Link href="/products">Start Building</Link>
                                 </Button>
                             </motion.div>
                             <motion.div
@@ -118,8 +120,7 @@ export const HeroSection = () => {
                         </motion.div>
                     </div>
                 </section>
-
-                <Templates />
+                <FeaturesSectionWithHoverEffects />
                 <FAQSection />
 
                 <Footer />

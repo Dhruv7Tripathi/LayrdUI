@@ -14,7 +14,7 @@ export default function Templates() {
     >
       <div className="max-w-7xl mx-auto px-6 py-24">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
-          {/* Content */}
+
           <div className="flex-1 lg:w-1/2 space-y-6">
             <span className="text-sm font-serif mt-2 text-indigo-600">Template</span>
             <h1 className="text-4xl font-bold text-gray-900 dark:text-white">Portfolio</h1>

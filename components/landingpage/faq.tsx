@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
-import { IconChevronDown, IconHelpCircle } from "@tabler/icons-react"
+import { IconChevronDown } from "@tabler/icons-react"
 
 const faqData = [
   {
@@ -62,7 +62,7 @@ const FAQItem = ({ question, answer, isOpen, onToggle, index }: FAQItemProps) =>
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className=" rounded-lg overflow-hidden bg-card"
+      className=" rounded-lg overflow-hidden bg-background"
     >
       <motion.button
         onClick={onToggle}
@@ -94,7 +94,7 @@ const FAQItem = ({ question, answer, isOpen, onToggle, index }: FAQItemProps) =>
               animate={{ y: 0 }}
               exit={{ y: -10 }}
               transition={{ duration: 0.2, delay: 0.1 }}
-              className="px-6 pb-4 text-muted-foreground leading-relaxed"
+              className="px-6 pb-4 text-muted-foreground"
             >
               {answer}
             </motion.div>
@@ -115,7 +115,6 @@ export const FAQSection = () => {
   return (
     <section className="py-16 sm:py-20 lg:py-24 bg-background">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
-        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -123,7 +122,6 @@ export const FAQSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center bg-background mb-12 lg:mb-16"
         >
-
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -149,7 +147,6 @@ export const FAQSection = () => {
           </motion.p>
         </motion.div>
 
-        {/* FAQ Items */}
         <div className="space-y-4 bg-background">
           {faqData.map((faq, index) => (
             <FAQItem

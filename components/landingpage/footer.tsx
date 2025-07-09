@@ -173,175 +173,39 @@
 //   )
 // }
 "use client"
-
-import Link from "next/link"
 import { motion } from "framer-motion"
 import {
   IconBrandTwitter,
   IconBrandGithub,
   IconBrandLinkedin,
   IconBrandDiscord,
-  IconBrandFacebook,
-  IconBrandInstagram,
 } from "@tabler/icons-react"
-import Image from "next/image"
 const footerLinks = {
-  pages: [
-    { name: "All Components", href: "#" },
-    { name: "Templates", href: "#" },
-    { name: "Blocks", href: "#" },
-    { name: "Pricing", href: "#" },
-    { name: "Blog", href: "#" },
-  ],
   socials: [
-    { name: "Facebook", href: "#", icon: IconBrandFacebook },
-    { name: "Instagram", href: "#", icon: IconBrandInstagram },
-    { name: "Twitter", href: "#", icon: IconBrandTwitter },
-    { name: "LinkedIn", href: "#", icon: IconBrandLinkedin },
-    { name: "GitHub", href: "#", icon: IconBrandGithub },
+    { name: "Twitter", href: "/https://twitter.com/dhruvtripathi77", icon: IconBrandTwitter },
+    { name: "LinkedIn", href: "https://www.linkedin.com/in/dhruv-tripathi-9848792aa/", icon: IconBrandLinkedin },
+    { name: "GitHub", href: "/https://github.com/dhruv7tripathi", icon: IconBrandGithub },
     { name: "Discord", href: "#", icon: IconBrandDiscord },
   ],
-  legal: [
-    { name: "Privacy Policy", href: "#" },
-    { name: "Terms of Service", href: "#" },
-    { name: "Cookie Policy", href: "#" },
-  ],
-}
-
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.2,
-    },
-  },
-}
-
-const itemVariants = {
-  hidden: { opacity: 0, y: 20 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.5,
-    },
-  },
 }
 
 export const Footer = () => {
   return (
     <footer className="relative bg-background border-b text-white overflow-hidden">
-      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+      <div className="flex items-center justify-center pointer-events-none">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          className="text-[8rem] sm:text-[16rem] md:text-[20rem] lg:text-[18rem]  font-bold  text-gray-600/10 select-none "
+          className="text-[8rem] sm:text-[16rem] md:text-[20rem] lg:text-[19rem]  font-bold  text-gray-600/10 select-none "
         // style={{ fontFamily: "sans-serif" }}
         >
-          UIBlocks
+          LayrdUI
         </motion.div>
       </div>
 
       <div className="relative z-10 mx-auto max-w-6xl px-6 py-16 lg:py-20">
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12"
-        >
-          <motion.div variants={itemVariants} className="lg:col-span-1">
-            <div className="flex items-center gap-3 mb-6">
-              <Link
-                href="/"
-                aria-label="home"
-                className=" flex items-center space-x-2">
-                <Image
-                  src="/layrd.png"
-                  alt="Bloggify Logo"
-                  width={40}
-                  height={40}
-                  className="h-10 w-10 rounded-full object-cover lg:h-10 lg:w-10 md:h-10 md:w-10 sm:h-8 sm:w-8"
-                  priority
-                />
-                <span className='text-2xl font-bold'>LayrdUI</span>
-              </Link>
-            </div>
-            <p className="text-gray-400 text-sm leading-relaxed"> Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship
-              faster with our production-ready blocks.</p>
-          </motion.div>
-
-          <motion.div variants={itemVariants} className="lg:col-span-1">
-            <h3 className="text-lg font-semibold mb-6 text-white">Pages</h3>
-            <ul className="space-y-4">
-              {footerLinks.pages.map((link, index) => (
-                <motion.li key={link.name} variants={itemVariants} whileHover={{ x: 4 }} transition={{ duration: 0.2 }}>
-                  <Link
-                    href={link.href}
-                    className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
-                  >
-                    {link.name}
-                  </Link>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-          <motion.div variants={itemVariants} className="lg:col-span-1">
-            <h3 className="text-lg font-semibold mb-6 text-white">Socials</h3>
-            <ul className="space-y-4">
-              {footerLinks.socials.map((social, index) => (
-                <motion.li
-                  key={social.name}
-                  variants={itemVariants}
-                  whileHover={{ x: 4 }}
-                  transition={{ duration: 0.2 }}
-                >
-                  <Link
-                    href={social.href}
-                    className="flex items-center gap-3 text-gray-300 hover:text-white transition-colors duration-200 text-sm group"
-                  >
-                    <social.icon size={16} className="group-hover:scale-110 transition-transform duration-200" />
-                    {social.name}
-                  </Link>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-          <motion.div variants={itemVariants} className="lg:col-span-1">
-            <h3 className="text-lg font-semibold mb-6 text-white">Legal</h3>
-            <ul className="space-y-4">
-              {footerLinks.legal.map((link, index) => (
-                <motion.li key={link.name} variants={itemVariants} whileHover={{ x: 4 }} transition={{ duration: 0.2 }}>
-                  <Link
-                    href={link.href}
-                    className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
-                  >
-                    {link.name}
-                  </Link>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-          {/* <motion.div variants={itemVariants} className="lg:col-span-1">
-            <h3 className="text-lg font-semibold mb-6 text-white">Register</h3>
-            <ul className="space-y-4">
-              {footerLinks.register.map((link, index) => (
-                <motion.li key={link.name} variants={itemVariants} whileHover={{ x: 4 }} transition={{ duration: 0.2 }}>
-                  <Link
-                    href={link.href}
-                    className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
-                  >
-                    {link.name}
-                  </Link>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div> */}
-        </motion.div>
         <motion.div
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}

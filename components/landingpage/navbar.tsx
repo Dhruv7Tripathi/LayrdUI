@@ -17,14 +17,11 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="relative z-20  bg-background/80 backdrop-blur-sm"
+      className="relative z-20 mt-2 bg-background/80 backdrop-blur-sm"
     >
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-8xl mr-12 ml-12">
         <div className="flex h-16 items-center justify-between">
-          <div className="flex items-center space-x-4">
-            {/* <div className="bg-black dark:bg-white w-10 h-10 backdrop-blur-md rounded-full flex items-center justify-center">
-              <span className="font-bold text-white dark:text-black text-xl">U</span>
-            </div> */}
+          <div className="flex items-center">
             <Link
               href="/"
               aria-label="home"
@@ -45,14 +42,14 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="hidden md:flex items-center space-x-8"
+            className="hidden md:flex items-center space-x-6"
           >
             {["Components", "Templates", "Docs", "Pricing"].map((item, index) => (
               <div
                 key={item}
 
               >
-                <Link href="#" className="text-sm font-medium hover:text-primary transition-colors">
+                <Link href="#" className=" text-black dark:text-white font-medium hover:text-primary transition-colors">
                   {item}
                 </Link>
               </div>
@@ -73,10 +70,14 @@ export default function Navbar() {
                 <Link href="#">Get Started</Link>
               </Button>
             </div> */}
-            <div className="flex items-center gap-2 space-x-2">
+            <div className="flex items-center ml-24 gap-4 ">
+              {/* <Link href="https://github.com/dhruv7tripathi" >
+                <SiGithub size={20} />
+              </Link> */}
               <Themetoggle />
-              <SiX size={18} />
-              <SiGithub size={20} />
+              <Link href="https://twitter.com/dhruvtripathi77">
+                <SiX size={18} />
+              </Link>
             </div>
           </div>
 
