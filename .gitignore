@@ -5,8 +5,6 @@
 /.pnp
 .pnp.*
 .yarn/*
-*.zip
-*.mp4
 !.yarn/patches
 !.yarn/plugins
 !.yarn/releases

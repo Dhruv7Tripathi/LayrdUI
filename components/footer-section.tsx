@@ -2,7 +2,7 @@
 import React from 'react';
 import type { ComponentProps, ReactNode } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { FacebookIcon, FrameIcon, GithubIcon, InstagramIcon, LinkedinIcon, TwitterIcon, YoutubeIcon } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, TwitterIcon } from 'lucide-react';
 
 interface FooterLink {
 	title: string;
@@ -76,7 +76,11 @@ export function Footer() {
 						{/* <FrameIcon className="size-8" /> */}
 						<h1>LayrdUI</h1>
 						<p className="text-muted-foreground mt-8 text-sm md:mt-0">
-							© {new Date().getFullYear()} Asme. All rights reserved.
+							Beautiful, responsive UI components and templates
+							<br />built with React, TypeScript, and Tailwind CSS.
+							<br />
+							Ship
+							faster with our production-ready blocks
 						</p>
 					</AnimatedContainer>
 

@@ -139,7 +139,7 @@ export const FAQSection = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="text-lg text-muted-foreground max-w-2xl mx-auto"
           >
-            Everything you need to know about UIBlocks. Can't find the answer you're looking for?
+            Everything you need to know about LayrdUI. Can't find the answer you're looking for?
             <motion.span whileHover={{ color: "hsl(var(--primary))" }} className="cursor-pointer transition-colors">
               {" "}
               Contact our support team.
