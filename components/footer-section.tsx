@@ -56,20 +56,6 @@ const footerLinks: FooterSection[] = [
 export function Footer() {
 	return (
 		<div className="relative z-10 w-full bg-background">
-			{/* Background Text */}
-			<div className="flex items-center justify-center pointer-events-none">
-				<motion.div
-					initial={{ opacity: 0, scale: 0.8 }}
-					whileInView={{ opacity: 1, scale: 1 }}
-					viewport={{ once: true }}
-					transition={{ duration: 1.5, ease: 'easeOut' }}
-					className="text-[8rem] sm:text-[16rem] md:text-[20rem] lg:text-[19rem] font-bold text-gray-600/10 select-none"
-				>
-					LayrdUI
-				</motion.div>
-			</div>
-
-			{/* Footer */}
 			<footer className="relative w-full max-w-8xl mx-auto mb-8 px-6 py-12 lg:py-16 border-t rounded-t-4xl bg-[radial-gradient(35%_128px_at_50%_0%,theme(backgroundColor.white/8%),transparent)]">
 				{/* Blur Line */}
 				<div className="absolute top-0 left-1/2 right-1/2 h-px w-1/3 -translate-x-1/2 -translate-y-1/2 rounded-full blur bg-background" />

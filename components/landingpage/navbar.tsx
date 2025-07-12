@@ -17,7 +17,7 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="relative z-20 mt-2 bg-background/80 backdrop-blur-sm"
+      className="sticky top-0 border-b  z-20 mt-2 bg-background/80 backdrop-blur-sm"
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
         <div className="flex h-16 items-center justify-between">

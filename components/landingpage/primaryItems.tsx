@@ -1,13 +1,13 @@
 "use client";
 import React from "react";
-import { eliteItems, introItems, primaryItems } from "@/constants";
+import { eliteItems, introItems } from "@/contants";
 import Anchor from "../ui/anchor-single";
 // import TextShimmer from "@/app/(primary)/components/text-shimmer/_components/text-shimmer";
 
 const PrimaryItems = () => {
-  const sortedPrimaryItems = [...primaryItems].sort((a, b) =>
-    a.name.localeCompare(b.name),
-  );
+  // const sortedPrimaryItems = [...primaryItems].sort((a, b) =>
+  //   a.name.localeCompare(b.name),
+  // );
 
   const sortedEliteItems = [...eliteItems].sort((a, b) =>
     a.name.localeCompare(b.name),
@@ -29,7 +29,7 @@ const PrimaryItems = () => {
       </div>
       <div className="flex flex-col gap-1">
         <div className="px-3 py-2 text-[0.8rem] font-normal uppercase tracking-widest text-muted-foreground/70">
-          Featured Components
+          Featured Templates
         </div>
 
         <div className="grid gap-1">
@@ -40,7 +40,7 @@ const PrimaryItems = () => {
           ))}
         </div>
       </div>
-      <div className="flex flex-col gap-1">
+      {/* <div className="flex flex-col gap-1">
         <div className="px-3 py-2 text-[0.8rem] font-normal uppercase tracking-widest text-muted-foreground/70">
           Basic Components
         </div>
@@ -60,8 +60,8 @@ const PrimaryItems = () => {
               New drops incoming...
             </TextShimmer>
           </div> */}
-        </div>
-      </div>
+      {/* </div> */}
+      {/* </div> */}
     </div>
   );
 };
