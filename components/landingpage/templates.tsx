@@ -18,7 +18,7 @@ export default function Templates() {
 
             <div className="flex-1 lg:w-1/2 space-y-6">
               <span className="text-sm font-serif mt-2 text-indigo-600">Template</span>
-              <h1 className="text-4xl font-bold text-gray-900 dark:text-white">Portfolio</h1>
+              <h1 className="text-4xl font-bold text-gray-900 dark:text-white">Minimal Portfolio</h1>
               <p className="text-muted-foreground">
                 A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for showcasing your
                 work.
@@ -28,7 +28,7 @@ export default function Templates() {
                   <Link href="https://portfolio-temp-seven-alpha.vercel.app/">Live Preview</Link>
                 </Button>
                 <Button asChild variant="default" className="mt-4 ml-2">
-                  <Link href={"/LayrdUI.zip"}>
+                  <Link href={"/temp1.zip"}>
                     Download</Link>
                 </Button>
               </div>
@@ -78,14 +78,14 @@ export default function Templates() {
 
             <div className="flex-1 lg:w-1/2 space-y-6">
               <span className="text-sm font-serif mt-2 text-indigo-600">Template</span>
-              <h1 className="text-4xl font-bold text-gray-900 dark:text-white">Portfolio</h1>
+              <h1 className="text-4xl font-bold text-gray-900 dark:text-white">Sidefolio</h1>
               <p className="text-muted-foreground">
                 A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for showcasing your
                 work.
               </p>
               <div>
                 <Button asChild variant="outline" className="mt-4">
-                  <Link href="https://portfolio-temp-seven-alpha.vercel.app/">Live Preview</Link>
+                  <Link href="https://sidefolio-temp.vercel.app/">Live Preview</Link>
                 </Button>
                 <Button asChild variant="default" className="mt-4 ml-2">
                   <Link href={"/LayrdUI.zip"}>
