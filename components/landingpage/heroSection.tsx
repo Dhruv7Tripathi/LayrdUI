@@ -3,7 +3,6 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
-import Testimonials from "./testimonials"
 import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
 // import Templates from "./templates"
@@ -121,7 +120,7 @@ export const HeroSection = () => {
                     </div>
                 </section>
                 <FeaturesSectionWithHoverEffects />
-                <Testimonials />
+                {/* <Testimonials /> */}
                 <FAQSection />
 
                 <Footer />

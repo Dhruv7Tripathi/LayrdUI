@@ -1,3 +1,17 @@
+export const navItems = [
+  {
+    name: "Components",
+    href: "/products"
+  },
+  {
+    name: "Docs",
+    href: "/intro"
+  },
+  {
+    name: "Templates",
+    href: "/pro"
+  }
+]
 
 export const introItems = [
   {
@@ -24,6 +38,7 @@ export const introItems = [
 //   { name: 'Stats Card', href: '/components/stats-card' },
 // ];
 export const eliteItems = [
-  { name: 'Simple Portfolio', href: '/components/fraud-card' },
+  { name: 'Minimal Portfolio', href: '/components/fraud-card' },
   { name: 'SideFolio', href: '/components/animated-form' },
+  { name: 'Simple Portfolio', href: '/components/animated-temp' },
 ];

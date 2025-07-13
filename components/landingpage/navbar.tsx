@@ -7,8 +7,7 @@ import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
 import { Themetoggle } from '../ui/themetoggle';
 import { SiX, SiGithub } from "react-icons/si";
-import Image from "next/image"
-
+import { navItems } from "@/contants"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
@@ -17,7 +16,7 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="sticky top-0 border-b  z-20 mt-2 bg-background/80 backdrop-blur-sm"
+      className="sticky top-0 border-b  z-20 mt-2 bg-background/5 backdrop-blur-sm"
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
         <div className="flex h-16 items-center justify-between">
@@ -25,7 +24,7 @@ export default function Navbar() {
             <Link
               href="/"
               aria-label="home"
-              className=" flex items-center space-x-2">
+              className=" flex items-center p-2 m-2 space-x-4">
               {/* <Image
                 src="/layrd.png"
                 alt="Bloggify Logo"
@@ -61,27 +60,25 @@ export default function Navbar() {
                   />
                 </svg>
               </div>
-              <span className='text-2xl font-bold'>LayrdUI</span>
+              <span className='text-2xl  space-x-2.5 font-bold'>LayrdUI</span>
             </Link>
+
+            <div
+
+              className="hidden md:flex space-x-6"
+            >
+              {navItems.map((item) => (
+                <div key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="text-gray-700 dark:text-gray-300 font-medium hover:text-primary transition-colors"
+                  >
+                    {item.name}
+                  </Link>
+                </div>
+              ))}
+            </div>
           </div>
-
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="hidden md:flex items-center space-x-6"
-          >
-            {["Components", "Templates", "Docs", "Pricing"].map((item, index) => (
-              <div
-                key={item}
-
-              >
-                <Link href="#" className=" text-black dark:text-white font-medium hover:text-primary transition-colors">
-                  {item}
-                </Link>
-              </div>
-            ))}
-          </motion.div>
 
           <div
 
@@ -135,16 +132,13 @@ export default function Navbar() {
                 transition={{ duration: 0.3, delay: 0.1 }}
                 className="px-2 py-4 space-y-2"
               >
-                {["Components", "Templates", "Docs", "Pricing"].map((item, index) => (
-                  <div
-                    key={item}
-                  >
+                {navItems.map((item) => (
+                  <div key={item.href}>
                     <Link
-                      href="#"
-                      className="px-4 py-2 text-sm font-medium hover:bg-muted rounded-md transition-colors"
-                      onClick={() => setIsMenuOpen(false)}
+                      href={item.href}
+                      className="text-primary dark:text-primary font-medium hover:text-primary transition-colors"
                     >
-                      {item}
+                      {item.name}
                     </Link>
                   </div>
                 ))}
