@@ -6,7 +6,6 @@ import {
   IconBrandNextjs,
   IconBrandNodejs,
   IconBrandReact,
-  IconBrandTypescript,
   IconBrandTailwind,
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";

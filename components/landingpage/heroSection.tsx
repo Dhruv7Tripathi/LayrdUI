@@ -3,11 +3,11 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
-import { IconBrandNextjs, IconBrandReact, IconBrandTypescript, IconBrandTailwind } from "@tabler/icons-react"
+import { IconBrandNextjs, IconBrandReact, IconBrandFramerMotion, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
 // import Templates from "./templates"
 import { FeaturesSectionWithHoverEffects } from "./feature-section"
-import { Footer } from "../footer-section"
+import { Footer } from "./footer"
 import { FAQSection } from "./faq"
 export const HeroSection = () => {
     return (
@@ -94,10 +94,10 @@ export const HeroSection = () => {
                         >
                             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
                                 {[
-                                    { icon: IconBrandNextjs, name: "Next.js" },
-                                    { icon: IconBrandReact, name: "React" },
-                                    { icon: IconBrandTypescript, name: "TypeScript" },
-                                    { icon: IconBrandTailwind, name: "Tailwind" },
+                                    { icon: IconBrandNextjs, name: "Next.js", className: "bg-black text-white" },
+                                    { icon: IconBrandReact, name: "React", className: "bg-black text-blue-400" },
+                                    { icon: IconBrandFramerMotion, name: "Motion", className: "bg-black text-white" },
+                                    { icon: IconBrandTailwind, name: "Tailwind", className: "bg-black text-blue-500" },
                                 ].map((tech, index) => (
                                     <motion.div
                                         key={tech.name}
@@ -111,7 +111,7 @@ export const HeroSection = () => {
                                         }}
                                         className="flex flex-col sm:flex-row items-center gap-1 sm:gap-2 cursor-pointer"
                                     >
-                                        <tech.icon size={28} />
+                                        <tech.icon size={28} className={tech.className} />
                                         <span className="text-xs sm:text-sm font-medium">{tech.name}</span>
                                     </motion.div>
                                 ))}

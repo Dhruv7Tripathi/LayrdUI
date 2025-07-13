@@ -12,10 +12,7 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
-    <motion.nav
-      initial={{ y: -100, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
+    <nav
       className="sticky top-0 border-b  z-20 mt-2 bg-background/5 backdrop-blur-sm"
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
@@ -171,6 +168,6 @@ export default function Navbar() {
           )}
         </AnimatePresence>
       </div>
-    </motion.nav>
+    </nav>
   )
 }
