@@ -94,7 +94,7 @@ export default function Templates() {
                   <Link href="https://sidefolio-temp.vercel.app/">Live Preview</Link>
                 </Button>
                 <Button asChild variant="default" className="mt-4 ml-2">
-                  <Link href={"/LayrdUI.zip"}>
+                  <Link href={"/sidefolio-temp.zip"}>
                     Download</Link>
                 </Button>
               </div>
@@ -146,7 +146,7 @@ export default function Templates() {
                   <Link href="https://animatedportfolio-nu.vercel.app/">Live Preview</Link>
                 </Button>
                 <Button asChild variant="default" className="mt-4 ml-2">
-                  <Link href={"/LayrdUI.zip"}>
+                  <Link href={"/Animated-portfolio.zip"}>
                     Download</Link>
                 </Button>
               </div>
