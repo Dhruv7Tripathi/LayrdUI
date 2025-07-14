@@ -5,18 +5,15 @@ import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
 import { IconBrandNextjs, IconBrandReact, IconBrandFramerMotion, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
-import { Spotlight } from "../ui/spotlight"
+import { Spotlight } from "../ui/spotlight-new"
 import { FeaturesSectionWithHoverEffects } from "./feature-section"
 import { Footer } from "./footer"
 import { FAQSection } from "./faq"
 export const HeroSection = () => {
     return (
-        <div className="relative overflow-hidden min-h-screen">
-            <Spotlight
-                className="-top-60 left-0 md:-top-20 md:left-60"
-                fill="white"
-            />
+        <div className="relative  rounded-md bg-white/[0.96] dark:bg-black/[0.96] overflow-hidden">
             <Navbar />
+            <Spotlight />
             <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -37,8 +34,7 @@ export const HeroSection = () => {
                     className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-gradient-radial from-purple-200/10 via-purple-100/5 to-transparent rounded-full blur-3xl"
                 />
             </div>
-
-            <main className="relative z-10">
+            <main className="z-10">
                 {/* Hero Section */}
                 <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto max-w-6xl text-center">

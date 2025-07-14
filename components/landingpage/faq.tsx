@@ -62,7 +62,7 @@ const FAQItem = ({ question, answer, isOpen, onToggle, index }: FAQItemProps) =>
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className=" rounded-lg overflow-hidden bg-background"
+      className=" rounded-lg overflow-hidden bg-white dark:bg-black"
     >
       <motion.button
         onClick={onToggle}
@@ -113,14 +113,14 @@ export const FAQSection = () => {
   }
 
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-background">
+    <section className="py-16 sm:py-20 lg:py-24 bg-white dark:bg-black">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center bg-background mb-12 lg:mb-16"
+          className="text-center bg-white dark:bg-black mb-12 lg:mb-16"
         >
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -147,7 +147,7 @@ export const FAQSection = () => {
           </motion.p>
         </motion.div>
 
-        <div className="space-y-4 bg-background">
+        <div className="space-y-4 bg-white dark:bg-black">
           {faqData.map((faq, index) => (
             <FAQItem
               key={index}

@@ -1,109 +1,99 @@
-"use client";
-
-import Link from "next/link";
-import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
-import { IconBrandNextjs, IconBrandTailwind, IconBrandReact, IconBrandFramerMotion } from "@tabler/icons-react";
-import { Spotlight } from "@/components/ui/spotlight";
-
-export default function HomePage() {
+export default function IntroductionPage() {
   return (
-    <div className="relative min-h-screen bg-background text-foreground overflow-x-hidden">
-      <section className="text-center px-6 py-20 sm:py-28 lg:py-36">
-        <motion.h1
-          className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          Welcome to <span className="text-primary">LayrdUI</span>
-        </motion.h1>
-        <motion.p
-          className="mt-6 max-w-2xl mx-auto text-muted-foreground text-lg sm:text-xl"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-        >
-          LayrdUI offers a beautiful collection of ready-to-use, animated, responsive, and themeable UI blocks built with React, TailwindCSS, and Framer Motion.
-        </motion.p>
-        <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
-          <Button asChild size="lg">
-            <Link href="/products">Explore Components</Link>
-          </Button>
-          <Button asChild variant="outline" size="lg">
-            <Link href="/docs">Documentation</Link>
-          </Button>
+    <article className="container mx-auto max-w-6xl py-6 lg:pl-8">
+      <div className="space-y-8">
+        {/* Header */}
+        <div id="introduction" className="space-y-4">
+          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Introduction
+          </h1>
+          <p className="leading-relaxed text-muted-foreground">
+            <em>Redefined UI building for developers.</em> Quickly add
+            components, themes, and responsive layouts to your app at any scale.
+          </p>
         </div>
-      </section>
 
-      {/* Tech Stack */}
-      <section className="text-center py-12">
-        <h2 className="text-xl font-semibold mb-6">Powered By</h2>
-        <div className="flex flex-wrap justify-center gap-6 opacity-80">
-          {[
-            { icon: IconBrandNextjs, label: "Next.js" },
-            { icon: IconBrandReact, label: "React" },
-            { icon: IconBrandTailwind, label: "TailwindCSS" },
-            { icon: IconBrandFramerMotion, label: "Framer Motion" },
-          ].map(({ icon: Icon, label }, i) => (
-            <motion.div
-              key={label}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 + i * 0.1 }}
-              className="flex items-center gap-2 text-sm sm:text-base"
+        {/* Main Content */}
+        <div className="space-y-6 text-base leading-relaxed">
+          <p>
+            LayrdUI is a collection of beautifully designed, customizable
+            components you can <strong>copy and paste</strong> directly into
+            your projects. These components are <em>flexible</em>,{" "}
+            <em>accessible</em>, and <em>open-source</em>.
+          </p>
+
+          <p>
+            This is <strong className="text-foreground">NOT</strong> a
+            traditional component library. Instead, it&apos;s a toolkit of
+            reusable components meant to empower you to create a unique,
+            scalable UI without dependency constraints.
+          </p>
+
+          <div className="pt-4">
+            <h2 className="mb-4 text-xl font-semibold text-foreground">
+              What do you mean by not a component library?
+            </h2>
+
+            <p className="mb-4">
+              Unlike traditional libraries, LayrdUI is not available as an
+              installable npm package. You{" "}
+              <strong>won&apos;t add it as a dependency</strong>; instead, you
+              choose and integrate only the components you need by copying and
+              pasting them into your codebase. This approach gives you{" "}
+              <em>full control over customization</em>, so the components truly
+              feel like part of your application.
+            </p>
+
+            <p
+              id="philosophy"
+              className="border-l-2 border-border pl-4 italic text-muted-foreground"
             >
-              <Icon size={24} />
-              {label}
-            </motion.div>
-          ))}
-        </div>
-      </section>
-
-      {/* Features */}
-      <section className="py-16 bg-muted/5 px-6">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-2xl font-semibold mb-10">Why LayrdUI?</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
-            {[
-              {
-                title: "Beautifully Designed",
-                desc: "Components that look stunning out of the box and adapt to your brand.",
-              },
-              {
-                title: "Developer Friendly",
-                desc: "Built with TypeScript and TailwindCSS. Easily customizable and extendable.",
-              },
-              {
-                title: "Framer Motion Powered",
-                desc: "Smooth animations and transitions built-in with zero effort.",
-              },
-              {
-                title: "Dark Mode Ready",
-                desc: "All components support dark mode automatically.",
-              },
-              {
-                title: "Production Ready",
-                desc: "Built with performance and accessibility in mind.",
-              },
-              {
-                title: "Copy & Paste Simplicity",
-                desc: "No setup required — just drop into your Next.js project.",
-              },
-            ].map(({ title, desc }) => (
-              <div key={title} className="p-5 border rounded-xl hover:shadow-md transition">
-                <h3 className="text-lg font-medium mb-2">{title}</h3>
-                <p className="text-muted-foreground text-sm">{desc}</p>
-              </div>
-            ))}
+              Use LayrdUI as a foundation to build your own tailored component
+              libraries.
+            </p>
           </div>
         </div>
-      </section>
 
-      {/* Footer */}
-      <footer className="py-10 text-center text-muted-foreground text-sm">
-        © {new Date().getFullYear()} LayrdUI. All rights reserved.
-      </footer>
-    </div>
+        {/* Philosophy Section */}
+        <div className="space-y-4 border-t border-border pt-8">
+          <h2 className="text-2xl font-bold tracking-tight">Philosophy</h2>
+
+          <div className="space-y-4 text-base leading-relaxed">
+            <p>
+              I firmly believe that <em>excellent design</em> plays a crucial
+              role in the value of software. It&apos;s one of the primary ways
+              to build <strong>trust with users</strong>, especially when
+              interacting with people online. Trust is vital for online
+              businesses because it&apos;s the first thing a potential customer
+              assesses before deciding to make a purchase or provide their
+              payment details.
+            </p>
+
+            <p>
+              <strong className="text-destructive">Bad design</strong>{" "}
+              negatively impacts your team&apos;s reputation. It gives the
+              impression of being <em>careless</em>, <em>incomplete</em>, and{" "}
+              <em>unreliable</em>. It signals that the team lacks consideration
+              for the user experience.
+            </p>
+
+            <p>
+              Effective design suggests that the team is{" "}
+              <strong>organized and capable</strong>. It builds confidence that
+              they will deliver <em>quality work</em> moving forward.
+            </p>
+          </div>
+        </div>
+
+        {/* Integration Info */}
+        <div className="space-y-4 rounded-lg bg-neutral-200/50 p-6 dark:bg-muted/50">
+          <p className="text-sm text-muted-foreground">
+            <strong>Designed for seamless compatibility</strong> with leading
+            frameworks, our solution empowers developers to streamline their
+            workflow and create with ease.
+          </p>
+        </div>
+      </div>
+    </article>
   );
 }

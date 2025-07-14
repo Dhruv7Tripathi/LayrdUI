@@ -13,7 +13,7 @@ import {
 import { motion } from "framer-motion"
 export const Footer = () => {
   return (
-    <footer className="bg-background">
+    <footer className="bg-white dark:bg-black">
       {/* <div className="flex items-center justify-center pointer-events-none">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}

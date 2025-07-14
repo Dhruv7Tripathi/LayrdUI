@@ -13,7 +13,7 @@ export default function Navbar() {
 
   return (
     <nav
-      className="sticky top-0 border-b  z-20 mt-2 bg-background/5 backdrop-blur-sm"
+      className="sticky top-0   z-20 mt-2 bg-background/5 backdrop-blur-sm"
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
         <div className="flex h-16 items-center justify-between">
