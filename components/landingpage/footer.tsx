@@ -14,18 +14,18 @@ import { motion } from "framer-motion"
 export const Footer = () => {
   return (
     <footer className="bg-background">
-      <div className="flex items-center justify-center pointer-events-none">
+      {/* <div className="flex items-center justify-center pointer-events-none">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.5, ease: "easeOut" }}
-          className="text-[8rem] sm:text-[16rem] md:text-[20rem] lg:text-[19rem]  font-bold  text-gray-800/10 select-none "
+          className="text-[8rem] sm:text-[16rem]  md:text-[20rem] lg:text-[19rem]  font-bold  text-gray-700/10 select-none "
           style={{ fontFamily: "sans-serif" }}
         >
           LayrdUI
         </motion.div>
-      </div>
+      </div> */}
       <div className="border-t ">
         <div className="mx-auto max-w-7xl border-t px-6 py-12 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
@@ -47,7 +47,7 @@ export const Footer = () => {
                     viewBox="0 0 100 100"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-10 h-10 text-gray-100"
+                    className="w-10 h-10 text-black dark:text-white"
                   >
                     <path
                       d="M20 35 L50 20 L80 35 L50 50 Z"

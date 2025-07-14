@@ -16,7 +16,7 @@ export const navItems = [
 export const introItems = [
   {
     name: "Introduction",
-    href: "/docs/introduction",
+    href: "/docs/intro",
   },
   {
     name: "Install Next.js",

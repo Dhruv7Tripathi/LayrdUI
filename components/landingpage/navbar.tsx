@@ -35,7 +35,7 @@ export default function Navbar() {
                   viewBox="0 0 100 100"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
-                  className="w-10 h-10 text-gray-100"
+                  className="w-10 h-10 text-black dark:text-white"
                 >
                   <path
                     d="M20 35 L50 20 L80 35 L50 50 Z"

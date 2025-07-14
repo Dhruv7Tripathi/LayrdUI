@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/landingpage/navbar";
-import { Footer } from "@/components/footer-section";
+import { Footer } from "@/components/landingpage/footer";
 import PrimaryItems from "@/components/landingpage/primaryItems";
 import { ScrollArea } from "@/components/ui/scroll-area";
 export const metadata: Metadata = {

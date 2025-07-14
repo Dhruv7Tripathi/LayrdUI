@@ -5,13 +5,17 @@ import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
 import { IconBrandNextjs, IconBrandReact, IconBrandFramerMotion, IconBrandTailwind } from "@tabler/icons-react"
 import { motion } from "framer-motion"
-// import Templates from "./templates"
+import { Spotlight } from "../ui/spotlight"
 import { FeaturesSectionWithHoverEffects } from "./feature-section"
 import { Footer } from "./footer"
 import { FAQSection } from "./faq"
 export const HeroSection = () => {
     return (
-        <div className="relative min-h-screen">
+        <div className="relative overflow-hidden min-h-screen">
+            <Spotlight
+                className="-top-60 left-0 md:-top-20 md:left-60"
+                fill="white"
+            />
             <Navbar />
             <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
                 <motion.div
@@ -94,10 +98,10 @@ export const HeroSection = () => {
                         >
                             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
                                 {[
-                                    { icon: IconBrandNextjs, name: "Next.js", className: "bg-black text-white" },
-                                    { icon: IconBrandReact, name: "React", className: "bg-black text-blue-400" },
-                                    { icon: IconBrandFramerMotion, name: "Motion", className: "bg-black text-white" },
-                                    { icon: IconBrandTailwind, name: "Tailwind", className: "bg-black text-blue-500" },
+                                    { icon: IconBrandNextjs, name: "Next.js", className: "dark:bg-black bg-white text-black dark:text-white" },
+                                    { icon: IconBrandReact, name: "React", className: "dark:bg-black bg-white text-blue-400" },
+                                    { icon: IconBrandFramerMotion, name: "Motion", className: "dark:bg-black bg-white text-black dark:text-white" },
+                                    { icon: IconBrandTailwind, name: "Tailwind", className: "dark:bg-black bg-white text-blue-500" },
                                 ].map((tech, index) => (
                                     <motion.div
                                         key={tech.name}
