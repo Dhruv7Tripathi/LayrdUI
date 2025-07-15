@@ -20,7 +20,7 @@ const techs = [
 
 export default function Templates() {
   return (
-    <div>
+    <div className='mr-12'>
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -28,7 +28,7 @@ export default function Templates() {
         transition={{ duration: 0.8, ease: "easeOut" }}
         className=" bg-gradient-radial from-gray-200/20 border-b via-gray-100/10 to-transparent"
       >
-        <div className="max-w-7xl mx-auto px-6 py-24">
+        <div className="max-w-7xl mx-auto px-6 ">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
 
             <div className="flex-1 lg:w-1/2 space-y-6">

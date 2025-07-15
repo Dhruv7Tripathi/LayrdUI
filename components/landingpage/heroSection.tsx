@@ -1,20 +1,30 @@
 "use client"
+
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
-import { IconBrandNextjs, IconBrandReact, IconBrandFramerMotion, IconBrandTailwind } from "@tabler/icons-react"
+import {
+    IconBrandNextjs,
+    IconBrandReact,
+    IconBrandFramerMotion,
+    IconBrandTailwind,
+} from "@tabler/icons-react"
 import { motion } from "framer-motion"
 import { Spotlight } from "../ui/spotlight-new"
 import { FeaturesSectionWithHoverEffects } from "./feature-section"
 import { Footer } from "./footer"
 import { FAQSection } from "./faq"
+
 export const HeroSection = () => {
     return (
-        <div className="relative  rounded-md bg-white/[0.96] dark:bg-black/[0.96] overflow-hidden">
+        <div className=" bg-white/[0.96] dark:bg-black/[0.96]">
+            {/* ✅ Sticky Navbar */}
             <Navbar />
-            <Spotlight />
-            <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
+            {/* <Spotlight /> */}
+
+            {/* ✅ Background Gradients in Safe Container */}
+            <div className="relative z-0 overflow-hidden pointer-events-none">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -34,7 +44,8 @@ export const HeroSection = () => {
                     className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-gradient-radial from-purple-200/10 via-purple-100/5 to-transparent rounded-full blur-3xl"
                 />
             </div>
-            <main className="z-10">
+
+            <main className="relative z-10">
                 {/* Hero Section */}
                 <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto max-w-6xl text-center">
@@ -94,10 +105,26 @@ export const HeroSection = () => {
                         >
                             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
                                 {[
-                                    { icon: IconBrandNextjs, name: "Next.js", className: "dark:bg-black bg-white text-black dark:text-white" },
-                                    { icon: IconBrandReact, name: "React", className: "dark:bg-black bg-white text-blue-400" },
-                                    { icon: IconBrandFramerMotion, name: "Motion", className: "dark:bg-black bg-white text-black dark:text-white" },
-                                    { icon: IconBrandTailwind, name: "Tailwind", className: "dark:bg-black bg-white text-blue-500" },
+                                    {
+                                        icon: IconBrandNextjs,
+                                        name: "Next.js",
+                                        className: "dark:bg-black bg-white text-black dark:text-white",
+                                    },
+                                    {
+                                        icon: IconBrandReact,
+                                        name: "React",
+                                        className: "dark:bg-black bg-white text-blue-400",
+                                    },
+                                    {
+                                        icon: IconBrandFramerMotion,
+                                        name: "Motion",
+                                        className: "dark:bg-black bg-white text-black dark:text-white",
+                                    },
+                                    {
+                                        icon: IconBrandTailwind,
+                                        name: "Tailwind",
+                                        className: "dark:bg-black bg-white text-blue-500",
+                                    },
                                 ].map((tech, index) => (
                                     <motion.div
                                         key={tech.name}
@@ -119,10 +146,9 @@ export const HeroSection = () => {
                         </motion.div>
                     </div>
                 </section>
-                <FeaturesSectionWithHoverEffects />
-                {/* <Testimonials /> */}
-                <FAQSection />
 
+                <FeaturesSectionWithHoverEffects />
+                <FAQSection />
                 <Footer />
             </main>
         </div>

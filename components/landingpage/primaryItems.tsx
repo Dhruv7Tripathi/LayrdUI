@@ -14,7 +14,7 @@ const PrimaryItems = () => {
   );
 
   return (
-    <div className="flex flex-col gap-6 pr-6">
+    <div className="flex bg-white dark:bg-black flex-col ml-6 gap-6 pr-6">
       <div className="flex flex-col gap-1">
         <div className="px-3 py-2 text-[0.8rem] font-normal uppercase tracking-widest text-muted-foreground/70">
           Getting Started

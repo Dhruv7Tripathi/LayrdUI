@@ -1,19 +1,41 @@
 "use client"
 
 import Link from "next/link"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { IconMenu2, IconX } from "@tabler/icons-react"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion, useScroll, AnimatePresence } from "framer-motion"
 import { Themetoggle } from '../ui/themetoggle';
 import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
+import { cn } from "@/lib/utils"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isScrolled, setIsScrolled] = useState(false)
+
+
+  function handleScroll() {
+    if (window.scrollY > 0) {
+      return setIsScrolled(true);
+    }
+
+    return setIsScrolled(false);
+  }
+
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [])
 
   return (
     <nav
-      className="sticky top-0   z-20 mt-2 bg-background/5 backdrop-blur-sm"
+      className={cn(
+        "w-full transition-all border-t sticky top-0 z-50 duration-300",
+        isScrolled
+          ? "border-b border-neutral-800/50 bg-neutral-900/40 shadow-lg backdrop-blur-md"
+          : "border-transparent bg-transparent shadow-none backdrop-blur-none",
+      )}
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
         <div className="flex h-16 items-center justify-between">
@@ -21,7 +43,7 @@ export default function Navbar() {
             <Link
               href="/"
               aria-label="home"
-              className=" flex items-center p-2 m-2 space-x-4">
+              className=" flex items-center p-2 m-2 mr-4 space-x-2">
               {/* <Image
                 src="/layrd.png"
                 alt="Bloggify Logo"
@@ -30,7 +52,7 @@ export default function Navbar() {
                 className="h-10 w-10 rounded-full object-cover lg:h-10 lg:w-10 md:h-10 md:w-10 sm:h-8 sm:w-8"
                 priority
               /> */}
-              <div className="flex items-center justify-center bg-background h-10 w-10 rounded-md">
+              <div className="flex items-center justify-center bg-white dark:bg-black h-8 w-8 rounded-md">
                 <svg
                   viewBox="0 0 100 100"
                   fill="none"
