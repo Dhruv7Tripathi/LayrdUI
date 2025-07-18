@@ -1,7 +1,7 @@
 import React from "react";
-// import { CodeBlock } from "../code/CodeBlock";
-// import { CommandBlock } from "../code/commmand-block";
-// import Dependencies from "../content/dependencies";
+import { CodeBlock } from "@/components/code/CodeBlock";
+import { CommandBlock } from "@/components/code/command-block";
+import Dependencies from "@/components/content/dependencies";
 
 const TailwindInstallationPage = () => {
   const title = "Install Tailwind CSS";
@@ -51,7 +51,7 @@ module.exports = {
         {title}
       </h1>
       <p className="mb-6 text-neutral-500 dark:text-zinc-400">{description}</p>
-      {/* <Dependencies step={1} title="Create a new project">
+      <Dependencies step={1} title="Create a new project">
         <CommandBlock
           npmCommand={createAppMap.npm}
           pnpmCommand={createAppMap.pnpm}
@@ -95,7 +95,7 @@ module.exports = {
 }
 `}
         />
-      </Dependencies> */}
+      </Dependencies>
     </article>
   );
 };

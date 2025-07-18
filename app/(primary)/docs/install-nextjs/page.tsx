@@ -1,8 +1,8 @@
 "use client";
 import React from "react";
-// import Dependencies from "../content/dependencies";
-// import { CommandBlock } from "../code/commmand-block";
-// import { CodeBlock } from "../code/CodeBlock";
+import Dependencies from "@/components/content/dependencies";
+import { CommandBlock } from "@/components/code/command-block";
+import { CodeBlock } from "@/components/code/CodeBlock";
 
 const NextjsInstallationPage = () => {
   const title = "Install Next.js";
@@ -39,7 +39,7 @@ What import alias would you like configured? @/*
       </h1>
       <p className="mb-8 text-neutral-500 dark:text-zinc-400">{description}</p>
 
-      {/* <Dependencies step={1} title="Create a new project">
+      <Dependencies step={1} title="Create a new project">
         <CommandBlock
           npmCommand={createAppMap.npm}
           pnpmCommand={createAppMap.pnpm}
@@ -60,7 +60,7 @@ What import alias would you like configured? @/*
           yarnCommand={serverStartMap.yarn}
           bunCommand={serverStartMap.bun}
         />
-      </Dependencies> */}
+      </Dependencies>
     </article>
   );
 };
