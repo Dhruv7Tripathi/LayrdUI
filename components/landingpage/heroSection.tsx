@@ -15,15 +15,17 @@ import { Spotlight } from "../ui/spotlight-new"
 import { FeaturesSectionWithHoverEffects } from "./feature-section"
 import { Footer } from "./footer"
 import { FAQSection } from "./faq"
-
+import Nextjs from "../icons/Nextjs"
+import ReactIcon from "../icons/React"
+import Motion from "../icons/Motion"
+import TailwindIcon from "../icons/tailwind"
+import ShadcnIcon from "../icons/Shadcn"
 export const HeroSection = () => {
     return (
-        <div className=" bg-white/[0.96] dark:bg-black/[0.96]">
-            {/* ✅ Sticky Navbar */}
+        <div className="bg-white/[0.96] dark:bg-black/[0.96] ">
             <Navbar />
-            {/* <Spotlight /> */}
+            <Spotlight />
 
-            {/* ✅ Background Gradients in Safe Container */}
             <div className="relative z-0 overflow-hidden pointer-events-none">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -104,7 +106,12 @@ export const HeroSection = () => {
                             className="mt-12 sm:mt-16 lg:mt-20"
                         >
                             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
-                                {[
+                                <Nextjs fontSize={30} />
+                                <ReactIcon fontSize={30} />
+                                <Motion fontSize={30} />
+                                <TailwindIcon />
+                                <ShadcnIcon fontSize={30} />
+                                {/* {[
                                     {
                                         icon: IconBrandNextjs,
                                         name: "Next.js",
@@ -138,10 +145,10 @@ export const HeroSection = () => {
                                         }}
                                         className="flex flex-col sm:flex-row items-center gap-1 sm:gap-2 cursor-pointer"
                                     >
-                                        <tech.icon size={28} className={tech.className} />
+                                        <tech.icon size={30} className={tech.className} />
                                         <span className="text-xs sm:text-sm font-medium">{tech.name}</span>
                                     </motion.div>
-                                ))}
+                                ))} */}
                             </div>
                         </motion.div>
                     </div>
