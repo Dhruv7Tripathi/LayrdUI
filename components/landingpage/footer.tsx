@@ -42,31 +42,45 @@ export const Footer = () => {
                 className="h-10 w-10 rounded-full object-cover lg:h-10 lg:w-10 md:h-10 md:w-10 sm:h-8 sm:w-8"
                 priority
               /> */}
-                <div className="items-center justify-center bg-background h-10 w-10 rounded-md">
+                <div className="flex items-center justify-center bg-white dark:bg-[#0e0e0e] h-10 w-10 rounded-lg shadow-lg shadow-black/40">
                   <svg
                     viewBox="0 0 100 100"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-10 h-10 text-black dark:text-white"
+                    className="w-9 h-9 text-black dark:text-gray-200"
                   >
+                    {/* Layer 1 */}
                     <path
                       d="M20 35 L50 20 L80 35 L50 50 Z"
                       stroke="currentColor"
-                      strokeWidth="4"
-                      fill="none"
+                      strokeWidth="6"
+                      strokeLinejoin="round"
+                      fill="url(#layerGradient)"
                     />
+                    {/* Layer 2 */}
                     <path
                       d="M20 50 L50 35 L80 50 L50 65 Z"
                       stroke="currentColor"
-                      strokeWidth="4"
-                      fill="none"
+                      strokeWidth="6"
+                      strokeLinejoin="round"
+                      fill="url(#layerGradient)"
                     />
+                    {/* Layer 3 */}
                     <path
                       d="M20 65 L50 50 L80 65 L50 80 Z"
                       stroke="currentColor"
-                      strokeWidth="4"
-                      fill="none"
+                      strokeWidth="6"
+                      strokeLinejoin="round"
+                      fill="url(#layerGradient)"
                     />
+
+                    {/* Gradient Definition */}
+                    <defs>
+                      <linearGradient id="layerGradient" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                        <stop stopColor="currentColor" stopOpacity="0.8" />
+                        <stop stopColor="currentColor" stopOpacity="0.2" />
+                      </linearGradient>
+                    </defs>
                   </svg>
                 </div>
                 <span className='text-2xl font-bold'>LayrdUI</span>
@@ -77,32 +91,25 @@ export const Footer = () => {
               </p>
               <div className="flex space-x-4">
                 <Link
-                  href="#"
+                  href="https://twitter.com/dhruvtripathi77"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                   aria-label="Twitter"
                 >
                   <IconBrandTwitter size={20} />
                 </Link>
                 <Link
-                  href="#"
+                  href="/https:github.com/dhruv7tripathi"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                   aria-label="GitHub"
                 >
                   <IconBrandGithub size={20} />
                 </Link>
                 <Link
-                  href="#"
+                  href="https://www.linkedin.com/in/dhruv-tripathi-9848792aa/"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                   aria-label="LinkedIn"
                 >
                   <IconBrandLinkedin size={20} />
-                </Link>
-                <Link
-                  href="#"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="Discord"
-                >
-                  <IconBrandDiscord size={20} />
                 </Link>
               </div>
             </div>

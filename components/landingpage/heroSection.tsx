@@ -98,7 +98,6 @@ export const HeroSection = () => {
                             </motion.div>
                         </motion.div>
 
-                        {/* Tech Stack Icons */}
                         <motion.div
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -111,44 +110,6 @@ export const HeroSection = () => {
                                 <Motion fontSize={30} />
                                 <TailwindIcon />
                                 <ShadcnIcon fontSize={30} />
-                                {/* {[
-                                    {
-                                        icon: IconBrandNextjs,
-                                        name: "Next.js",
-                                        className: "dark:bg-black bg-white text-black dark:text-white",
-                                    },
-                                    {
-                                        icon: IconBrandReact,
-                                        name: "React",
-                                        className: "dark:bg-black bg-white text-blue-400",
-                                    },
-                                    {
-                                        icon: IconBrandFramerMotion,
-                                        name: "Motion",
-                                        className: "dark:bg-black bg-white text-black dark:text-white",
-                                    },
-                                    {
-                                        icon: IconBrandTailwind,
-                                        name: "Tailwind",
-                                        className: "dark:bg-black bg-white text-blue-500",
-                                    },
-                                ].map((tech, index) => (
-                                    <motion.div
-                                        key={tech.name}
-                                        initial={{ opacity: 0, y: 20 }}
-                                        animate={{ opacity: 1, y: 0 }}
-                                        transition={{ duration: 0.5, delay: 1.2 + index * 0.1 }}
-                                        whileHover={{
-                                            scale: 1.1,
-                                            y: -5,
-                                            transition: { type: "spring", stiffness: 400, damping: 10 },
-                                        }}
-                                        className="flex flex-col sm:flex-row items-center gap-1 sm:gap-2 cursor-pointer"
-                                    >
-                                        <tech.icon size={30} className={tech.className} />
-                                        <span className="text-xs sm:text-sm font-medium">{tech.name}</span>
-                                    </motion.div>
-                                ))} */}
                             </div>
                         </motion.div>
                     </div>
