@@ -59,7 +59,11 @@ export const FAQSection = () => {
         {/* Left Heading */}
         <div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-            Frequently Asked <br /> Questions
+            Frequently {" "}
+            <span className="font-serif">
+              Asked
+            </span>
+            <br /> Questions
           </h2>
           <p>
 

@@ -65,4 +65,5 @@ export const eliteItems = [
   { name: 'Minimal Portfolio', href: '/components/fraud-card' },
   { name: 'SideFolio', href: '/components/animated-form' },
   { name: 'Simple Portfolio', href: '/components/animated-temp' },
+  { name: 'SaaS Landing Page', href: '/components/SaaS-Landing-Page' },
 ];
