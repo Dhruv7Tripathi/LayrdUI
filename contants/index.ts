@@ -1,6 +1,6 @@
 export const navItems = [
   {
-    name: "Components",
+    name: "Components Pack",
     href: "/products"
   },
   {
@@ -59,11 +59,13 @@ export const primaryItems = [
   { name: 'Login and Signup', href: '/components/login-and-signup-sections' },
   { name: 'ContactUs', href: '/components/contactus-sections' },
   { name: 'Footers', href: '/components/footers' },
-  { name: 'FAQs', href: '/components/faq' },
+  { name: 'FAQs', href: '/components/faqs' },
+  { name: 'Hero Section', href: '/components/hero-section' },
+  { name: 'Navbars', href: '/components/navbars' },
 ];
 export const eliteItems = [
-  { name: 'Minimal Portfolio', href: '/components/fraud-card' },
-  { name: 'SideFolio', href: '/components/animated-form' },
-  { name: 'Simple Portfolio', href: '/components/animated-temp' },
-  { name: 'SaaS Landing Page', href: '/components/SaaS-Landing-Page' },
+  { name: 'Minimal Portfolio', href: '/products/minimal-portfolio' },
+  { name: 'SideFolio', href: '/products/sidefolio' },
+  { name: 'Simple Portfolio', href: '/products/animated-temp' },
+  { name: 'SaaS Landing Page', href: '/products/saas-template' },
 ];

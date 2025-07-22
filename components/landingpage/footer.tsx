@@ -76,7 +76,7 @@ export const Footer = () => {
                 </div>
                 <span className='text-2xl font-bold'>LayrdUI</span>
               </Link>
-              <p className="text-muted-foreground mb-6 text-sm leading-relaxed">
+              <p className="text-muted-foreground mt-4 mb-6 text-sm leading-relaxed">
                 Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship
                 faster with our production-ready blocks.
               </p>
@@ -105,59 +105,57 @@ export const Footer = () => {
               </div>
             </div>
 
-            <div className=" mx-auto mr-12 ">
-              <h4 className="font-semibold mb-4">Product</h4>
-              <ul className="space-y-3 text-sm">
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Components
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Templates
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Blocks
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Icons
-                  </Link>
-                </li>
-              </ul>
-            </div>
+            <div className="flex justify-end mr-28 mx-auto lg:col-span-2">
+              <div className="flex space-x-24">
+                <ul className="space-y-3 text-sm">
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Home
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Components Pack
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Templates
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/docs/install-nextjs" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Docs
+                    </Link>
+                  </li>
+                </ul>
 
-            <div className="mx-auto ">
-              <h4 className="font-semibold mb-4">Resources</h4>
-              <ul className="space-y-3 text-sm">
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Documentation
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Getting Started
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Blog
-                  </Link>
-                </li>
-                <li>
-                  <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
-                    Community
-                  </Link>
-                </li>
-              </ul>
+                <ul className="space-y-3 text-sm">
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Getting Started
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Terms & Conditions
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Privacy Policy
+                    </Link>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+      <div className="mt-4 hidden w-full items-center justify-center md:flex">
+        <h1 className="select-none bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[10rem]">
+          Layrd UI
+        </h1>
       </div>
       <div className="border-t-border-gray-200">
         <div className="mx-auto max-w-6xl px-6 py-6 flex justify-center items-center">

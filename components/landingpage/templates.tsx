@@ -56,11 +56,9 @@ export default function Templates() {
                 </Tags>
               </div>
             </div>
-
-            {/* Image */}
             <div className="flex-1 lg:w-1/2">
               <video
-                src="/Syntex.mp4"
+                src="/Syntax.mp4"
                 autoPlay
                 loop
                 muted

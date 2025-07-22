@@ -15,6 +15,7 @@ export default function RootLayout({
 }>) {
   return (
     <section className="dark:bg-black bg-white">
+
       <Navbar />
       <div className="mx-auto max-w-[95.8rem] items-start gap-3 border-x px-2 md:px-6 lg:flex lg:px-8">
         <aside className="top-14 hidden h-[calc(100vh-3.5rem)] shrink-0 border-r pb-3 lg:sticky lg:block lg:w-[240px] lg:overflow-hidden">
