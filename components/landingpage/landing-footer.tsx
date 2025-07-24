@@ -56,7 +56,7 @@ export const Footer = () => {
               transition={{ duration: 0.6, delay: 0.8 }}
               className="flex items-center gap-4"
             >
-              {footerLinks.socials.slice(0, 4).map((social, index) => (
+              {footerLinks.socials.slice(0, 4).map((social) => (
                 <motion.a
                   key={social.name}
                   href={social.href}

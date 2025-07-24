@@ -4,7 +4,15 @@ import { useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { IconChevronDown } from "@tabler/icons-react"
 import { faqData } from "@/contants"
-const FAQItem = ({ question, answer, isOpen, onToggle, index }: any) => {
+interface FAQItemProps {
+  question: string;
+  answer: string;
+  isOpen: boolean;
+  onToggle: () => void;
+  index: number;
+}
+
+const FAQItem = ({ question, answer, isOpen, onToggle, index }: FAQItemProps) => {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
