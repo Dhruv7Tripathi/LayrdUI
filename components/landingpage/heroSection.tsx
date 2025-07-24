@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import Navbar from "./navbar"
+import Navbar from "./landing-navbar"
 import { Cover } from "../ui/cover"
 import { motion } from "framer-motion"
 import { Spotlight } from "../ui/spotlight-new"

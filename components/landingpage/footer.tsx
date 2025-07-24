@@ -6,7 +6,7 @@ import {
   IconBrandGithub,
   IconBrandLinkedin,
 } from "@tabler/icons-react"
-import { motion } from "framer-motion"
+import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
     <footer className="bg-white dark:bg-black">
@@ -30,50 +30,7 @@ export const Footer = () => {
                 href="/"
                 aria-label="home"
                 className=" flex items-center space-x-4">
-                {/* <Image
-                src="/layrd.png"
-                alt="Bloggify Logo"
-                width={40}
-                height={40}
-                className="h-10 w-10 rounded-full object-cover lg:h-10 lg:w-10 md:h-10 md:w-10 sm:h-8 sm:w-8"
-                priority
-              /> */}
-                <div className="flex items-center justify-center bg-white dark:bg-[#0e0e0e] h-10 w-10 rounded-lg shadow-lg shadow-black/40">
-                  <svg
-                    viewBox="0 0 100 100"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="w-9 h-9 text-black dark:text-gray-200"
-                  >
-                    <path
-                      d="M20 35 L50 20 L80 35 L50 50 Z"
-                      stroke="currentColor"
-                      strokeWidth="6"
-                      strokeLinejoin="round"
-                      fill="url(#layerGradient)"
-                    />
-                    <path
-                      d="M20 50 L50 35 L80 50 L50 65 Z"
-                      stroke="currentColor"
-                      strokeWidth="6"
-                      strokeLinejoin="round"
-                      fill="url(#layerGradient)"
-                    />
-                    <path
-                      d="M20 65 L50 50 L80 65 L50 80 Z"
-                      stroke="currentColor"
-                      strokeWidth="6"
-                      strokeLinejoin="round"
-                      fill="url(#layerGradient)"
-                    />
-                    <defs>
-                      <linearGradient id="layerGradient" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="currentColor" stopOpacity="0.8" />
-                        <stop stopColor="currentColor" stopOpacity="0.2" />
-                      </linearGradient>
-                    </defs>
-                  </svg>
-                </div>
+                <StackedLayersLogo />
                 <span className='text-2xl font-bold'>LayrdUI</span>
               </Link>
               <p className="text-muted-foreground mt-4 mb-6 text-sm leading-relaxed">

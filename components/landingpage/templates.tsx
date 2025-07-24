@@ -4,9 +4,9 @@ import { Button } from "@/components/ui/button"
 import { motion } from "framer-motion"
 import {
   IconBrandNextjs,
-  IconBrandNodejs,
   IconBrandReact,
   IconBrandTailwind,
+  IconBrandTypescript
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";
 
@@ -14,7 +14,7 @@ const techs = [
   { name: 'NextJS', logo: <IconBrandNextjs size={28} /> },
   { name: 'React', logo: <IconBrandReact size={28} /> },
   { name: 'Tailwind', logo: <IconBrandTailwind size={28} /> },
-  { name: 'NodeJS', logo: <IconBrandNodejs size={28} /> }
+  { name: 'Typescript', logo: <IconBrandTypescript size={28} /> }
 ]
 
 
@@ -106,8 +106,6 @@ export default function Templates() {
                 </Tags>
               </div>
             </div>
-
-            {/* Image */}
             <div className="flex-1 lg:w-1/2">
               <video
                 src="/temp1.mp4"
