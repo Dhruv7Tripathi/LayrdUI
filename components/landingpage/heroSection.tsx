@@ -4,12 +4,6 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import Navbar from "./navbar"
 import { Cover } from "../ui/cover"
-import {
-    IconBrandNextjs,
-    IconBrandReact,
-    IconBrandFramerMotion,
-    IconBrandTailwind,
-} from "@tabler/icons-react"
 import { motion } from "framer-motion"
 import { Spotlight } from "../ui/spotlight-new"
 import { FeaturesSectionWithHoverEffects } from "./feature-section"
@@ -20,6 +14,7 @@ import ReactIcon from "../icons/React"
 import Motion from "../icons/Motion"
 import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
+import { ChevronRight } from 'lucide-react';
 export const HeroSection = () => {
     return (
         <div className="bg-white/[0.96] dark:bg-black/[0.96] ">
@@ -48,7 +43,6 @@ export const HeroSection = () => {
             </div>
 
             <main className="relative z-10">
-                {/* Hero Section */}
                 <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto max-w-6xl text-center">
                         <motion.h1
@@ -78,22 +72,31 @@ export const HeroSection = () => {
                             transition={{ duration: 0.6, delay: 0.7, ease: "easeOut" }}
                             className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 sm:justify-center lg:mt-12 px-4"
                         >
-                            <motion.div
-                                whileHover={{ scale: 1.05, y: -2 }}
-                                whileTap={{ scale: 0.95 }}
-                                transition={{ type: "spring", stiffness: 400, damping: 17 }}
-                            >
-                                <Button asChild size="lg" className="text-base w-full sm:w-auto">
+                            {/* Start Building Button */}
+                            <motion.div transition={{ type: "spring", stiffness: 400, damping: 17 }}>
+                                <Button size="lg" className="text-base w-full sm:w-auto">
                                     <Link href="/products">Start Building</Link>
                                 </Button>
                             </motion.div>
+
+                            {/* Browse Docs Button with Hover Animation */}
                             <motion.div
-                                whileHover={{ scale: 1.05, y: -2 }}
-                                whileTap={{ scale: 0.95 }}
+                                whileHover={{ scale: 1.03 }}
                                 transition={{ type: "spring", stiffness: 400, damping: 17 }}
                             >
-                                <Button asChild variant="outline" size="lg" className="text-base bg-transparent w-full sm:w-auto">
-                                    <Link href="#">Browse Docs</Link>
+                                <Button
+                                    size="lg"
+                                    className="text-base w-full sm:w-auto bg-white dark:bg-black text-neutral-900 dark:text-neutral-100 group"
+                                >
+                                    <Link href="/docs/intro" className="flex items-center">
+                                        Browse Docs
+                                        <motion.span
+                                            whileHover={{ x: 4 }}
+                                            transition={{ type: "spring", stiffness: 300, damping: 20 }}
+                                        >
+                                            <ChevronRight className="ml-2 size-4 transition-transform group-hover:translate-x-1" />
+                                        </motion.span>
+                                    </Link>
                                 </Button>
                             </motion.div>
                         </motion.div>
@@ -104,7 +107,7 @@ export const HeroSection = () => {
                             transition={{ duration: 0.8, delay: 0.9, ease: "easeOut" }}
                             className="mt-12 sm:mt-16 lg:mt-20"
                         >
-                            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-8 opacity-60">
+                            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-6 opacity-60">
                                 <Nextjs fontSize={30} />
                                 <ReactIcon fontSize={30} />
                                 <Motion fontSize={30} />
