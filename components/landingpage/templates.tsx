@@ -41,7 +41,7 @@ export default function Templates() {
                   <Link href="https://layrd-ui-syntax.vercel.app//">Live Preview</Link>
                 </Button>
                 <Button asChild variant="default" className="mt-4 ml-2">
-                  <Link href={"/temp1.zip"}>
+                  <Link href={"/Syntax.zip"}>
                     Download</Link>
                 </Button>
               </div>

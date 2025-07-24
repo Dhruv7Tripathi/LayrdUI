@@ -2,8 +2,7 @@
 import React from "react";
 import { eliteItems, introItems, primaryItems } from "@/contants";
 import Anchor from "../ui/anchor-single";
-// import TextShimmer from "@/app/(primary)/components/text-shimmer/_components/text-shimmer";
-
+import TextShimmer from "@/components/code/textshimmer";
 const PrimaryItems = () => {
   const sortedPrimaryItems = [...primaryItems].sort((a, b) =>
     a.name.localeCompare(b.name),
@@ -51,7 +50,7 @@ const PrimaryItems = () => {
               {item.name}
             </Anchor>
           ))}
-          {/* <div>
+          <div>
             <TextShimmer
               className="mt-4 cursor-default pl-3 text-xs"
               repeatDelay={0.5}
@@ -59,7 +58,7 @@ const PrimaryItems = () => {
             >
               New drops incoming...
             </TextShimmer>
-          </div> */}
+          </div>
         </div>
       </div>
     </div>
