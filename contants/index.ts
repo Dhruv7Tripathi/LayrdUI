@@ -64,8 +64,11 @@ export const primaryItems = [
   { name: 'Navbars', href: '/components/navbars' },
 ];
 export const eliteItems = [
+  { name: 'Dillon Portfolio', href: '/products/dillon-portfolio' },
   { name: 'Minimal Portfolio', href: '/products/minimal-portfolio' },
   { name: 'SideFolio', href: '/products/sidefolio' },
   { name: 'Simple Portfolio', href: '/products/animated-temp' },
   { name: 'SaaS Landing Page', href: '/products/saas-template' },
+  { name: 'Quizzer', href: '/products/quizzer' },
+  { name: 'AI-Agent', href: '/products/ai-agent' },
 ];
