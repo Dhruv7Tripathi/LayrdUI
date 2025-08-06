@@ -20,7 +20,7 @@ const techs = [
 
 export default function Templates() {
   return (
-    <div className='mr-12'>
+    <div className='mr-12 overflow-hidden'>
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -58,7 +58,7 @@ export default function Templates() {
             </div>
             <div className="flex-1 lg:w-1/2">
               <video
-                src="/Syntax.mp4"
+                src="/videos/Syntax.mp4"
                 autoPlay
                 loop
                 muted
@@ -108,7 +108,7 @@ export default function Templates() {
             </div>
             <div className="flex-1 lg:w-1/2">
               <video
-                src="/temp1.mp4"
+                src="/videos/temp1.mp4"
                 autoPlay
                 loop
                 muted
@@ -160,7 +160,7 @@ export default function Templates() {
             {/* Image */}
             <div className="flex-1 lg:w-1/2">
               <video
-                src="/temp2.mp4"
+                src="/videos/temp2.mp4"
                 autoPlay
                 loop
                 muted
@@ -212,7 +212,7 @@ export default function Templates() {
             {/* Image */}
             <div className="flex-1 lg:w-1/2">
               <video
-                src="/temp3.mp4"
+                src="/videos/temp3.mp4"
                 autoPlay
                 loop
                 muted

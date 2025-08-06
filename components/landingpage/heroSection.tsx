@@ -167,7 +167,7 @@ export const HeroSection = () => {
                             </div>
                             <div className="flex-1 lg:w-1/2">
                                 <video
-                                    src="/Syntax.mp4"
+                                    src="/videos/Syntax.mp4"
                                     autoPlay
                                     loop
                                     muted
@@ -217,7 +217,7 @@ export const HeroSection = () => {
                             </div>
                             <div className="flex-1 lg:w-1/2">
                                 <video
-                                    src="/temp1.mp4"
+                                    src="/videos/temp1.mp4"
                                     autoPlay
                                     loop
                                     muted
@@ -269,7 +269,7 @@ export const HeroSection = () => {
                             {/* Image */}
                             <div className="flex-1 lg:w-1/2">
                                 <video
-                                    src="/temp2.mp4"
+                                    src="/videos/temp2.mp4"
                                     autoPlay
                                     loop
                                     muted
@@ -321,7 +321,7 @@ export const HeroSection = () => {
                             {/* Image */}
                             <div className="flex-1 lg:w-1/2">
                                 <video
-                                    src="/temp3.mp4"
+                                    src="/videos/temp3.mp4"
                                     autoPlay
                                     loop
                                     muted
