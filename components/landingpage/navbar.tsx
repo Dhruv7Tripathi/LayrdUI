@@ -14,7 +14,7 @@ export default function Navbar() {
   return (
     <nav
       className={cn(
-        "w-full transition-all border-b border-neutral-800/50 bg-neutral-900/40 shadow-lg backdrop-blur-md sticky top-0 z-50 duration-300",
+        "w-full transition-all border-b border-neutral-800/50 bg-black shadow-lg backdrop-blur-md sticky top-0 z-50 duration-300",
       )}
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
@@ -50,28 +50,19 @@ export default function Navbar() {
 
             className="hidden md:flex items-center space-x-4"
           >
-            {/* <div >
-              <Button variant="ghost" size="sm" asChild>
-                <Link href="#">Sign In</Link>
-              </Button>
-            </div>
-            <div>
-              <Button size="sm" asChild>
-                <Link href="#">Get Started</Link>
-              </Button>
-            </div> */}
             <div className="flex items-center ml-24 mr-24 gap-4 ">
               <Link href="https://github.com/dhruv7tripathi" >
                 <SiGithub size={20} />
               </Link>
-              <Link href="https://twitter.com/dhruvtripathi77">
+              <Link
+                className="ml-2"
+                href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
               </Link>
               <Themetoggle />
             </div>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
             className="md:hidden p-2"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -111,23 +102,15 @@ export default function Navbar() {
                 <div
                   className="pt-4 border-t space-y-2"
                 >
-                  {/* <div >
-                    <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                      <Link href="#" onClick={() => setIsMenuOpen(false)}>
-                        Sign In
-                      </Link>
-                    </Button>
-                  </div>
-                  <div >
-                    <Button size="sm" className="w-full" asChild>
-                      <Link href="#" onClick={() => setIsMenuOpen(false)}>
-                        Get Started
-                      </Link>
-                    </Button>
-                  </div> */}
                   <div>
-                    <SiGithub size={24} />
-                    <SiX size={18} />
+                    <Link href="https://github.com/dhruv7tripathi" >
+                      <SiGithub size={20} />
+                    </Link>
+                    <Link
+                      className="ml-2"
+                      href="https://twitter.com/dhruvtripathi77">
+                      <SiX size={18} />
+                    </Link>
                     <Themetoggle />
 
                   </div>
