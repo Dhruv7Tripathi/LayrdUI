@@ -69,6 +69,6 @@ export const eliteItems = [
   { name: 'SideFolio', href: '/products/sidefolio' },
   { name: 'Simple Portfolio', href: '/products/animated-temp' },
   { name: 'SaaS Landing Page', href: '/products/saas-template' },
-  { name: 'Quizzer', href: '/products/quizzer' },
+  { name: 'Quizzer Template', href: '/products/quizzer' },
   { name: 'AI-Agent', href: '/products/ai-agent' },
 ];

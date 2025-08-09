@@ -1,76 +1,193 @@
+// "use client"
+// import { motion } from "framer-motion"
+// import {
+//   IconBrandTwitter,
+//   IconBrandGithub,
+//   IconBrandLinkedin,
+//   IconBrandDiscord,
+// } from "@tabler/icons-react"
+// const footerLinks = {
+//   socials: [
+//     { name: "Twitter", href: "/https://twitter.com/dhruvtripathi77", icon: IconBrandTwitter },
+//     { name: "LinkedIn", href: "https://www.linkedin.com/in/dhruv-tripathi-9848792aa/", icon: IconBrandLinkedin },
+//     { name: "GitHub", href: "/https://github.com/dhruv7tripathi", icon: IconBrandGithub },
+//     { name: "Discord", href: "#", icon: IconBrandDiscord },
+//   ],
+// }
+
+// export const Footer = () => {
+//   return (
+//     <footer className="relative bg-background border-b text-white overflow-hidden">
+//       <div className="flex items-center justify-center pointer-events-none">
+//         <motion.div
+//           initial={{ opacity: 0, scale: 0.8 }}
+//           whileInView={{ opacity: 1, scale: 1 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 1.5, ease: "easeOut" }}
+//           className="text-[8rem] sm:text-[16rem] md:text-[20rem] lg:text-[19rem]  font-bold  text-gray-600/10 select-none "
+//         // style={{ fontFamily: "sans-serif" }}
+//         >
+//           LayrdUI
+//         </motion.div>
+//       </div>
+
+//       <div className="relative z-10 mx-auto max-w-6xl px-6 py-16 lg:py-20">
+//         <motion.div
+//           initial={{ scaleX: 0 }}
+//           whileInView={{ scaleX: 1 }}
+//           viewport={{ once: true }}
+//           transition={{ duration: 1, delay: 0.5 }}
+//           className="mt-16 pt-8 border-t border-gray-800 origin-left"
+//         >
+//           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
+//             <motion.p
+//               initial={{ opacity: 0, y: 20 }}
+//               whileInView={{ opacity: 1, y: 0 }}
+//               viewport={{ once: true }}
+//               transition={{ duration: 0.6, delay: 0.7 }}
+//               className="text-gray-400 text-sm"
+//             >
+//               Built with ❤️ for developers worldwide
+//             </motion.p>
+//             <motion.div
+//               initial={{ opacity: 0, y: 20 }}
+//               whileInView={{ opacity: 1, y: 0 }}
+//               viewport={{ once: true }}
+//               transition={{ duration: 0.6, delay: 0.8 }}
+//               className="flex items-center gap-4"
+//             >
+//               {footerLinks.socials.slice(0, 4).map((social) => (
+//                 <motion.a
+//                   key={social.name}
+//                   href={social.href}
+//                   whileHover={{ scale: 1.2, y: -2 }}
+//                   whileTap={{ scale: 0.9 }}
+//                   className="text-gray-400 hover:text-white transition-colors duration-200"
+//                   aria-label={social.name}
+//                 >
+//                   <social.icon size={20} />
+//                 </motion.a>
+//               ))}
+//             </motion.div>
+//           </div>
+//         </motion.div>
+//       </div>
+//     </footer>
+//   )
+// }
 "use client"
-import { motion } from "framer-motion"
+
+import Link from "next/link"
 import {
   IconBrandTwitter,
   IconBrandGithub,
   IconBrandLinkedin,
-  IconBrandDiscord,
 } from "@tabler/icons-react"
-const footerLinks = {
-  socials: [
-    { name: "Twitter", href: "/https://twitter.com/dhruvtripathi77", icon: IconBrandTwitter },
-    { name: "LinkedIn", href: "https://www.linkedin.com/in/dhruv-tripathi-9848792aa/", icon: IconBrandLinkedin },
-    { name: "GitHub", href: "/https://github.com/dhruv7tripathi", icon: IconBrandGithub },
-    { name: "Discord", href: "#", icon: IconBrandDiscord },
-  ],
-}
-
+import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
-    <footer className="relative bg-background border-b text-white overflow-hidden">
-      <div className="flex items-center justify-center pointer-events-none">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1.5, ease: "easeOut" }}
-          className="text-[8rem] sm:text-[16rem] md:text-[20rem] lg:text-[19rem]  font-bold  text-gray-600/10 select-none "
-        // style={{ fontFamily: "sans-serif" }}
-        >
-          LayrdUI
-        </motion.div>
-      </div>
+    <footer className="bg-white dark:bg-black">
 
-      <div className="relative z-10 mx-auto max-w-6xl px-6 py-16 lg:py-20">
-        <motion.div
-          initial={{ scaleX: 0 }}
-          whileInView={{ scaleX: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1, delay: 0.5 }}
-          className="mt-16 pt-8 border-t border-gray-800 origin-left"
-        >
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.7 }}
-              className="text-gray-400 text-sm"
-            >
-              Built with ❤️ for developers worldwide
-            </motion.p>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.8 }}
-              className="flex items-center gap-4"
-            >
-              {footerLinks.socials.slice(0, 4).map((social) => (
-                <motion.a
-                  key={social.name}
-                  href={social.href}
-                  whileHover={{ scale: 1.2, y: -2 }}
-                  whileTap={{ scale: 0.9 }}
-                  className="text-gray-400 hover:text-white transition-colors duration-200"
-                  aria-label={social.name}
+      <div className="border-t ">
+        <div className="mx-auto max-w-8xl ml-12 border-t px-4 py-12 lg:py-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
+            <div className="lg:col-span-1 ml-20">
+              <Link
+                href="/"
+                aria-label="home"
+                className=" flex items-center space-x-4">
+                <StackedLayersLogo />
+                <span className='text-2xl font-bold'>LayrdUI</span>
+              </Link>
+              <p className="text-muted-foreground mt-4 mb-6 text-sm leading-relaxed">
+                Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship
+                faster with our production-ready blocks.
+              </p>
+              <div className="flex space-x-4">
+                <Link
+                  href="https://twitter.com/dhruvtripathi77"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                  aria-label="Twitter"
                 >
-                  <social.icon size={20} />
-                </motion.a>
-              ))}
-            </motion.div>
+                  <IconBrandTwitter size={20} />
+                </Link>
+                <Link
+                  href="/https:github.com/dhruv7tripathi"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                  aria-label="GitHub"
+                >
+                  <IconBrandGithub size={20} />
+                </Link>
+                <Link
+                  href="https://www.linkedin.com/in/dhruv-tripathi-9848792aa/"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                  aria-label="LinkedIn"
+                >
+                  <IconBrandLinkedin size={20} />
+                </Link>
+              </div>
+            </div>
+
+            <div className="flex justify-end mr-28 mx-auto lg:col-span-2">
+              <div className="flex space-x-24">
+                <ul className="space-y-3 text-sm">
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Home
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Components Pack
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Templates
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/docs/install-nextjs" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Docs
+                    </Link>
+                  </li>
+                </ul>
+
+                <ul className="space-y-3 text-sm">
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Getting Started
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Terms & Conditions
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                      Privacy Policy
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
-        </motion.div>
+        </div>
+      </div>
+      <div className="hidden w-full items-center justify-center md:flex">
+        <h1 className="select-none bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
+          Layrd UI
+        </h1>
+      </div>
+      <div className="border-t-border-gray-200">
+        <div className="mx-auto max-w-6xl px-6 py-6 flex justify-center items-center">
+          <h1 className="flex items-center gap-2 text-center">
+            Made with
+            <span className="animate-pulse">❤️</span>
+            heart by this guy
+          </h1>
+        </div>
       </div>
     </footer>
   )

@@ -83,10 +83,12 @@ export default function Navbar() {
               <Link href="https://github.com/dhruv7tripathi" >
                 <SiGithub size={20} />
               </Link>
-              <Themetoggle />
-              <Link href="https://twitter.com/dhruvtripathi77">
+              <Link
+                className="ml-2"
+                href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
               </Link>
+              <Themetoggle />
             </div>
           </div>
 
@@ -145,9 +147,15 @@ export default function Navbar() {
                     </Button>
                   </div> */}
                   <div>
+                    <Link href="https://github.com/dhruv7tripathi" >
+                      <SiGithub size={20} />
+                    </Link>
+                    <Link
+                      className="ml-2"
+                      href="https://twitter.com/dhruvtripathi77">
+                      <SiX size={18} />
+                    </Link>
                     <Themetoggle />
-                    <SiX size={18} />
-                    <SiGithub size={24} />
 
                   </div>
                 </div>
