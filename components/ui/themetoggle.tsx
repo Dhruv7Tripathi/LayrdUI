@@ -15,8 +15,8 @@ export function Themetoggle() {
       )}
       onClick={() => setTheme(theme === "light" ? "dark" : "light")}
     >
-      <RxMoon size={28} className="hidden h-[18px] w-[18px] dark:block" />
-      <RxSun size={28} className="block h-[18px] w-[18px] dark:hidden" />
+      <RxMoon size={30} className="hidden h-[20px] w-[20px] dark:block" />
+      <RxSun size={30} className="block h-[20px] w-[20px] dark:hidden" />
     </button>
   );
 }

@@ -64,7 +64,7 @@ export const primaryItems = [
   { name: 'Navbars', href: '/components/navbars' },
 ];
 export const eliteItems = [
-  { name: 'SaaS Landing Page', href: '/products/saas-template' },
+  { name: 'SaaS Template', href: '/products/saas-template' },
   { name: 'Minimal Portfolio', href: '/products/minimal-portfolio' },
   { name: 'SideFolio', href: '/products/sidefolio' },
   // { name: 'Dillon Portfolio', href: '/products/dillon-portfolio' },
