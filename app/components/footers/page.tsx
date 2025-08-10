@@ -1,5 +1,5 @@
 import React from "react";
-import Animatedform from "./_components/preview";
+import FooterPreview from "./_components/preview";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "Motion UI React",
     "Frontend Engineer Tools",
   ],
-  authors: [{ name: "Dhruv Tripathi", url: "https://dhruvtripathi77.in" }],
+  authors: [{ name: "Dhruv Tripathi", url: "https://dhruvtripathi.in" }],
   creator: "Dhruv Tripathi",
   publisher: "Dhruv Tripathi",
   openGraph: {
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "LayrdUI",
     images: [
       {
-        url: "https://LayrdUI.in/LayrdUI-ogimage-v2.png",
+        url: "https://layrd.vercel.app/LayrdUI-ogimage-v2.png",
         width: 1200,
         height: 630,
         alt: "LayrdUI Open Graph Image",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   category: "developer",
 };
 const Page = () => {
-  return <Animatedform />;
+  return <FooterPreview />;
 };
 
 export default Page;

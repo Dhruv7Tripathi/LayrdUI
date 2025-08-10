@@ -4,7 +4,9 @@ import Link from "next/link"
 import { useState } from "react"
 import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
-import { Themetoggle } from '../ui/themetoggle';
+// import { Themetoggle } from '../ui/themetoggle';
+import ThemeToggleButton from "../ui/theme-toggle-button"
+
 import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
@@ -14,7 +16,7 @@ export default function Navbar() {
   return (
     <nav
       className={cn(
-        "w-full transition-all border-b border-neutral-800/50 bg-black shadow-lg backdrop-blur-md sticky top-0 z-50 duration-300",
+        "w-full transition-all border-b border-neutral-400 dark:border-neutral-800/50 dark:bg-black bg-white shadow-lg backdrop-blur-md sticky top-0 z-50 duration-300",
       )}
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">
@@ -59,7 +61,7 @@ export default function Navbar() {
                 href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
               </Link>
-              <Themetoggle />
+              <ThemeToggleButton />
             </div>
           </div>
 
@@ -111,7 +113,7 @@ export default function Navbar() {
                       href="https://twitter.com/dhruvtripathi77">
                       <SiX size={18} />
                     </Link>
-                    <Themetoggle />
+                    <ThemeToggleButton />
 
                   </div>
                 </div>
