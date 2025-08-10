@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/landingpage/navbar";
 import { Footer } from "@/components/landingpage/footer";
-import PrimaryItems from "@/components/landingpage/primaryItems";
-import { ScrollArea } from "@/components/ui/scroll-area";
 export const metadata: Metadata = {
   title: "LayrdUI - Beautiful Templates and Components",
   description: " Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship faster with our production-ready blocks.",

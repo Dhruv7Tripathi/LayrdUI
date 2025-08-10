@@ -25,7 +25,7 @@ import { CodeBlock } from "@/components/code/CodeBlock";
 // import PropsTable from "@/components/content/props-table";
 import { Footer } from "./footer";
 
-const footer = () => {
+const FooterPreview = () => {
   const [sourceCode, setSourceCode] = useState(false);
   const [sourceManual, setSourceManual] = useState(true);
   const { previous, next } = getNavigationFeaturedItems(title);
@@ -92,4 +92,4 @@ const footer = () => {
   );
 };
 
-export default footer;
+export default FooterPreview;
