@@ -2,7 +2,6 @@ import React from 'react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
-import { motion } from "framer-motion"
 import {
   IconBrandNextjs,
   IconBrandReact,
@@ -10,7 +9,7 @@ import {
   IconBrandTypescript
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";
-
+import FeaturesSection from '@/components/features/saas-feature';
 
 const techs = [
   { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
@@ -83,6 +82,9 @@ const SaaSTemplate = () => {
           </div>
         </div>
 
+      </div>
+      <div>
+        <FeaturesSection />
       </div>
     </div>
   )

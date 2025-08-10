@@ -23,7 +23,7 @@ const SimplePortfolio = () => {
     <div className=' bg-black'>
       <div className='flex flex-row items-center justify-between'>
         <div className='flex flex-col ml-6 mt-4'>
-          <h1 className='text-4xl font-bold'>SaaS Template</h1>
+          <h1 className='text-4xl font-bold'>Simple Portfolio</h1>
           <p className='text-neutral-400 mt-6'>
             A modern SaaS template built with Next.js, TypeScript, and Tailwind CSS.
             <br />
