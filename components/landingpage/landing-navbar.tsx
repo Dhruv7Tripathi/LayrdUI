@@ -70,16 +70,6 @@ export default function Navbar() {
 
             className="hidden md:flex items-center space-x-4"
           >
-            {/* <div >
-              <Button variant="ghost" size="sm" asChild>
-                <Link href="#">Sign In</Link>
-              </Button>
-            </div>
-            <div>
-              <Button size="sm" asChild>
-                <Link href="#">Get Started</Link>
-              </Button>
-            </div> */}
             <div className="flex items-center ml-24 mr-24 gap-4 ">
               <Link href="https://github.com/dhruv7tripathi" >
                 <SiGithub size={20} />
@@ -93,7 +83,6 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
             className="md:hidden p-2"
             onClick={() => setIsMenuOpen(!isMenuOpen)}

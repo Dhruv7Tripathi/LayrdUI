@@ -1,15 +1,15 @@
 export const navItems = [
   {
     name: "Components Pack",
-    href: "/products"
+    href: "/components/footers"
   },
   {
-    name: "Docs",
-    href: "/intro"
+    name: "Pricing",
+    href: "/pricing"
   },
   {
     name: "Templates",
-    href: "/pro"
+    href: "/products"
   }
 ]
 
