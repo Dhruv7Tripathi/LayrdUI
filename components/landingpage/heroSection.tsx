@@ -64,7 +64,7 @@ export const HeroSection = () => {
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight"
+                            className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl  font-bold tracking-tight leading-tight"
                         >
                             Ship <Cover className="font-serif">Faster</Cover>
                             <br />
@@ -88,18 +88,21 @@ export const HeroSection = () => {
                             className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 sm:justify-center lg:mt-12 px-4"
                         >
                             <motion.div transition={{ type: "spring", stiffness: 400, damping: 17 }}>
-                                <Button size="lg" className="text-base w-full sm:w-auto">
+                                <Button
+                                    size="lg"
+                                    className="text-lg px-8 py-5 w-[18rem] sm:w-auto"
+                                >
                                     <Link href="/products">Start Building</Link>
                                 </Button>
                             </motion.div>
 
                             <motion.div
-                                whileHover={{ scale: 1.03 }}
+                                // whileHover={{ scale: 1.03 }}
                                 transition={{ type: "spring", stiffness: 400, damping: 17 }}
                             >
                                 <Button
                                     size="lg"
-                                    className="text-base w-full sm:w-auto bg-white dark:bg-black text-neutral-900 dark:text-neutral-100 group"
+                                    className="text-lg w-full sm:w-auto bg-white dark:bg-black text-neutral-900 dark:text-neutral-100 group"
                                 >
                                     <Link href="/docs/intro" className="flex items-center">
                                         Browse Docs
@@ -107,7 +110,7 @@ export const HeroSection = () => {
                                             whileHover={{ x: 4 }}
                                             transition={{ type: "spring", stiffness: 300, damping: 20 }}
                                         >
-                                            <ChevronRight className="ml-2 size-4 transition-transform group-hover:translate-x-1" />
+                                            <ChevronRight className="ml-2 size-5 transition-transform group-hover:translate-x-3" />
                                         </motion.span>
                                     </Link>
                                 </Button>
@@ -118,7 +121,7 @@ export const HeroSection = () => {
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.9, ease: "easeOut" }}
-                            className="mt-12 sm:mt-16 lg:mt-20"
+                            className="mt-12 sm:mt-16 lg:mt-16"
                         >
                             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-6 opacity-60">
                                 <Nextjs fontSize={30} />
