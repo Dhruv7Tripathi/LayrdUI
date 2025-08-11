@@ -6,7 +6,7 @@ import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
 // import { Themetoggle } from '../ui/themetoggle';
 import ThemeToggleButton from "../ui/theme-toggle-button"
-
+import DocumentSearch from "./search"
 import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
@@ -53,6 +53,7 @@ export default function Navbar() {
             className="hidden md:flex items-center space-x-4"
           >
             <div className="flex items-center ml-24 mr-24 gap-4 ">
+              <DocumentSearch />
               <Link href="https://github.com/dhruv7tripathi" >
                 <SiGithub size={20} />
               </Link>
