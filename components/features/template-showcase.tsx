@@ -25,7 +25,7 @@ export function FeatureStepsDemo() {
   return (
     <FeatureSteps
       features={features}
-      title="Showcase"
+      title="Let's check this out"
       autoPlayInterval={4000}
       imageHeight="h-[500px]"
     />

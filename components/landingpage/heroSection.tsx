@@ -14,21 +14,7 @@ import Motion from "../icons/Motion"
 import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
 import { ChevronRight } from 'lucide-react';
-import {
-    IconBrandNextjs,
-    IconBrandReact,
-    IconBrandTailwind,
-    IconBrandTypescript
-} from "@tabler/icons-react";
-import { Tags, TagItem } from "@/components/ui/tags";
 import { FeatureStepsDemo } from "../features/template-showcase";
-
-const techs = [
-    { name: 'NextJS', logo: <IconBrandNextjs size={28} /> },
-    { name: 'React', logo: <IconBrandReact size={28} /> },
-    { name: 'Tailwind', logo: <IconBrandTailwind size={28} /> },
-    { name: 'Typescript', logo: <IconBrandTypescript size={28} /> }
-]
 
 export const HeroSection = () => {
     return (

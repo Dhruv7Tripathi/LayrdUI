@@ -9,22 +9,22 @@ export const navItems = [
   },
   {
     name: "Templates",
-    href: "/products"
+    href: "/templates"
   }
 ]
 
 export const faqData = [
   {
     question: "What is the purpose of this website?",
-    answer: "This website helps users discover and buy the best products curated from multiple sources.",
+    answer: "This website helps users discover and buy the best templates curated from multiple sources.",
   },
   {
     question: "How do I contact support?",
     answer: "You can contact support via our support page or by emailing support@example.com.",
   },
   {
-    question: "How do I find the best products?",
-    answer: "We use smart filtering and user reviews to show you top-rated products.",
+    question: "How do I find the best templates?",
+    answer: "We use smart filtering and user reviews to show you top-rated templates.",
   },
   {
     question: "Can I return a product?",
@@ -64,11 +64,11 @@ export const primaryItems = [
   { name: 'Navbars', href: '/components/navbars' },
 ];
 export const eliteItems = [
-  { name: 'SaaS Template', href: '/products/saas-template' },
-  { name: 'Minimal Portfolio', href: '/products/minimal-portfolio' },
-  { name: 'SideFolio', href: '/products/sidefolio' },
-  // { name: 'Dillon Portfolio', href: '/products/dillon-portfolio' },
-  { name: 'Simple Portfolio', href: '/products/Simple-portfolio' },
-  { name: 'Quizzer Template', href: '/products/quizzer' },
-  { name: 'AI-Agent', href: '/products/ai-agent' },
+  { name: 'SaaS Template', href: '/templates/saas-template' },
+  { name: 'Minimal Portfolio', href: '/templates/minimal-portfolio' },
+  { name: 'SideFolio', href: '/templates/sidefolio' },
+  // { name: 'Dillon Portfolio', href: '/templates/dillon-portfolio' },
+  { name: 'Simple Portfolio', href: '/templates/Simple-portfolio' },
+  { name: 'Quizzer Template', href: '/templates/quizzer' },
+  { name: 'AI-Agent', href: '/templates/ai-agent' },
 ];

@@ -19,7 +19,7 @@ const PLANS = [
     name: 'Basic Templates',
     info: 'All the components that are freely available',
     price: {
-      monthly: 7,
+      monthly: 0,
       yearly: Math.round(7 * 12 * (1 - 0.12)),
     },
     features: [
@@ -41,8 +41,8 @@ const PLANS = [
     name: 'Custom Templates',
     info: 'For small businesses',
     price: {
-      monthly: 17.99,
-      yearly: Math.round(17.99 * 12 * (1 - 0.12)),
+      monthly: 39.99,
+      yearly: Math.round(39.99 * 12 * (1 - 0.12)),
     },
     features: [
       { id: 'pro-f1', text: 'Up to 500 Blog Posts', limit: '500 tags' },
@@ -63,8 +63,8 @@ const PLANS = [
     name: 'Custom Components',
     info: 'For large organizations',
     price: {
-      monthly: 69.99,
-      yearly: Math.round(49.99 * 12 * (1 - 0.12)),
+      monthly: 99.99,
+      yearly: Math.round(99.99 * 12 * (1 - 0.12)),
     },
     features: [
       { id: 'business-f1', text: 'Unlimited Blog Posts' },

@@ -19,7 +19,7 @@ const techs = [
 ]
 const SaaSTemplate = () => {
   return (
-    <div className=' bg-black'>
+    <div className=' bg-black mr-24'>
       <div className='flex flex-row items-center justify-between'>
         <div className='flex flex-col ml-6 mt-4'>
           <h1 className='text-4xl font-bold'>SaaS Template</h1>
