@@ -6,7 +6,6 @@ import Navbar from "./landing-navbar"
 import { Cover } from "../ui/cover"
 import { motion } from "framer-motion"
 import { Spotlight } from "../ui/spotlight-new"
-import { FeaturesSectionWithHoverEffects } from "./feature-section"
 import { Footer } from "./landing-footer"
 import { FAQSection } from "./faq"
 import Nextjs from "../icons/Nextjs"
@@ -33,7 +32,7 @@ const techs = [
 
 export const HeroSection = () => {
     return (
-        <div className="bg-white/[0.96] dark:bg-black/[0.96] ">
+        <div className="bg-white/[0.96] dark:bg-neutral-900/[1.96] ">
             <Navbar />
             <Spotlight />
 
@@ -136,7 +135,6 @@ export const HeroSection = () => {
                 </section>
 
                 <FeatureStepsDemo />
-                <FeaturesSectionWithHoverEffects />
                 <FAQSection />
                 <Footer />
             </main>

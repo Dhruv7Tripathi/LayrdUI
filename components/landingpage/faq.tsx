@@ -62,7 +62,7 @@ export const FAQSection = () => {
   }
 
   return (
-    <section className="bg-black text-white py-20 px-6 sm:px-12">
+    <section className="dark:bg-neutral-900/[1.98] bg-white dark:text-white text-black py-20 px-6 sm:px-12">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
         {/* Left Heading */}
         <div>
