@@ -10,7 +10,7 @@ import {
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";
 import FeaturesSection from '@/components/features/ai-agent';
-
+import Cta from '@/components/layout/cta';
 const techs = [
   { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
   { name: 'React', logo: <IconBrandReact size={34} /> },
@@ -84,6 +84,7 @@ const AIAgent = () => {
 
       </div>
       <FeaturesSection />
+      {/* <Cta /> */}
     </div>
   )
 }
