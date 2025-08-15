@@ -20,7 +20,7 @@ const PLANS = [
     info: 'All the components that are freely available',
     price: {
       monthly: 0,
-      yearly: Math.round(7 * 12 * (1 - 0.12)),
+      yearly: 0,
     },
     features: [
       { id: 'basic-f1', text: 'Up to 3 Blog posts', limit: '100 tags' },

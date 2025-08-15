@@ -99,7 +99,6 @@ const PricingPreview = () => {
 
   return (
     <>
-      {/* Footer 1 Section */}
       <MainContentContainer>
         <MainTitle title={title} description={description} />
         <ToggleButtonGroup
@@ -153,8 +152,8 @@ const PricingPreview = () => {
             <Dependencies step={4} title="Update the import paths to match your project setup" />
           </>
         )}
+        <ComponentNavigation previous={nav.previous} next={nav.next} />
       </MainContentContainer>
-      <ComponentNavigation previous={nav.previous} next={nav.next} />
 
     </>
   );

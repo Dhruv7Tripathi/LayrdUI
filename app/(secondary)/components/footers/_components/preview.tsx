@@ -35,7 +35,7 @@ import { Footer } from "./footer";
 import Footer2 from "./footer2";
 
 const FooterPreview = () => {
-  // Separate states for each footer preview
+
   const [sourceCode1, setSourceCode1] = useState(false);
   const [sourceManual1, setSourceManual1] = useState(true);
   const [sourceCode2, setSourceCode2] = useState(false);
@@ -46,7 +46,6 @@ const FooterPreview = () => {
 
   return (
     <>
-      {/* Footer 1 Section */}
       <MainContentContainer>
         <MainTitle title={title} description={description} />
         <ToggleButtonGroup
@@ -98,7 +97,6 @@ const FooterPreview = () => {
         )}
       </MainContentContainer>
 
-      {/* Footer 2 Section */}
       <MainContentContainer>
         <MainTitle title={title2} description={description2} />
         <ToggleButtonGroup

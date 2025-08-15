@@ -1,64 +1,92 @@
-import {
-  IconBrandNextjs,
-  IconBrandNodejs,
-  IconBrandReact,
-  IconBrandTailwind,
-} from "@tabler/icons-react";
-import { HoverEffect } from "../ui/card-hover-effect";
-import { TagItem } from "@/components/ui/tags";
+import * as React from "react"
 
-export function CardHoverEffectDemo() {
+import { cn } from "@/lib/utils"
+
+function Card({ className, ...props }: React.ComponentProps<"div">) {
   return (
-    <div >
-      <HoverEffect
-        items={projects.map((project) => ({
-          title: project.title,
-          description: project.description,
-          link: project.link,
-          tags: project.tags.map((tag) => {
-            const tech = techs.find((t) => t.name === tag);
-            return tech ? <TagItem key={tag} item={tech} /> : null;
-          }),
-        }))}
-      />
-    </div>
-  );
+    <div
+      data-slot="card"
+      className={cn(
+        "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        className
+      )}
+      {...props}
+    />
+  )
 }
 
-export const techs = [
-  { name: "NextJS", logo: <IconBrandNextjs size={28} /> },
-  { name: "React", logo: <IconBrandReact size={28} /> },
-  { name: "Tailwind", logo: <IconBrandTailwind size={28} /> },
-  { name: "NodeJS", logo: <IconBrandNodejs size={28} /> },
-];
+function CardHeader({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-header"
+      className={cn(
+        "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-1.5 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        className
+      )}
+      {...props}
+    />
+  )
+}
 
-export const projects = [
-  {
-    title: "Project1",
-    description:
-      "A streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more.",
-    link: "https://Project1.com",
-    tags: ["React", "Tailwind", "NextJS"],
-  },
-  {
-    title: "Project2",
-    description:
-      "A multinational technology company that specializes in Internet-related services and products.",
-    link: "https://Project2.com",
-    tags: ["React", "NodeJS"],
-  },
-  {
-    title: "Project3",
-    description:
-      "A multinational technology company focusing on e-commerce, cloud computing, digital streaming, and AI.",
-    link: "https://Project3.com",
-    tags: ["React", "NodeJS", "Tailwind"],
-  },
-  {
-    title: "Project4",
-    description:
-      "A multinational technology company that develops and sells computer software, electronics, and services.",
-    link: "https://Project4.com",
-    tags: ["NextJS", "Tailwind"],
-  },
-];
+function CardTitle({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-title"
+      className={cn("leading-none font-semibold", className)}
+      {...props}
+    />
+  )
+}
+
+function CardDescription({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-description"
+      className={cn("text-muted-foreground text-sm", className)}
+      {...props}
+    />
+  )
+}
+
+function CardAction({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-action"
+      className={cn(
+        "col-start-2 row-span-2 row-start-1 self-start justify-self-end",
+        className
+      )}
+      {...props}
+    />
+  )
+}
+
+function CardContent({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-content"
+      className={cn("px-6", className)}
+      {...props}
+    />
+  )
+}
+
+function CardFooter({ className, ...props }: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="card-footer"
+      className={cn("flex items-center px-6 [.border-t]:pt-6", className)}
+      {...props}
+    />
+  )
+}
+
+export {
+  Card,
+  CardHeader,
+  CardFooter,
+  CardTitle,
+  CardAction,
+  CardDescription,
+  CardContent,
+}
