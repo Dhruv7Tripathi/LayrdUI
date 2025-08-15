@@ -3,15 +3,15 @@ import Link from 'next/link'
 const Cta = () => {
   return (
     <section className="text-white py-12 px-6 md:px-16">
-      <div className="max-w-8xl dark:bg-neutral-950 mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 border border-neutral-800 border-dashed rounded-lg overflow-hidden">
+      <div className="max-w-8xl justify-center items-center dark:bg-neutral-950 mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 border border-neutral-700 border-dashed rounded-lg overflow-hidden">
 
-        <div className="p-8 flex flex-col justify-center">
+        <div className="p-8 flex flex-col">
           <h2 className="text-3xl md:text-3xl font-bold leading-snug">
             Want a professional, extraordinary website tailored to your needs? {" "}
             <span className="text-white font-extrabold">Get in touch</span>
           </h2>
           <p className="mt-4 text-gray-300">
-            We've helped thousands of <span className="text-blue-400">founders and teams</span> build their products
+            We've helped thousands of <span className="text-white font-serif">founders and teams</span> build their products
             and apps from scratch, and we can help you too.
           </p>
           <Link href="https://twitter.com/dhruvtripathi77">

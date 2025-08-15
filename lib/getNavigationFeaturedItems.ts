@@ -1,7 +1,7 @@
-import { eliteItems } from "@/contants";
+import { primaryItems } from "@/contants";
 
 export const getNavigationFeaturedItems = (title: string) => {
-  const sorted = [...eliteItems].sort((a, b) => a.name.localeCompare(b.name));
+  const sorted = [...primaryItems].sort((a, b) => a.name.localeCompare(b.name));
   const index = sorted.findIndex(item => item.name === title);
 
   const previous = index > 0
