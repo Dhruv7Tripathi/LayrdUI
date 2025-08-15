@@ -9,8 +9,7 @@ import {
   routepoint,
   commandMap,
   utilcode,
-  packagesMap,
-  // footerProps,
+  packagesMap
 } from "./show-code";
 import {
   code2,
@@ -20,8 +19,7 @@ import {
   routepoint2,
   commandMap2,
   utilcode2,
-  // packagesMap,
-  // footerProps,
+  packagesMap as packagesMap2
 } from "./show-code-f2";
 import ToggleButtonGroup from "@/components/content/togglebuttongroup";
 import MainTitle from "@/components/content/maintitle";
@@ -33,30 +31,33 @@ import { ComponentSource } from "@/components/code/componentsource";
 import { CommandBlock } from "@/components/code/command-block";
 import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
-// import PropsTable from "@/components/content/props-table";
 import { Footer } from "./footer";
 import Footer2 from "./footer2";
 
 const FooterPreview = () => {
-  const [sourceCode, setSourceCode] = useState(false);
-  const [sourceManual, setSourceManual] = useState(true);
-  const { previous, next } = getNavigationFeaturedItems(title);
+  // Separate states for each footer preview
+  const [sourceCode1, setSourceCode1] = useState(false);
+  const [sourceManual1, setSourceManual1] = useState(true);
+  const [sourceCode2, setSourceCode2] = useState(false);
+  const [sourceManual2, setSourceManual2] = useState(true);
+
+  const nav1 = getNavigationFeaturedItems(title);
+  const nav2 = getNavigationFeaturedItems(title2);
 
   return (
     <>
+      {/* Footer 1 Section */}
       <MainContentContainer>
         <MainTitle title={title} description={description} />
         <ToggleButtonGroup
-          sourceCode={sourceCode}
-          setSourceCode={setSourceCode}
+          sourceCode={sourceCode1}
+          setSourceCode={setSourceCode1}
           routepoint={routepoint}
         />
-        {!sourceCode ? (
-          <>
-            <PreviewComponentContainer>
-              <Footer />
-            </PreviewComponentContainer>
-          </>
+        {!sourceCode1 ? (
+          <PreviewComponentContainer>
+            <Footer />
+          </PreviewComponentContainer>
         ) : (
           <CodeBlock
             fileName={`${title.replace(/\s+/g, "")}Example.tsx`}
@@ -64,10 +65,10 @@ const FooterPreview = () => {
           />
         )}
         <ToggleManualCli
-          sourceManual={sourceManual}
-          setSourceManual={setSourceManual}
+          sourceManual={sourceManual1}
+          setSourceManual={setSourceManual1}
         />
-        {!sourceManual ? (
+        {!sourceManual1 ? (
           <CommandBlock
             npmCommand={commandMap.npm}
             pnpmCommand={commandMap.pnpm}
@@ -85,38 +86,30 @@ const FooterPreview = () => {
               />
             </Dependencies>
             <Dependencies step={2} title="Add util file">
-              <CodeBlock fileName={`lib/util.ts`} code={utilcode} />
+              <CodeBlock fileName="lib/util.ts" code={utilcode} />
             </Dependencies>
-            <Dependencies
-              step={3}
-              title="Copy and paste the following code into your project"
-            >
+            <Dependencies step={3} title="Copy and paste the following code into your project">
               <ComponentSource>
                 <CodeBlock fileName={`${routepoint}.tsx`} code={code} />
               </ComponentSource>
             </Dependencies>
-            <Dependencies
-              step={4}
-              title="Update the import paths to match your project setup"
-            ></Dependencies>
+            <Dependencies step={4} title="Update the import paths to match your project setup" />
           </>
         )}
-        {/* <PropsTable propsData={footerProps} /> */}
-        {/* <ComponentNavigation previous={previous} next={next} /> */}
       </MainContentContainer>
+
+      {/* Footer 2 Section */}
       <MainContentContainer>
-        {/* <MainTitle title={title} description={description} /> */}
+        <MainTitle title={title2} description={description2} />
         <ToggleButtonGroup
-          sourceCode={sourceCode}
-          setSourceCode={setSourceCode}
-          routepoint={routepoint}
+          sourceCode={sourceCode2}
+          setSourceCode={setSourceCode2}
+          routepoint={routepoint2}
         />
-        {!sourceCode ? (
-          <>
-            <PreviewComponentContainer>
-              <Footer2 />
-            </PreviewComponentContainer>
-          </>
+        {!sourceCode2 ? (
+          <PreviewComponentContainer>
+            <Footer2 />
+          </PreviewComponentContainer>
         ) : (
           <CodeBlock
             fileName={`${title2.replace(/\s+/g, "")}Example.tsx`}
@@ -124,48 +117,40 @@ const FooterPreview = () => {
           />
         )}
         <ToggleManualCli
-          sourceManual={sourceManual}
-          setSourceManual={setSourceManual}
+          sourceManual={sourceManual2}
+          setSourceManual={setSourceManual2}
         />
-        {!sourceManual ? (
+        {!sourceManual2 ? (
           <CommandBlock
-            npmCommand={commandMap.npm}
-            pnpmCommand={commandMap.pnpm}
-            yarnCommand={commandMap.yarn}
-            bunCommand={commandMap.bun}
+            npmCommand={commandMap2.npm}
+            pnpmCommand={commandMap2.pnpm}
+            yarnCommand={commandMap2.yarn}
+            bunCommand={commandMap2.bun}
           />
         ) : (
           <>
             <Dependencies step={1} title="Install the packages">
               <CommandBlock
-                npmCommand={packagesMap.npm}
-                pnpmCommand={packagesMap.pnpm}
-                yarnCommand={packagesMap.yarn}
-                bunCommand={packagesMap.bun}
+                npmCommand={packagesMap2.npm}
+                pnpmCommand={packagesMap2.pnpm}
+                yarnCommand={packagesMap2.yarn}
+                bunCommand={packagesMap2.bun}
               />
             </Dependencies>
             <Dependencies step={2} title="Add util file">
-              <CodeBlock fileName={`lib/util.ts`} code={utilcode2} />
+              <CodeBlock fileName="lib/util.ts" code={utilcode2} />
             </Dependencies>
-            <Dependencies
-              step={3}
-              title="Copy and paste the following code into your project"
-            >
+            <Dependencies step={3} title="Copy and paste the following code into your project">
               <ComponentSource>
-                <CodeBlock fileName={`${routepoint}.tsx`} code={code2} />
+                <CodeBlock fileName={`${routepoint2}.tsx`} code={code2} />
               </ComponentSource>
             </Dependencies>
-            <Dependencies
-              step={4}
-              title="Update the import paths to match your project setup"
-            ></Dependencies>
+            <Dependencies step={4} title="Update the import paths to match your project setup" />
           </>
         )}
-        {/* <PropsTable propsData={footerProps} /> */}
-        <ComponentNavigation previous={previous} next={next} />
+        <ComponentNavigation previous={nav2.previous} next={nav2.next} />
       </MainContentContainer>
     </>
-
   );
 };
 

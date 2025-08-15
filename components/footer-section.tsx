@@ -57,11 +57,9 @@ export function Footer() {
 	return (
 		<div className="relative z-10 w-full bg-background">
 			<footer className="relative w-full max-w-8xl mx-auto mb-8 px-6 py-12 lg:py-16 border-t rounded-t-4xl bg-[radial-gradient(35%_128px_at_50%_0%,theme(backgroundColor.white/8%),transparent)]">
-				{/* Blur Line */}
 				<div className="absolute top-0 left-1/2 right-1/2 h-px w-1/3 -translate-x-1/2 -translate-y-1/2 rounded-full blur bg-background" />
 
 				<div className="grid gap-12 xl:grid-cols-3 xl:gap-16">
-					{/* Logo + Text */}
 					<div className="space-y-4">
 						<div className="flex items-center gap-4">
 							<div className="flex items-center justify-center h-10 w-10 rounded-md bg-background">
@@ -86,7 +84,6 @@ export function Footer() {
 						</p>
 					</div>
 
-					{/* Footer Links */}
 					<div className="grid grid-cols-2 gap-8 md:grid-cols-4 xl:col-span-2">
 						{footerLinks.map((section, index) => (
 							<AnimatedContainer key={section.label} delay={0.1 + index * 0.1}>
