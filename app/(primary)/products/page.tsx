@@ -1,11 +1,89 @@
 "use client"
 import React from 'react'
 import Templates from '@/components/landingpage/templates'
+import { ComponentPackCard } from '@/components/landingpage/componentsCards'
+
+
+const componentPacks = [
+  {
+    id: "hero-sections",
+    title: "Hero Sections",
+    description: "A collection of hero sections that are modern and stand out",
+    componentCount: 9,
+    originalPrice: 18,
+    currentPrice: 12,
+    previewImage: "/products/aiagent.png",
+  },
+  {
+    id: "footers",
+    title: "Footers",
+    description: "A collection of logo clouds with micro interactions and minimal animations",
+    componentCount: 3,
+    originalPrice: 15,
+    currentPrice: 10,
+    previewImage: "/others/footers.png",
+  },
+  {
+    id: "pricing-sections",
+    title: "Pricing Sections",
+    description: "A set of feature sections ranging from bento grids to simple layouts",
+    componentCount: 4,
+    originalPrice: 14,
+    currentPrice: 9,
+    previewImage: "/others/pricing.png",
+  },
+  {
+    id: "contactus",
+    title: "ContactUs",
+    description: "A set of beautiful, creative backgrounds",
+    componentCount: 6,
+    originalPrice: 15,
+    currentPrice: 9,
+    previewImage: "/dark-gradient-subtle-patterns.png",
+  },
+  {
+    id: "bento-grids",
+    title: "Bento Grids",
+    description: "A set of bento grids for unique layouts",
+    componentCount: 3,
+    originalPrice: 18,
+    currentPrice: 12,
+    previewImage: "/bento-grid-layout.png",
+  },
+  {
+    id: "faqs",
+    title: "FAQs",
+    description: "Frequently asked questions sections",
+    componentCount: 2,
+    originalPrice: 15,
+    currentPrice: 9,
+    previewImage: "/blog-post-layout.png",
+  },
+]
 
 export default function Products() {
   return (
     <div>
       <Templates />
+      <div className="min-h-screen mt-4 bg-neutral-900/[1.98]  text-white">
+        <div className="container mx-auto px-4 py-16">
+          <div className="relative  z-10   mb-12">
+            <h1 className="text-4xl font-bold mb-4">
+              <span className="text-white font-serif">Component Packs</span>
+            </h1>
+            <p className="text-neutral-400 text-lg max-w-2xl ">
+              A growing collection of building blocks for your website.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            {componentPacks.map((pack) => (
+              <ComponentPackCard key={pack.id} {...pack} />
+            ))}
+          </div>
+          {/* <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" /> */}
+        </div>
+      </div>
     </div>
   )
 }

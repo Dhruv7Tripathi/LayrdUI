@@ -9,7 +9,7 @@ export const navItems = [
   },
   {
     name: "Templates",
-    href: "/templates"
+    href: "/products"
   }
 ]
 
@@ -57,7 +57,7 @@ export const introItems = [
 
 export const primaryItems = [
   { name: 'Login and Signup', href: '/components/login-and-signup-sections' },
-  { name: 'ContactUs', href: '/components/contactus-sections' },
+  { name: 'ContactUs', href: '/components/contact-us' },
   { name: 'Footers', href: '/components/footers' },
   { name: 'Pricing Section', href: '/components/pricing-sections' },
   { name: 'FAQs', href: '/components/faqs' },

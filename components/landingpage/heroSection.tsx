@@ -125,9 +125,9 @@ export const HeroSection = () => {
 
                 <div className="min-h-screen mt-12 bg-neutral-900/[1.98] mr-24 ml-24 text-white">
                     <div className="container mx-auto px-4 py-16">
-                        <div className=" mb-12">
+                        <div className="relative  z-10   mb-12">
                             <h1 className="text-4xl font-bold mb-4">
-                                <span className="text-neutral-300 font-serif">Component Packs</span>
+                                <span className="text-white font-serif">Component Packs</span>
                             </h1>
                             <p className="text-neutral-400 text-lg max-w-2xl ">
                                 A growing collection of building blocks for your website.
@@ -138,15 +138,15 @@ export const HeroSection = () => {
                             {componentPacks.map((pack) => (
                                 <ComponentPackCard key={pack.id} {...pack} />
                             ))}
-                            {/* <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" /> */}
                         </div>
+                        <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" />
 
-                        <div className="text-center">
+                        <div className="text-center relative z-10">
                             <Link href={"/products"}>
                                 <Button
                                     variant="secondary"
                                     size="lg"
-                                    className="bg-white text-black hover:bg-gray-200 px-8 py-3 rounded-full font-medium"
+                                    className="bg-white text-black hover:bg-gray-200  rounded-3xl w-50 font-medium"
                                 >
                                     Show more
                                 </Button>
@@ -154,8 +154,11 @@ export const HeroSection = () => {
                         </div>
                     </div>
                 </div>
-                <FAQSection />
-                <Footer />
+                <div className="relative z-10">
+
+                    <FAQSection />
+                    <Footer />
+                </div>
             </main>
         </div>
     )
