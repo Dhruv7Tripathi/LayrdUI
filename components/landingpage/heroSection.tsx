@@ -15,7 +15,8 @@ import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
 import { ChevronRight } from 'lucide-react';
 import { FeatureStepsDemo } from "../features/template-showcase";
-import { FeaturesSectionWithBentoGrid } from "@/components/feature-section-with-bento-grid";
+import { ComponentPackCard } from "@/components/landingpage/componentsCards";
+import Image from "next/image"
 export const HeroSection = () => {
     return (
         <div className="bg-white/[0.96] dark:bg-neutral-900/[1.96] ">
@@ -121,10 +122,98 @@ export const HeroSection = () => {
                 </section>
 
                 <FeatureStepsDemo />
-                <FeaturesSectionWithBentoGrid />
+
+                <div className="min-h-screen mt-12 bg-neutral-900/[1.98] mr-24 ml-24 text-white">
+                    <div className="container mx-auto px-4 py-16">
+                        <div className=" mb-12">
+                            <h1 className="text-4xl font-bold mb-4">
+                                <span className="text-neutral-300 font-serif">Component Packs</span>
+                            </h1>
+                            <p className="text-neutral-400 text-lg max-w-2xl ">
+                                A growing collection of building blocks for your website.
+                            </p>
+                        </div>
+
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                            {componentPacks.map((pack) => (
+                                <ComponentPackCard key={pack.id} {...pack} />
+                            ))}
+                            {/* <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" /> */}
+                        </div>
+
+                        <div className="text-center">
+                            <Link href={"/products"}>
+                                <Button
+                                    variant="secondary"
+                                    size="lg"
+                                    className="bg-white text-black hover:bg-gray-200 px-8 py-3 rounded-full font-medium"
+                                >
+                                    Show more
+                                </Button>
+                            </Link>
+                        </div>
+                    </div>
+                </div>
                 <FAQSection />
                 <Footer />
             </main>
         </div>
     )
 }
+
+const componentPacks = [
+    {
+        id: "hero-sections",
+        title: "Hero Sections",
+        description: "A collection of hero sections that are modern and stand out",
+        componentCount: 9,
+        originalPrice: 18,
+        currentPrice: 12,
+        previewImage: "/modern-hero-section.png",
+    },
+    {
+        id: "footers",
+        title: "Footers",
+        description: "A collection of logo clouds with micro interactions and minimal animations",
+        componentCount: 3,
+        originalPrice: 15,
+        currentPrice: 10,
+        previewImage: "/others/footers.png",
+    },
+    {
+        id: "pricing-sections",
+        title: "Pricing Sections",
+        description: "A set of feature sections ranging from bento grids to simple layouts",
+        componentCount: 4,
+        originalPrice: 14,
+        currentPrice: 9,
+        previewImage: "/others/pricing.png",
+    },
+    {
+        id: "contactus",
+        title: "ContactUs",
+        description: "A set of beautiful, creative backgrounds",
+        componentCount: 6,
+        originalPrice: 15,
+        currentPrice: 9,
+        previewImage: "/dark-gradient-subtle-patterns.png",
+    },
+    {
+        id: "bento-grids",
+        title: "Bento Grids",
+        description: "A set of bento grids for unique layouts",
+        componentCount: 3,
+        originalPrice: 18,
+        currentPrice: 12,
+        previewImage: "/bento-grid-layout.png",
+    },
+    {
+        id: "blog-content-sections",
+        title: "Blog Content Sections",
+        description: "Content sections for your blog posts",
+        componentCount: 2,
+        originalPrice: 15,
+        currentPrice: 9,
+        previewImage: "/blog-post-layout.png",
+    },
+]

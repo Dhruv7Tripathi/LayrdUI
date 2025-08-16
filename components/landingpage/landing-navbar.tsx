@@ -57,7 +57,7 @@ export default function Navbar() {
                 <div key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-gray-700 dark:text-gray-300 font-medium hover:text-primary transition-colors"
+                    className="text-gray-700 dark:text-gray-300 font-medium hover:text-black dark:hover:text-white transition-colors"
                   >
                     {item.name}
                   </Link>
@@ -113,7 +113,7 @@ export default function Navbar() {
                   <div key={item.href}>
                     <Link
                       href={item.href}
-                      className="text-primary dark:text-primary font-medium hover:text-primary transition-colors"
+                      className="text-primary dark:text-primary font-medium hover:text-black dark:hover:text-white transition-colors"
                     >
                       {item.name}
                     </Link>
