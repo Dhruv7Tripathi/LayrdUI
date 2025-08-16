@@ -15,7 +15,7 @@ import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
 import { ChevronRight } from 'lucide-react';
 import { FeatureStepsDemo } from "../features/template-showcase";
-
+import { FeaturesSectionWithBentoGrid } from "@/components/feature-section-with-bento-grid";
 export const HeroSection = () => {
     return (
         <div className="bg-white/[0.96] dark:bg-neutral-900/[1.96] ">
@@ -121,6 +121,7 @@ export const HeroSection = () => {
                 </section>
 
                 <FeatureStepsDemo />
+                <FeaturesSectionWithBentoGrid />
                 <FAQSection />
                 <Footer />
             </main>

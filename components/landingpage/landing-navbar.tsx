@@ -79,7 +79,7 @@ export default function Navbar() {
                 href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
               </Link>
-              <ThemeToggleButton />
+              {/* <ThemeToggleButton /> */}
             </div>
           </div>
 
@@ -145,7 +145,7 @@ export default function Navbar() {
                       href="https://twitter.com/dhruvtripathi77">
                       <SiX size={18} />
                     </Link>
-                    <ThemeToggleButton />
+                    {/* <ThemeToggleButton /> */}
 
                   </div>
                 </div>
