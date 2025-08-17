@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import Navbar from "./landing-navbar"
 import { Cover } from "../ui/cover"
 import { motion } from "framer-motion"
-import { Spotlight } from "../ui/spotlight-new"
+import TextShimmer from "@/components/code/textshimmer";
 import { Footer } from "./landing-footer"
 import { FAQSection } from "./faq"
 import Nextjs from "../icons/Nextjs"
@@ -55,17 +55,18 @@ export const HeroSection = () => {
 
             <main className="relative z-10">
 
-                <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
-                    <div className="mx-auto max-w-6xl text-center">
+                <section className="px-4 sm:px-6 min-h-screen py-16 sm:py-20 lg:py-32">
+                    <div className="mx-auto  mt-14 text-center">
                         <motion.h1
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                            className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl  font-bold tracking-tight leading-tight"
+                            className="bg-gradient-stop mx-auto max-w-6xl text-balance bg-gradient-to-br from-neutral-100 via-neutral-100 via-50% to-neutral-100/30 bg-clip-text py-2 text-5xl font-medium leading-[1.1] tracking-tighter text-transparent md:text-6xl lg:text-7xl"
                         >
-                            Ship <Cover className="font-serif">Faster</Cover>
+                            {/* Ship <Cover className="font-serif">Faster</Cover>
                             <br />
-                            with Stunning UI Blocks
+                            with Stunning UI Blocks */}
+                            Create Interfaces That Stand Out
                         </motion.h1>
 
                         <motion.p
@@ -74,8 +75,7 @@ export const HeroSection = () => {
                             transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
                             className="mx-auto mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg md:text-xl text-muted-foreground lg:mt-8 px-4"
                         >
-                            Many Components and Templates in TypeScript, TailwindCSS and Framer Motion which helps to reduce many
-                            hours of development time.
+                            Focus on your ideas, not boilerplate code. LayrdUI provides elegant, customizable blocks to bring your projects to life quickly.
                         </motion.p>
 
                         <motion.div
@@ -139,9 +139,13 @@ export const HeroSection = () => {
                             <h1 className="text-4xl font-bold mb-4">
                                 <span className="text-white font-serif">Component Packs</span>
                             </h1>
-                            <p className="text-neutral-400 text-lg max-w-2xl ">
+                            <TextShimmer
+                                className="cursor-default  text-lg"
+                                repeatDelay={0.5}
+                                delay={1.5}
+                            >
                                 A growing collection of building blocks for your website.
-                            </p>
+                            </TextShimmer>
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
@@ -222,12 +226,12 @@ const componentPacks = [
         componentCount: 3,
         originalPrice: 18,
         currentPrice: 12,
-        previewImage: "/bento-grid-layout.png",
+        previewImage: "/others/bentogrid.png",
     },
     {
-        id: "blog-content-sections",
-        title: "Blog Content Sections",
-        description: "Content sections for your blog posts",
+        id: "cta",
+        title: "CTAs",
+        description: "Engaging sections to encourage user interaction",
         componentCount: 2,
         originalPrice: 15,
         currentPrice: 9,
