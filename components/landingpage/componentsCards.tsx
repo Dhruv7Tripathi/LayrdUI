@@ -16,7 +16,6 @@ export function ComponentPackCard({
 }: ComponentPackCardProps) {
   return (
     <Card className="bg-neutral-900/[1.98] border-neutral-800  transition-all duration-300  cursor-pointer group overflow-hidden">
-
       <div className="relative h-48 bg-neutral-800 overflow-hidden">
         <Image
           src={previewImage || "/placeholder.svg"}
@@ -31,7 +30,7 @@ export function ComponentPackCard({
         <div className="flex items-center justify-between mb-3">
           <h3 className="text-xl font-semibold text-white  transition-colors">{title}</h3>
         </div>
-        <p className="text-gray-400 text-sm mb-4 leading-relaxed">{description}</p>
+        <p className="text-gray-400 text-sm  leading-relaxed">{description}</p>
       </div>
     </Card>
   )

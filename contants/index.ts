@@ -72,4 +72,5 @@ export const eliteItems = [
   { name: 'Simple Portfolio', href: '/templates/Simple-portfolio' },
   { name: 'Quizzer Template', href: '/templates/quizzer' },
   { name: 'AI-Agent', href: '/templates/ai-agent' },
+  { name: 'Bloggify', href: '/templates/bloggify-template' },
 ];

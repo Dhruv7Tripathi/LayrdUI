@@ -172,7 +172,7 @@ const componentPacks = [
         componentCount: 9,
         originalPrice: 18,
         currentPrice: 12,
-        previewImage: "/modern-hero-section.png",
+        previewImage: "/products/aiagent.png",
     },
     {
         id: "footers",
