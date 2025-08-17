@@ -17,13 +17,22 @@ import { ChevronRight } from 'lucide-react';
 import { FeatureStepsDemo } from "../features/template-showcase";
 import { ComponentPackCard } from "@/components/landingpage/componentsCards";
 import Image from "next/image"
+import Cta from "./cta"
 export const HeroSection = () => {
     return (
         <div className="bg-white/[0.96] dark:bg-neutral-900/[1.96] ">
             <Navbar />
-            <Spotlight />
+            {/* <Spotlight /> */}
+            <div
+                aria-hidden
+                className="z-[2] absolute inset-0 pointer-events-none isolate opacity-40 contain-strict hidden lg:block"
+            >
+                <div className="w-[35rem] h-[80rem] -translate-y-[350px] absolute left-0 top-0 -rotate-45 rounded-full bg-[radial-gradient(68.54%_68.72%_at_55.02%_31.46%,hsla(220,70%,85%,.12)_0,hsla(220,50%,55%,.04)_50%,hsla(220,30%,45%,0)_80%)]" />
+                <div className="h-[80rem] absolute right-0 top-0 w-56 rotate-45 rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,hsla(280,70%,85%,.08)_0,hsla(280,50%,45%,.03)_80%,transparent_100%)] translate-x-1/2 -translate-y-1/2" />
+                <div className="h-[80rem] -translate-y-[350px] absolute left-0 top-0 w-56 -rotate-45 bg-[radial-gradient(50%_50%_at_50%_50%,hsla(200,70%,85%,.06)_0,hsla(200,50%,45%,.02)_80%,transparent_100%)]" />
+            </div>
 
-            <div className="relative z-0 overflow-hidden pointer-events-none">
+            {/* <div className="relative z-0 overflow-hidden pointer-events-none">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -42,9 +51,10 @@ export const HeroSection = () => {
                     transition={{ duration: 1.5, delay: 0.6, ease: "easeOut" }}
                     className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-gradient-radial from-purple-200/10 via-purple-100/5 to-transparent rounded-full blur-3xl"
                 />
-            </div>
+            </div> */}
 
             <main className="relative z-10">
+
                 <section className="px-4 sm:px-6 py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto max-w-6xl text-center">
                         <motion.h1
@@ -89,7 +99,7 @@ export const HeroSection = () => {
                             >
                                 <Button
                                     size="lg"
-                                    className="text-lg w-full sm:w-auto bg-white dark:bg-black text-neutral-900 dark:text-neutral-100 group"
+                                    className="text-lg w-full sm:w-auto bg-white dark:bg-background text-neutral-900 dark:text-neutral-100 group"
                                 >
                                     <Link href="/docs/intro" className="flex items-center">
                                         Browse Docs
@@ -156,7 +166,11 @@ export const HeroSection = () => {
                 </div>
                 <div className="relative z-10">
 
-                    <FAQSection />
+                    {/* <FAQSection /> */}
+                    <div className="h-150 mt-30">
+
+                        <Cta />
+                    </div>
                     <Footer />
                 </div>
             </main>

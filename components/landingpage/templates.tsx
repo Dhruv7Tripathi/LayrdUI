@@ -25,7 +25,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Blogiify</h1>
+            <h1 className="text-2xl font-bold sm:text-4xl">Bloggify</h1>
             <p className="text-zinc-400 sm:text-lg">
               A simple, clean, modern and minimalistic blog template for startups.
               <br className="hidden sm:block" />
