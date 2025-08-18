@@ -12,7 +12,7 @@ import ReactIcon from "../icons/React"
 import Motion from "../icons/Motion"
 import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, ChevronRightIcon } from 'lucide-react';
 import { ComponentPackCard } from "@/components/landingpage/componentsCards";
 import Image from "next/image"
 import Cta from "./cta"
@@ -116,23 +116,20 @@ export const HeroSection = () => {
                     >
                         <div className="mx-auto  max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
-                                {/* Left Text Block */}
+
                                 <div className="max-w-3xl space-y-4">
-                                    <h1 className="text-xl font-bold sm:text-4xl">Bloggify</h1>
-                                    <p className="text-zinc-400 text-[15px]">
+                                    <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
+                                    <p className="text-zinc-400 max-w-[80%] text-[15px]">
                                         A simple, clean, modern and minimalistic blog template for startups.
-                                        <br className="hidden sm:block" />
                                         Filled with microinteractions to keep your users engaged.
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto border-2 border-neutral-700 rounded-xl bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-zinc-200"
+                                        className="pointer-events-auto mt-2 hover:bg-background border-2 border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg "
                                     >
                                         <Link href="/templates/bloggify-template">View Template</Link>
                                     </Button>
                                 </div>
-
-                                {/* Image Cards */}
                                 {[
                                     {
                                         alt: "Deployment dashboard screenshot",
@@ -153,7 +150,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-2xl p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                                        className="group relative rounded-xl  backdrop-blur-sm"
                                     >
                                         <div className="overflow-hidden rounded-xl">
                                             <Image
@@ -161,7 +158,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={1000}
                                                 height={500}
-                                                className="w-full h-full aspect-[16/9] rounded-xl transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                                                className=" aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -181,21 +178,18 @@ export const HeroSection = () => {
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
                                 {/* Left Text Block */}
                                 <div className="max-w-3xl space-y-4">
-                                    <h1 className="text-xl font-bold sm:text-4xl">AI Agent</h1>
-                                    <p className="text-zinc-400 text-[15px]">
+                                    <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
+                                    <p className="text-zinc-400 max-w-[80%] text-[15px]">
                                         A simple, clean, modern and minimalistic AI agent template for startups.
-                                        <br className="hidden sm:block" />
                                         Filled with microinteractions to keep your users engaged.
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto border border-neutral-700 rounded-xl bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-zinc-200"
+                                        className="pointer-events-auto border mt-3 hover:bg-background border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg "
                                     >
                                         <Link href="/templates/ai-agent">View Template</Link>
                                     </Button>
                                 </div>
-
-                                {/* Image Cards */}
                                 {[
                                     {
                                         alt: "Deployment dashboard screenshot",
@@ -216,7 +210,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-2xl p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                                        className="group relative rounded-xl  backdrop-blur-sm"
                                     >
                                         <div className="overflow-hidden rounded-xl">
                                             <Image
@@ -224,7 +218,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={560}
                                                 height={320}
-                                                className="w-full aspect-[16/9] rounded-xl transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                                                className="w-full aspect-[16/10] rounded-xl border border-neutral-900 transition-transform duration-300 "
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -242,23 +236,19 @@ export const HeroSection = () => {
                     >
                         <div className="mx-auto max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
-                                {/* Left Text Block */}
                                 <div className="max-w-3xl space-y-4">
-                                    <h1 className="text-xl font-bold sm:text-4xl">Pheonix Portfolio</h1>
-                                    <p className="text-zinc-400 text-[15px]">
+                                    <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
+                                    <p className="text-zinc-400 max-w-[80%]  text-[15px]">
                                         A simple, clean, modern and minimalistic blog template for startups.
-                                        <br className="hidden sm:block" />
                                         Filled with microinteractions to keep your users engaged.
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto rounded-xl border border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-zinc-200"
+                                        className="pointer-events-auto mt-2 rounded-sm border border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background "
                                     >
                                         <Link href="/templates/Simple-portfolio">View Template</Link>
                                     </Button>
                                 </div>
-
-                                {/* Image Cards */}
                                 {[
                                     {
                                         alt: "Deployment dashboard screenshot",
@@ -279,7 +269,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-2xl p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                                        className="group relative rounded-xl backdrop-blur-sm"
                                     >
                                         <div className="overflow-hidden rounded-xl">
                                             <Image
@@ -287,7 +277,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={560}
                                                 height={320}
-                                                className="w-full aspect-[16/9] rounded-xl transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                                                className="w-full aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -296,14 +286,35 @@ export const HeroSection = () => {
                             </div>
                         </div>
                     </motion.section>
+                    <div className="text-center relative z-10">
+                        <Link href={"/products"}>
+                            <Button
+                                variant="secondary"
+                                size="lg"
+                                className="group ring-2 ring-white/10 w-50 items-center gap-2 text-nowrap rounded-sm bg-background py-[10px] pl-3 pr-2 text-[0.9rem] text-sm text-neutral-200 transition-all duration-300 hover:bg-neutral-900 hover:text-white"
+                            >
+                                Show more
+                                <div className="relative overflow-hidden font-medium">
+                                    <span className="invisible">
+                                        <ChevronRightIcon size={14} />
+                                    </span>
+                                    <span className="absolute left-0 top-0.5 text-neutral-200 transition-transform duration-300 ease-in-out hover:duration-150 group-hover:translate-x-full group-hover:text-white">
+                                        <ChevronRightIcon size={14} />
+                                    </span>
+                                    <span className="absolute left-0 top-0.5 -translate-x-full text-neutral-100 transition-transform duration-300 ease-in-out hover:duration-150 group-hover:translate-x-0 group-hover:text-white">
+                                        <ChevronRightIcon size={14} />
+                                    </span>
+                                </div>
+                            </Button>
+                        </Link>
+                    </div>
                 </section>
-                {/* <FeatureStepsDemo /> */}
 
                 <div className="min-h-screen max-w-8xl mt-12 bg-neutral-900/[1.98] mr-8 ml-8 text-white">
                     <div className="container mx-auto px-4 py-16">
                         <div className="relative  z-10   mb-12">
                             <h1 className="text-4xl font-bold mb-4">
-                                <span className="text-white font-serif">Component Packs</span>
+                                <span className="text-white font-semibold">Component Packs</span>
                             </h1>
                             <TextShimmer
                                 className="cursor-default  text-lg"
@@ -321,17 +332,7 @@ export const HeroSection = () => {
                         </div>
                         {/* <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" /> */}
 
-                        <div className="text-center relative z-10">
-                            <Link href={"/products"}>
-                                <Button
-                                    variant="secondary"
-                                    size="lg"
-                                    className="bg-white text-black hover:bg-gray-200  rounded-3xl w-50 font-medium"
-                                >
-                                    Show more
-                                </Button>
-                            </Link>
-                        </div>
+
                     </div>
                 </div>
                 <div className="relative z-10">
@@ -377,13 +378,13 @@ const componentPacks = [
         previewImage: "/others/pricing.png",
     },
     {
-        id: "contactus",
-        title: "ContactUs",
-        description: "A set of beautiful, creative backgrounds",
+        id: "faqs",
+        title: "FAQs",
+        description: "Frequently asked questions and answers",
         componentCount: 6,
         originalPrice: 15,
         currentPrice: 9,
-        previewImage: "/dark-gradient-subtle-patterns.png",
+        previewImage: "/others/faqs.png",
     },
     {
         id: "bento-grids",
