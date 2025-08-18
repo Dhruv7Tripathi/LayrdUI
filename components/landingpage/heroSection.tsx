@@ -3,7 +3,6 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import Navbar from "./landing-navbar"
-import { Cover } from "../ui/cover"
 import { motion } from "framer-motion"
 import TextShimmer from "@/components/code/textshimmer";
 import { Footer } from "./landing-footer"
@@ -14,7 +13,6 @@ import Motion from "../icons/Motion"
 import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
 import { ChevronRight } from 'lucide-react';
-import { FeatureStepsDemo } from "../features/template-showcase";
 import { ComponentPackCard } from "@/components/landingpage/componentsCards";
 import Image from "next/image"
 import Cta from "./cta"
@@ -31,27 +29,6 @@ export const HeroSection = () => {
                 <div className="h-[80rem] absolute right-0 top-0 w-56 rotate-45 rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,hsla(280,70%,85%,.08)_0,hsla(280,50%,45%,.03)_80%,transparent_100%)] translate-x-1/2 -translate-y-1/2" />
                 <div className="h-[80rem] -translate-y-[350px] absolute left-0 top-0 w-56 -rotate-45 bg-[radial-gradient(50%_50%_at_50%_50%,hsla(200,70%,85%,.06)_0,hsla(200,50%,45%,.02)_80%,transparent_100%)]" />
             </div>
-
-            {/* <div className="relative z-0 overflow-hidden pointer-events-none">
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1.5, ease: "easeOut" }}
-                    className="absolute -top-40 -left-40 w-80 h-80 bg-gradient-radial from-gray-200/20 via-gray-100/10 to-transparent rounded-full blur-3xl"
-                />
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1.5, delay: 0.3, ease: "easeOut" }}
-                    className="absolute top-20 -right-40 w-96 h-96 bg-gradient-radial from-blue-200/15 via-blue-100/5 to-transparent rounded-full blur-3xl"
-                />
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 1.5, delay: 0.6, ease: "easeOut" }}
-                    className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-96 h-96 bg-gradient-radial from-purple-200/10 via-purple-100/5 to-transparent rounded-full blur-3xl"
-                />
-            </div> */}
 
             <main className="relative z-10">
 
@@ -94,7 +71,6 @@ export const HeroSection = () => {
                             </motion.div>
 
                             <motion.div
-                                // whileHover={{ scale: 1.03 }}
                                 transition={{ type: "spring", stiffness: 400, damping: 17 }}
                             >
                                 <Button
@@ -130,10 +106,200 @@ export const HeroSection = () => {
                         </motion.div>
                     </div>
                 </section>
+                <section className=" ml-8 mr-8">
+                    <motion.section
+                        initial={{ opacity: 0, y: 50 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        className="relative border-b border-neutral-700 text-white py-20"
+                    >
+                        <div className="mx-auto  max-w-8xl px-6">
+                            <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+                                {/* Left Text Block */}
+                                <div className="max-w-3xl space-y-4">
+                                    <h1 className="text-xl font-bold sm:text-4xl">Bloggify</h1>
+                                    <p className="text-zinc-400 text-[15px]">
+                                        A simple, clean, modern and minimalistic blog template for startups.
+                                        <br className="hidden sm:block" />
+                                        Filled with microinteractions to keep your users engaged.
+                                    </p>
+                                    <Button
+                                        asChild
+                                        className="pointer-events-auto border-2 border-neutral-700 rounded-xl bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-zinc-200"
+                                    >
+                                        <Link href="/templates/bloggify-template">View Template</Link>
+                                    </Button>
+                                </div>
 
-                <FeatureStepsDemo />
+                                {/* Image Cards */}
+                                {[
+                                    {
+                                        alt: "Deployment dashboard screenshot",
+                                        src: "/products/bloggify.png",
+                                    },
+                                    {
+                                        alt: "Integrations and analytics screenshot",
+                                        src: "/products/bloggify1.png",
+                                    },
+                                    {
+                                        alt: "Pricing page screenshot",
+                                        src: "/products/bloggify2.png",
+                                    },
+                                ].map((item, i) => (
+                                    <motion.div
+                                        key={i}
+                                        initial={{ opacity: 0, y: 24 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, margin: "-100px" }}
+                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
+                                        className="group relative rounded-2xl p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                                    >
+                                        <div className="overflow-hidden rounded-xl">
+                                            <Image
+                                                src={item.src}
+                                                alt={item.alt}
+                                                width={1000}
+                                                height={500}
+                                                className="w-full h-full aspect-[16/9] rounded-xl transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                                                priority={i === 0}
+                                            />
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    </motion.section>
+                    <motion.section
+                        initial={{ opacity: 0, y: 50 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        className="relative text-white border-b border-neutral-700 py-20"
+                    >
+                        <div className="mx-auto max-w-8xl px-6">
+                            <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+                                {/* Left Text Block */}
+                                <div className="max-w-3xl space-y-4">
+                                    <h1 className="text-xl font-bold sm:text-4xl">AI Agent</h1>
+                                    <p className="text-zinc-400 text-[15px]">
+                                        A simple, clean, modern and minimalistic AI agent template for startups.
+                                        <br className="hidden sm:block" />
+                                        Filled with microinteractions to keep your users engaged.
+                                    </p>
+                                    <Button
+                                        asChild
+                                        className="pointer-events-auto border border-neutral-700 rounded-xl bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-zinc-200"
+                                    >
+                                        <Link href="/templates/ai-agent">View Template</Link>
+                                    </Button>
+                                </div>
 
-                <div className="min-h-screen mt-12 bg-neutral-900/[1.98] mr-24 ml-24 text-white">
+                                {/* Image Cards */}
+                                {[
+                                    {
+                                        alt: "Deployment dashboard screenshot",
+                                        src: "/products/aiagent.png",
+                                    },
+                                    {
+                                        alt: "Integrations and analytics screenshot",
+                                        src: "/products/aiagent1.png",
+                                    },
+                                    {
+                                        alt: "Pricing page screenshot",
+                                        src: "/products/aiagent2.png",
+                                    },
+                                ].map((item, i) => (
+                                    <motion.div
+                                        key={i}
+                                        initial={{ opacity: 0, y: 24 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, margin: "-100px" }}
+                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
+                                        className="group relative rounded-2xl p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                                    >
+                                        <div className="overflow-hidden rounded-xl">
+                                            <Image
+                                                src={item.src}
+                                                alt={item.alt}
+                                                width={560}
+                                                height={320}
+                                                className="w-full aspect-[16/9] rounded-xl transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                                                priority={i === 0}
+                                            />
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    </motion.section>
+                    <motion.section
+                        initial={{ opacity: 0, y: 50 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        className="relative text-white py-20"
+                    >
+                        <div className="mx-auto max-w-8xl px-6">
+                            <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+                                {/* Left Text Block */}
+                                <div className="max-w-3xl space-y-4">
+                                    <h1 className="text-xl font-bold sm:text-4xl">Pheonix Portfolio</h1>
+                                    <p className="text-zinc-400 text-[15px]">
+                                        A simple, clean, modern and minimalistic blog template for startups.
+                                        <br className="hidden sm:block" />
+                                        Filled with microinteractions to keep your users engaged.
+                                    </p>
+                                    <Button
+                                        asChild
+                                        className="pointer-events-auto rounded-xl border border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-zinc-200"
+                                    >
+                                        <Link href="/templates/Simple-portfolio">View Template</Link>
+                                    </Button>
+                                </div>
+
+                                {/* Image Cards */}
+                                {[
+                                    {
+                                        alt: "Deployment dashboard screenshot",
+                                        src: "/products/pheonix.png",
+                                    },
+                                    {
+                                        alt: "Integrations and analytics screenshot",
+                                        src: "/products/pheonix1.png",
+                                    },
+                                    {
+                                        alt: "Pricing page screenshot",
+                                        src: "/products/pheonix2.png",
+                                    },
+                                ].map((item, i) => (
+                                    <motion.div
+                                        key={i}
+                                        initial={{ opacity: 0, y: 24 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, margin: "-100px" }}
+                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
+                                        className="group relative rounded-2xl p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                                    >
+                                        <div className="overflow-hidden rounded-xl">
+                                            <Image
+                                                src={item.src}
+                                                alt={item.alt}
+                                                width={560}
+                                                height={320}
+                                                className="w-full aspect-[16/9] rounded-xl transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                                                priority={i === 0}
+                                            />
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    </motion.section>
+                </section>
+                {/* <FeatureStepsDemo /> */}
+
+                <div className="min-h-screen max-w-8xl mt-12 bg-neutral-900/[1.98] mr-8 ml-8 text-white">
                     <div className="container mx-auto px-4 py-16">
                         <div className="relative  z-10   mb-12">
                             <h1 className="text-4xl font-bold mb-4">
@@ -153,7 +319,7 @@ export const HeroSection = () => {
                                 <ComponentPackCard key={pack.id} {...pack} />
                             ))}
                         </div>
-                        <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" />
+                        {/* <div className="absolute bottom-0 left-0 right-0 h-2/3 bg-gradient-to-t from-background via-background/50 to-transparent" /> */}
 
                         <div className="text-center relative z-10">
                             <Link href={"/products"}>
@@ -235,6 +401,6 @@ const componentPacks = [
         componentCount: 2,
         originalPrice: 15,
         currentPrice: 9,
-        previewImage: "/blog-post-layout.png",
+        previewImage: "/others/ctas.png",
     },
 ]

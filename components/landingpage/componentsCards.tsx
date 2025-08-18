@@ -16,12 +16,14 @@ export function ComponentPackCard({
 }: ComponentPackCardProps) {
   return (
     <Card className="bg-neutral-900/[1.98] border-neutral-800  transition-all duration-300  cursor-pointer group overflow-hidden">
-      <div className="relative h-48 bg-neutral-800 overflow-hidden">
+      <div className="relative h-48 overflow-hidden">
         <Image
           src={previewImage || "/placeholder.svg"}
           alt={`${title} preview`}
+          // height={500}
+          // width={1000}
           fill
-          className="object-cover group-hover:scale-105 transition-transform duration-300"
+          className="group-hover:scale-105 duration-300"
         />
         {/* <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 to-transparent" /> */}
       </div>

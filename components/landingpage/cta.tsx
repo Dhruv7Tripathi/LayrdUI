@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const Cta = () => {
   return (
-    <div className="py-24  px-4 mb-20 border border-l-2 border-r-2 border-dashed sm:px-6 lg:px-8 bg-neutral-100 dark:bg-neutral-900/[1.98] rounded-lg shadow-md max-w-7xl mx-auto">
+    <div className="py-24 ml-8 mr-8 px-4 mb-20 border border-l-2 border-r-2 border-dashed sm:px-6 lg:px-8 bg-neutral-100 dark:bg-neutral-900/[1.98] rounded-lg shadow-md max-w-8xl mx-auto">
       {/* <div className="h-4 border-l-2 border-neutral-200 dark:border-neutral-700" /> */}
       <div className="flex flex-col items-center justify-center space-y-4 text-center">
         <h1 className="text-3xl md:text-4xl font-bold">
