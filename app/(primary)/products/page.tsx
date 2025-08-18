@@ -33,13 +33,13 @@ const componentPacks = [
     previewImage: "/others/pricing.png",
   },
   {
-    id: "contactus",
-    title: "ContactUs",
-    description: "A set of beautiful, creative backgrounds",
+    id: "cta",
+    title: "Call to Action",
+    description: "A collection of call-to-action sections that drive conversions",
     componentCount: 6,
     originalPrice: 15,
     currentPrice: 9,
-    previewImage: "/dark-gradient-subtle-patterns.png",
+    previewImage: "/others/ctas.png",
   },
   {
     id: "bento-grids",
@@ -48,7 +48,7 @@ const componentPacks = [
     componentCount: 3,
     originalPrice: 18,
     currentPrice: 12,
-    previewImage: "/bento-grid-layout.png",
+    previewImage: "/others/bentogrid.png",
   },
   {
     id: "faqs",
@@ -57,7 +57,7 @@ const componentPacks = [
     componentCount: 2,
     originalPrice: 15,
     currentPrice: 9,
-    previewImage: "/blog-post-layout.png",
+    previewImage: "/others/faqs.png",
   },
 ]
 

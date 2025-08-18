@@ -108,7 +108,14 @@ export const HeroSection = () => {
                 </section>
                 <section className=" ml-8 mr-8">
                     <div className="flex flex-col items-center justify-center gap-4 text-center">
-                        <span className="text-sm font-semibold text-neutral-500">Build</span>
+                        {/* <span className="text-sm font-semibold text-neutral-500">Build</span> */}
+                        <TextShimmer
+                            className="cursor-default  text-sm"
+                            repeatDelay={0.5}
+                            delay={1.5}
+                        >
+                            Build
+                        </TextShimmer>
 
                         <h1 className="text-5xl font-semibold p-2 text-balance bg-gradient-to-br from-neutral-100 via-neutral-100 to-neutral-100/30 bg-clip-text text-transparent">
                             Let&apos;s build something amazing
@@ -303,7 +310,7 @@ export const HeroSection = () => {
                             <Button
                                 variant="secondary"
                                 size="lg"
-                                className="group ring-2 ring-white/10 w-50 items-center gap-2 text-nowrap rounded-sm bg-background py-[10px] pl-3 pr-2 text-[0.9rem] text-sm text-neutral-200 transition-all duration-300 hover:bg-neutral-900 hover:text-white"
+                                className="group ring-2 ring-white/10 w-50 items-center gap-3 text-nowrap rounded-sm bg-background py-[10px] pl-3 pr-2 text-[0.9rem] text-sm text-neutral-200 transition-all duration-300 hover:bg-neutral-900/[1.98] hover:text-white"
                             >
                                 Show more
                                 <div className="relative overflow-hidden font-medium">

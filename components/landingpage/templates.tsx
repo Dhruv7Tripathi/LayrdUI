@@ -6,18 +6,18 @@ import Image from 'next/image'
 
 export default function Templates() {
   return (
-    <div className='mr-12 overflow-hidden space-y-6'>
+    <div className='mr-12 overflow-hidden space-y-10'>
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative bg-black  text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm ring-2 ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://marketing-template-ten.vercel.app/">Live Preview</Link>
           </Button>
@@ -25,7 +25,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Bloggify</h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">Bloggify</h1>
             <p className="text-zinc-400 sm:text-lg">
               A simple, clean, modern and minimalistic blog template for startups.
               <br className="hidden sm:block" />
@@ -54,8 +54,7 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-2xl bg-zinc-900/30 p-2  backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
                 <div className="overflow-hidden rounded-xl">
@@ -64,7 +63,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto aspect-[16/10] w-full ring ring-white/10 rounded-xl object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -83,7 +82,7 @@ export default function Templates() {
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm ring-2 ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://ai-agentlayrdui.vercel.app/">Live Preview</Link>
           </Button>
@@ -91,7 +90,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">AI Agent </h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">AI Agent </h1>
             <p className="text-zinc-400 sm:text-lg">
               A simple, clean, modern and minimalistic AI Agent template for startups.
               <br className="hidden sm:block" />
@@ -120,7 +119,6 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
                 className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
@@ -130,7 +128,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -149,7 +147,7 @@ export default function Templates() {
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://layrd-ui-syntax.vercel.app/">Live Preview</Link>
           </Button>
@@ -157,7 +155,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Startup Landing Page Template</h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">Startup Landing Page Template</h1>
             <p className="text-zinc-400 sm:text-lg">
               A simple, clean, modern and minimalistic landing page template for startups.
               <br className="hidden sm:block" />
@@ -186,7 +184,6 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
                 className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
@@ -196,7 +193,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -215,7 +212,7 @@ export default function Templates() {
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://quizzer-template.vercel.app/">Live Preview</Link>
           </Button>
@@ -223,7 +220,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Quizzer Template</h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">Quizzer Template</h1>
             <p className="text-zinc-400 sm:text-lg">
               A simple, clean, modern and minimalistic landing page template for startups.
               <br className="hidden sm:block" />
@@ -252,7 +249,6 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
                 className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
@@ -262,7 +258,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto w-full aspect-[16/10] rounded-xl object-cover transition-transform duration-300 ease-out"
                     priority={i === 0}
                   />
                 </div>
@@ -281,7 +277,7 @@ export default function Templates() {
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://layrd-ui-syntax.vercel.app/">Live Preview</Link>
           </Button>
@@ -289,7 +285,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Pheonix Portfolio</h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
             <p className="text-zinc-400 sm:text-lg">
               A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for showcasing your
               work.
@@ -317,7 +313,7 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
+
                 className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
@@ -327,7 +323,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -346,7 +342,7 @@ export default function Templates() {
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://animatedportfolio-nu.vercel.app/">Live Preview</Link>
           </Button>
@@ -354,7 +350,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Simple Portfolio</h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">Simple Portfolio</h1>
             <p className="text-zinc-400 sm:text-lg">
               A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for showcasing your
               work.
@@ -384,7 +380,6 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
                 className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
@@ -394,7 +389,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -413,7 +408,7 @@ export default function Templates() {
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-full bg-white px-5 py-2 text-sm font-medium text-black shadow-lg hover:bg-zinc-200"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://sidefolio-temp.vercel.app/">Live Preview</Link>
           </Button>
@@ -421,7 +416,7 @@ export default function Templates() {
 
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl space-y-4">
-            <h1 className="text-2xl font-bold sm:text-4xl">Sidefolio</h1>
+            <h1 className="text-2xl font-semibold sm:text-4xl">Sidefolio</h1>
             <p className="text-zinc-400 sm:text-lg">
               A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for showcasing your
               work.
@@ -451,7 +446,6 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                whileHover={{ y: -4, scale: 1.01 }}
                 className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
               >
                 <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
@@ -461,7 +455,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full rounded-xl object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    className="h-auto w-full aspect-[16/10] rounded-xl object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
