@@ -107,15 +107,27 @@ export const HeroSection = () => {
                     </div>
                 </section>
                 <section className=" ml-8 mr-8">
+                    <div className="flex flex-col items-center justify-center gap-4 text-center">
+                        <span className="text-sm font-semibold text-neutral-500">Build</span>
+
+                        <h1 className="text-5xl font-semibold p-2 text-balance bg-gradient-to-br from-neutral-100 via-neutral-100 to-neutral-100/30 bg-clip-text text-transparent">
+                            Let&apos;s build something amazing
+                        </h1>
+
+                        <p className="text-base text-neutral-400 max-w-xl">
+                            LayrdUI templates built with Next.js, TypeScript, and Tailwind CSS. Together, we can create something truly special.
+                        </p>
+                    </div>
+
                     <motion.section
                         initial={{ opacity: 0, y: 50 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative border-b border-neutral-700 text-white py-20"
+                        className="relative border-b border-neutral-800 text-white py-20"
                     >
                         <div className="mx-auto  max-w-8xl px-6">
-                            <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+                            <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
@@ -172,7 +184,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative text-white border-b border-neutral-700 py-20"
+                        className="relative text-white border-b border-neutral-800 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
