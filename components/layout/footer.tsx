@@ -110,7 +110,7 @@ export const Footer = () => {
         </div>
       </div>
       <div className="hidden w-full items-center justify-center md:flex">
-        <h1 className="select-none bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
+        <h1 className="select-none pb-10 bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
           Layrd UI
         </h1>
       </div>
