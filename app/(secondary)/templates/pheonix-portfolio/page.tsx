@@ -17,12 +17,12 @@ const techs = [
   { name: 'Tailwind', logo: <IconBrandTailwind size={34} /> },
   { name: 'Typescript', logo: <IconBrandTypescript size={34} /> }
 ]
-const minimalPortfolio = () => {
+const SimplePortfolio = () => {
   return (
     <div className=' bg-black'>
       <div className='flex flex-row items-center justify-between'>
         <div className='flex flex-col ml-6 mt-4'>
-          <h1 className='text-4xl font-bold'>SaaS Template</h1>
+          <h1 className='text-4xl font-bold'>Pheonix Portfolio</h1>
           <p className='text-neutral-400 mt-6'>
             A modern SaaS template built with Next.js, TypeScript, and Tailwind CSS.
             <br />
@@ -32,7 +32,7 @@ const minimalPortfolio = () => {
           </p>
         </div>
         <div>
-          <Link href={"https://layrd-ui-syntax.vercel.app/"}>
+          <Link href={"https://animatedportfolio-nu.vercel.app/"}>
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">
@@ -54,13 +54,13 @@ const minimalPortfolio = () => {
       <div className='mt-12'>
         <div className="flex flex-row gap-4">
           <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax.png" alt="SaaS Template Screenshot"
+            <Image src="/products/pheonix.png" alt="SaaS Template Screenshot"
               height={400}
               width={600}
               className='w-full max-w-3xl rounded-lg shadow-lg' />
           </div>
           <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax1.png" alt="SaaS Template Screenshot"
+            <Image src="/products/pheonix1.png" alt="SaaS Template Screenshot"
               height={400}
               width={600}
               className='w-full max-w-3xl rounded-lg shadow-lg' />
@@ -69,13 +69,13 @@ const minimalPortfolio = () => {
         <div className='flex flex-row gap-4'>
 
           <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax2.png" alt="SaaS Template Screenshot"
+            <Image src="/products/pheonix2.png" alt="SaaS Template Screenshot"
               height={400}
               width={600}
               className='w-full max-w-3xl rounded-lg shadow-lg' />
           </div>
           <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax.png" alt="SaaS Template Screenshot"
+            <Image src="/products/pheonix.png" alt="SaaS Template Screenshot"
               height={400}
               width={600}
               className='w-full max-w-3xl rounded-lg shadow-lg' />
@@ -87,4 +87,4 @@ const minimalPortfolio = () => {
   )
 }
 
-export default minimalPortfolio
+export default SimplePortfolio

@@ -66,10 +66,11 @@ export const primaryItems = [
 ];
 export const eliteItems = [
   { name: 'SaaS Template', href: '/templates/saas-template' },
-  { name: 'Minimal Portfolio', href: '/templates/minimal-portfolio' },
+  { name: 'Simple Portfolio', href: '/templates/simple-portfolio' },
   { name: 'SideFolio', href: '/templates/sidefolio' },
   // { name: 'Dillon Portfolio', href: '/templates/dillon-portfolio' },
-  { name: 'Simple Portfolio', href: '/templates/Simple-portfolio' },
+  { name: 'Dhruv Portfolio', href: '/templates/dhruv-portfolio' },
+  { name: 'Pheonix Portfolio', href: '/templates/pheonix-portfolio' },
   { name: 'Quizzer Template', href: '/templates/quizzer' },
   { name: 'AI-Agent', href: '/templates/ai-agent' },
   { name: 'Bloggify', href: '/templates/bloggify-template' },

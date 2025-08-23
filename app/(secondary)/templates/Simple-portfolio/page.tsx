@@ -17,12 +17,12 @@ const techs = [
   { name: 'Tailwind', logo: <IconBrandTailwind size={34} /> },
   { name: 'Typescript', logo: <IconBrandTypescript size={34} /> }
 ]
-const SimplePortfolio = () => {
+const minimalPortfolio = () => {
   return (
     <div className=' bg-black'>
       <div className='flex flex-row items-center justify-between'>
         <div className='flex flex-col ml-6 mt-4'>
-          <h1 className='text-4xl font-bold'>Simple Portfolio</h1>
+          <h1 className='text-4xl font-bold'>SaaS Template</h1>
           <p className='text-neutral-400 mt-6'>
             A modern SaaS template built with Next.js, TypeScript, and Tailwind CSS.
             <br />
@@ -32,7 +32,7 @@ const SimplePortfolio = () => {
           </p>
         </div>
         <div>
-          <Link href={"https://animatedportfolio-nu.vercel.app/"}>
+          <Link href={"https://layrd-ui-syntax.vercel.app/"}>
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">
@@ -87,4 +87,4 @@ const SimplePortfolio = () => {
   )
 }
 
-export default SimplePortfolio
+export default minimalPortfolio

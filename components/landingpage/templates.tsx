@@ -19,7 +19,7 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm ring-2 ring-white dark:ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://marketing-template-ten.vercel.app/">Live Preview</Link>
+            <Link href="/templates/bloggify-template">View Template</Link>
           </Button>
         </div>
 
@@ -84,7 +84,7 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm ring-2 dark:ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://ai-agentlayrdui.vercel.app/">Live Preview</Link>
+            <Link href="/templates/ai-agent">View Template</Link>
           </Button>
         </div>
 
@@ -149,7 +149,7 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://layrd-ui-syntax.vercel.app/">Live Preview</Link>
+            <Link href="/templates/saas-template">View Template</Link>
           </Button>
         </div>
 
@@ -214,7 +214,7 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://quizzer-template.vercel.app/">Live Preview</Link>
+            <Link href="/templates/quizzer-template">View Template</Link>
           </Button>
         </div>
 
@@ -279,7 +279,7 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://portfolio-temp-seven-alpha.vercel.app/">Live Preview</Link>
+            <Link href="/templates/pheonix-portfolio">View Template</Link>
           </Button>
         </div>
 
@@ -344,7 +344,73 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://animatedportfolio-nu.vercel.app/">Live Preview</Link>
+            <Link href="/templates/dhruv-portfolio">View Template</Link>
+          </Button>
+        </div>
+
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="max-w-3xl space-y-4">
+            <h1 className="text-2xl font-semibold sm:text-4xl">Portfolio</h1>
+            <p className="text-zinc-400 sm:text-lg">
+              A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS. Perfect for showcasing your
+              work.
+              <br className="hidden sm:block" />
+              Filled with microinteractions to keep your users engaged.
+            </p>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-3">
+            {[
+              {
+                alt: "Deployment dashboard screenshot",
+                src: "/products/dhruv.png",
+              },
+              {
+                alt: "Integrations and analytics screenshot",
+                src: "/products/dhruv1.png",
+              },
+              {
+                alt: "Pricing page screenshot",
+                src: "/products/dhruv2.png",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
+                className="group relative rounded-xl bg-black p-2  backdrop-blur-sm"
+              >
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
+                <div className="overflow-hidden rounded-xl">
+                  <Image
+                    src={item.src || "/placeholder.svg"}
+                    alt={item.alt}
+                    width={560}
+                    height={320}
+                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
+                    priority={i === 0}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </motion.section>
+      <motion.section
+        initial={{ opacity: 0, y: 50 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "-100px" }}
+        transition={{ duration: 0.8, ease: "easeOut" }}
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
+      >
+        <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
+          <Button
+            asChild
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
+          >
+            <Link href="/templates/simple-portfolio">View Template</Link>
           </Button>
         </div>
 
@@ -410,7 +476,7 @@ export default function Templates() {
             asChild
             className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://sidefolio-temp.vercel.app/">Live Preview</Link>
+            <Link href="/templates/sidefolio">View Template</Link>
           </Button>
         </div>
 
