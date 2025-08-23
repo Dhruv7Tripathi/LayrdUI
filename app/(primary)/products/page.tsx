@@ -69,9 +69,9 @@ export default function Products() {
         <div className="container mx-auto px-4 py-16">
           <div className="relative  z-10   mb-12">
             <h1 className="text-4xl font-bold mb-4">
-              <span className="text-white font-serif">Component Packs</span>
+              <span className="dark:text-white text-neutral-950 font-serif">Component Packs</span>
             </h1>
-            <p className="text-neutral-400 text-lg max-w-2xl ">
+            <p className="dark:text-neutral-400 text-neutral-700 text-lg max-w-2xl ">
               A growing collection of building blocks for your website.
             </p>
           </div>

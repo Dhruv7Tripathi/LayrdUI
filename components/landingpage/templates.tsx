@@ -6,18 +6,18 @@ import Image from 'next/image'
 
 export default function Templates() {
   return (
-    <div className='mr-12 overflow-hidden space-y-10'>
+    <div className='mr-12 dark:bg-black bg-white overflow-hidden space-y-10'>
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black  text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm ring-2 ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm ring-2 ring-white dark:ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://marketing-template-ten.vercel.app/">Live Preview</Link>
           </Button>
@@ -54,16 +54,16 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2  backdrop-blur-sm"
+                className="group relative rounded-xl bg-black p-2  backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
-                <div className="overflow-hidden rounded-xl">
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
+                <div className="overflow-hidden rounded-xs">
                   <Image
                     src={item.src || "/placeholder.svg"}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto aspect-[16/10] w-full ring ring-white/10 rounded-xl object-cover transition-transform duration-300 ease-out "
+                    className="h-auto aspect-[16/10] w-full  rounded-xs object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -77,12 +77,12 @@ export default function Templates() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm ring-2 ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm ring-2 dark:ring-white/10 bg-background px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://ai-agentlayrdui.vercel.app/">Live Preview</Link>
           </Button>
@@ -119,16 +119,16 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-xl bg-black p-2   backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
                 <div className="overflow-hidden rounded-xl">
                   <Image
                     src={item.src || "/placeholder.svg"}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
+                    className="h-auto aspect-[16/10] w-full rounded-xs object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -142,12 +142,12 @@ export default function Templates() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://layrd-ui-syntax.vercel.app/">Live Preview</Link>
           </Button>
@@ -184,16 +184,16 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-xl bg-black p-2  backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
                 <div className="overflow-hidden rounded-xl">
                   <Image
                     src={item.src || "/placeholder.svg"}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
+                    className="h-auto aspect-[16/10] w-full rounded-xs object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -207,12 +207,12 @@ export default function Templates() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://quizzer-template.vercel.app/">Live Preview</Link>
           </Button>
@@ -249,16 +249,16 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-xl bg-black p-2  backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
                 <div className="overflow-hidden rounded-xl">
                   <Image
                     src={item.src || "/placeholder.svg"}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full aspect-[16/10] rounded-xl object-cover transition-transform duration-300 ease-out"
+                    className="h-auto w-full aspect-[16/10] rounded-xs object-cover transition-transform duration-300 ease-out"
                     priority={i === 0}
                   />
                 </div>
@@ -272,14 +272,14 @@ export default function Templates() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
-            <Link href="https://layrd-ui-syntax.vercel.app/">Live Preview</Link>
+            <Link href="https://portfolio-temp-seven-alpha.vercel.app/">Live Preview</Link>
           </Button>
         </div>
 
@@ -314,16 +314,16 @@ export default function Templates() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
 
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-xl bg-black p-2  backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
                 <div className="overflow-hidden rounded-xl">
                   <Image
                     src={item.src || "/placeholder.svg"}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto aspect-[16/10] w-full rounded-xl object-cover transition-transform duration-300 ease-out "
+                    className="h-auto aspect-[16/10] w-full rounded-xs object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -337,12 +337,12 @@ export default function Templates() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://animatedportfolio-nu.vercel.app/">Live Preview</Link>
           </Button>
@@ -380,9 +380,9 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-xl bg-black p-2  backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
                 <div className="overflow-hidden rounded-xl">
                   <Image
                     src={item.src || "/placeholder.svg"}
@@ -403,12 +403,12 @@ export default function Templates() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="relative bg-black text-white py-6"
+        className="relative dark:bg-black bg-white text-black  dark:text-white py-6"
       >
         <div className="pointer-events-none absolute right-4 top-4 z-10 sm:right-6 sm:top-6">
           <Button
             asChild
-            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background"
+            className="pointer-events-auto rounded-sm bg-background ring-2 ring-white/10 px-5 py-2 text-sm font-medium text-neutral-950 dark:text-neutral-50 shadow-lg hover:bg-background"
           >
             <Link href="https://sidefolio-temp.vercel.app/">Live Preview</Link>
           </Button>
@@ -446,16 +446,16 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-2xl bg-zinc-900/30 p-2 ring-1 ring-white/10 backdrop-blur-sm"
+                className="group relative rounded-xl bg-white dark:bg-black p-2  backdrop-blur-sm"
               >
-                <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" />
+                {/* <div className="pointer-events-none absolute inset-0 rounded-2xl shadow-[0_10px_40px_-10px_rgba(0,0,0,0.6)]" /> */}
                 <div className="overflow-hidden rounded-xl">
                   <Image
                     src={item.src || "/placeholder.svg"}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="h-auto w-full aspect-[16/10] rounded-xl object-cover transition-transform duration-300 ease-out "
+                    className="h-auto w-full aspect-[16/10] object-cover transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>

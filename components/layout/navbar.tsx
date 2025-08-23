@@ -16,7 +16,7 @@ export default function Navbar() {
   return (
     <nav
       className={cn(
-        "w-full transition-all border-b border-neutral-400 dark:border-neutral-800/50 dark:bg-black bg-white shadow-lg backdrop-blur-md sticky top-0 z-50 duration-300",
+        "w-full transition-all border-b border-neutral-300 dark:border-neutral-800/50 dark:bg-black bg-white shadow-lg backdrop-blur-md sticky top-0 z-50 duration-300",
       )}
     >
       <div className="mx-auto max-w-8xl mr-12 ml-12">

@@ -108,7 +108,7 @@ export const Footer = () => {
           <h1 className="flex items-center gap-2 text-center">
             Made with
             <span className="animate-pulse">❤️</span>
-            heart by this guy
+            by this guy
           </h1>
         </div>
       </div>

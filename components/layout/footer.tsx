@@ -10,18 +10,6 @@ import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
     <footer className="bg-white dark:bg-black">
-      {/* <div className="flex items-center justify-center pointer-events-none">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1.5, ease: "easeOut" }}
-          className="text-[8rem] sm:text-[16rem]  md:text-[20rem] lg:text-[19rem]  font-bold  text-gray-700/10 select-none "
-          style={{ fontFamily: "sans-serif" }}
-        >
-          LayrdUI
-        </motion.div>
-      </div> */}
       <div className="border-t ">
         <div className="mx-auto max-w-8xl ml-12 border-t px-4 py-12 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
@@ -119,7 +107,7 @@ export const Footer = () => {
           <h1 className="flex items-center gap-2 text-center">
             Made with
             <span className="animate-pulse">❤️</span>
-            heart by this guy
+            by this guy
           </h1>
         </div>
       </div>
