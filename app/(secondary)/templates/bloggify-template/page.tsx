@@ -84,7 +84,7 @@ const AIAgent = () => {
 
       </div>
       <FeaturesSection />
-      {/* <Cta /> */}
+      <Cta />
     </div>
   )
 }

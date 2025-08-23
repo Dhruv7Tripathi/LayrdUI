@@ -34,7 +34,7 @@ export default function Navbar() {
       className={cn(
         "w-full transition-all border-t sticky top-0 z-50 duration-300",
         isScrolled
-          ? "border-b border-neutral-800/50 bg-neutral-900/40 shadow-lg backdrop-blur-md"
+          ? "border-b border-neutral-300 dark:border-neutral-800/50 bg-neutral-100/40 dark:bg-neutral-900/40 shadow-lg backdrop-blur-md"
           : "border-transparent bg-transparent shadow-none backdrop-blur-none",
       )}
     >

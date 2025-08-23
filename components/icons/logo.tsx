@@ -1,5 +1,5 @@
 export const StackedLayersLogo = () => (
-  <div className="flex items-center justify-center bg-white dark:bg-background/50 h-10 w-10 rounded-lg shadow-lg shadow-black/40">
+  <div className="flex items-center justify-center bg-background dark:bg-background/50 h-10 w-10 rounded-lg ">
     <svg
       viewBox="0 0 100 100"
       fill="none"

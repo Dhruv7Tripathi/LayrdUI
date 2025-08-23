@@ -21,14 +21,14 @@ export function ComponentPackCard({
           src={previewImage || "/placeholder.svg"}
           alt={`${title} preview`}
           fill
-          className="object-cover object-top group-hover:scale-100 transition-transform duration-300"
+          className="object-cover object-top rounded-xl  group-hover:scale-100 transition-transform duration-300"
         />
         {/* <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 to-transparent" /> */}
       </div>
 
       <div className="p-6 mb-6">
         <div className="flex items-center justify-between mb-3">
-          <h3 className="text-xl font-semibold text-white transition-colors">
+          <h3 className="text-xl font-semibold text-black dark:text-white transition-colors">
             {title}
           </h3>
         </div>

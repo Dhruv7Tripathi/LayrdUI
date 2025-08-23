@@ -38,7 +38,7 @@ export const HeroSection = () => {
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                            className="bg-gradient-stop mx-auto max-w-6xl text-balance bg-gradient-to-br from-neutral-100 via-neutral-100 via-50% to-neutral-100/30 bg-clip-text py-2 text-5xl font-medium leading-[1.1] tracking-tighter text-transparent md:text-6xl lg:text-7xl"
+                            className="bg-gradient-stop mx-auto max-w-6xl text-balance bg-gradient-to-br from-neutral-800 via-neutral-800 to-neutral-900/30 dark:from-neutral-100 dark:via-neutral-100 via-50% dark:to-neutral-100/30 bg-clip-text py-2 text-5xl font-medium leading-[1.1] tracking-tighter text-transparent md:text-6xl lg:text-7xl"
                         >
                             {/* Ship <Cover className="font-serif">Faster</Cover>
                             <br />
@@ -117,7 +117,7 @@ export const HeroSection = () => {
                             Build
                         </TextShimmer>
 
-                        <h1 className="text-5xl font-semibold p-2 text-balance bg-gradient-to-br from-neutral-100 via-neutral-100 to-neutral-100/30 bg-clip-text text-transparent">
+                        <h1 className="text-5xl font-semibold p-2 text-balance bg-gradient-to-br from-neutral-800 via-neutral-800 to-neutral-900/30 dark:from-neutral-100 dark:via-neutral-100 dark:to-neutral-100/30 bg-clip-text text-transparent">
                             Let&apos;s build something amazing
                         </h1>
 
@@ -131,7 +131,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative border-b border-neutral-800 text-white py-20"
+                        className="relative border-b border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto  max-w-8xl px-6">
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -144,7 +144,7 @@ export const HeroSection = () => {
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto mt-2 hover:bg-background border-2 border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg "
+                                        className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
                                     >
                                         <Link href="/templates/bloggify-template">View Template</Link>
                                     </Button>
@@ -191,7 +191,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative text-white border-b border-neutral-800 py-20"
+                        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -204,7 +204,7 @@ export const HeroSection = () => {
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto border mt-3 hover:bg-background border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg "
+                                        className="pointer-events-auto  mt-3 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
                                     >
                                         <Link href="/templates/ai-agent">View Template</Link>
                                     </Button>
@@ -251,7 +251,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative text-white py-20"
+                        className="relative text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -263,7 +263,7 @@ export const HeroSection = () => {
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto mt-2 rounded-sm border border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-50 shadow-lg hover:bg-background "
+                                        className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg hover:bg-background "
                                     >
                                         <Link href="/templates/Simple-portfolio">View Template</Link>
                                     </Button>
@@ -310,17 +310,17 @@ export const HeroSection = () => {
                             <Button
                                 variant="secondary"
                                 size="lg"
-                                className="group ring-2 ring-white/10 w-50 items-center gap-3 text-nowrap rounded-sm bg-background py-[10px] pl-3 pr-2 text-[0.9rem] text-sm text-neutral-200 transition-all duration-300 hover:bg-neutral-900/[1.98] hover:text-white"
+                                className="group ring-2 ring-neutral-300/40 dark:ring-white/10 w-50 items-center gap-3 text-nowrap rounded-sm bg-background py-[10px] pl-3 pr-2 text-[0.9rem] text-sm text-neutral-800 dark:text-neutral-200 transition-all duration-300 hover:bg-neutral-900/[1.98] "
                             >
                                 Show more
                                 <div className="relative overflow-hidden font-medium">
                                     <span className="invisible">
                                         <ChevronRightIcon size={14} />
                                     </span>
-                                    <span className="absolute left-0 top-0.5 text-neutral-200 transition-transform duration-300 ease-in-out hover:duration-150 group-hover:translate-x-full group-hover:text-white">
+                                    <span className="absolute left-0 top-0.5 text-neutral-800   dark:text-neutral-200 transition-transform duration-300 ease-in-out hover:duration-150 group-hover:translate-x-full hover:text-black dark:group-hover:text-white">
                                         <ChevronRightIcon size={14} />
                                     </span>
-                                    <span className="absolute left-0 top-0.5 -translate-x-full text-neutral-100 transition-transform duration-300 ease-in-out hover:duration-150 group-hover:translate-x-0 group-hover:text-white">
+                                    <span className="absolute left-0 top-0.5 -translate-x-full text-neutral-800 dark:text-neutral-100 transition-transform duration-300 ease-in-out hover:duration-150 group-hover:translate-x-0 hover:text-black dark:group-hover:text-white">
                                         <ChevronRightIcon size={14} />
                                     </span>
                                 </div>
@@ -333,7 +333,7 @@ export const HeroSection = () => {
                     <div className="container mx-auto px-4 py-16">
                         <div className="relative  z-10   mb-12">
                             <h1 className="text-4xl font-bold mb-4">
-                                <span className="text-white font-semibold">Component Packs</span>
+                                <span className=" text-neutral-900 dark:text-neutral-50 font-semibold">Component Packs</span>
                             </h1>
                             <TextShimmer
                                 className="cursor-default  text-lg"
