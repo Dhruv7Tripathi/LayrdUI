@@ -11,7 +11,7 @@ const Cta = () => {
             <span className="text-white font-extrabold">Get in touch</span>
           </h2>
           <p className="mt-4 text-gray-300">
-            We've helped thousands of <span className="text-white font-serif">founders and teams</span> build their products
+            We&apos;ve helped thousands of <span className="text-white font-serif">founders and teams</span> build their products
             and apps from scratch, and we can help you too.
           </p>
           <Link href="https://twitter.com/dhruvtripathi77">
@@ -24,7 +24,7 @@ const Cta = () => {
         <div className="bg-black border-l dark:bg-neutral-950 border-neutral-800 p-8 flex flex-col justify-center">
           <p className="text-neutral-300">
             Layrd literally took our requirements and quite literally ran with them.
-            To anyone reading this – I can't recommend Layrd enough, your job will be done exceptionally well,
+            To anyone reading this – I can&apos;t recommend Layrd enough, your job will be done exceptionally well,
             and you will be delighted with the end result.
           </p>
           <p className="mt-6 font-bold text-white">Rhaegar</p>

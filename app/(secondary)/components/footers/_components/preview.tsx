@@ -41,7 +41,7 @@ const FooterPreview = () => {
   const [sourceCode2, setSourceCode2] = useState(false);
   const [sourceManual2, setSourceManual2] = useState(true);
 
-  const nav1 = getNavigationFeaturedItems(title);
+  // const nav1 = getNavigationFeaturedItems(title);
   const nav2 = getNavigationFeaturedItems(title2);
 
   return (

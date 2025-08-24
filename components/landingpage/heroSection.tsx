@@ -6,7 +6,7 @@ import Navbar from "./landing-navbar"
 import { motion } from "framer-motion"
 import TextShimmer from "@/components/code/textshimmer";
 import { Footer } from "./landing-footer"
-import { FAQSection } from "./faq"
+// import { FAQSection } from "./faq"
 import Nextjs from "../icons/Nextjs"
 import ReactIcon from "../icons/React"
 import Motion from "../icons/Motion"
