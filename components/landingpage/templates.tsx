@@ -6,7 +6,7 @@ import Image from 'next/image'
 
 export default function Templates() {
   return (
-    <div className='mr-12 dark:bg-black bg-white overflow-hidden space-y-10'>
+    <div className='dark:bg-black bg-white overflow-hidden space-y-10'>
       <motion.section
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}

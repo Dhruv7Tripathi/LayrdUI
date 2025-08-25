@@ -52,7 +52,7 @@ export default function Navbar() {
 
             className="hidden md:flex items-center space-x-4"
           >
-            <div className="flex items-center ml-24 mr-24 gap-4 ">
+            <div className="flex items-center ml-24 mr-6 gap-4 ">
               <DocumentSearch />
               <Link href="https://github.com/dhruv7tripathi" >
                 <SiGithub size={20} />
