@@ -19,7 +19,7 @@ const techs = [
 ]
 const SimplePortfolio = () => {
   return (
-    <div className=' bg-black'>
+    <div className='px-6 md:px-16 py-8 bg-black'>
       <div className='flex flex-row items-center justify-between'>
         <div className='flex flex-col ml-6 mt-4'>
           <h1 className='text-4xl font-bold'>Pheonix Portfolio</h1>
@@ -31,7 +31,7 @@ const SimplePortfolio = () => {
             Includes authentication, responsive design, and essential UI components out of the box.
           </p>
         </div>
-        <div>
+        <div className='mr-16'>
           <Link href={"https://animatedportfolio-nu.vercel.app/"}>
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>

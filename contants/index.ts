@@ -71,7 +71,7 @@ export const eliteItems = [
   // { name: 'Dillon Portfolio', href: '/templates/dillon-portfolio' },
   { name: 'Dhruv Portfolio', href: '/templates/dhruv-portfolio' },
   { name: 'Pheonix Portfolio', href: '/templates/pheonix-portfolio' },
-  { name: 'Quizzer Template', href: '/templates/quizzer' },
+  { name: 'Quizzer Template', href: '/templates/quizzer-template' },
   { name: 'AI-Agent', href: '/templates/ai-agent' },
   { name: 'Bloggify', href: '/templates/bloggify-template' },
 ];

@@ -19,20 +19,20 @@ const techs = [
 ]
 const minimalPortfolio = () => {
   return (
-    <div className=' bg-black'>
+    <div className='bg-black text-white px-6 md:px-16 py-8 '>
       <div className='flex flex-row items-center justify-between'>
-        <div className='flex flex-col ml-6 mt-4'>
-          <h1 className='text-4xl font-bold'>SaaS Template</h1>
+        <div className='flex flex-col  mt-4'>
+          <h1 className='text-4xl font-bold'>Simple Portfolio</h1>
           <p className='text-neutral-400 mt-6'>
-            A modern SaaS template built with Next.js, TypeScript, and Tailwind CSS.
+            This portfolio showcases a clean, modern design focused on simplicity and usability.
             <br />
-            Easily customizable and production-ready, this template helps you launch your SaaS product faster.
+            Built with Next.js, TypeScript, and Tailwind CSS, it highlights your projects and skills with responsive layouts and smooth UI components.
             <br />
-            Includes authentication, responsive design, and essential UI components out of the box.
+            Perfect for developers looking to present their work professionally and make a strong impression online.
           </p>
         </div>
         <div>
-          <Link href={"https://layrd-ui-syntax.vercel.app/"}>
+          <Link href={"https://animatedportfolio-nu.vercel.app/"}>
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">
@@ -41,7 +41,7 @@ const minimalPortfolio = () => {
           </Button>
         </div>
       </div>
-      <div className="flex flex-wrap mt-6 ml-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
+      <div className="flex flex-wrap mt-6  items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
         <Tags overlap={true}>
           {techs.map((tech, index) => (
             <TagItem
@@ -51,38 +51,48 @@ const minimalPortfolio = () => {
           ))}
         </Tags>
       </div>
-      <div className='mt-12'>
-        <div className="flex flex-row gap-4">
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax.png" alt="SaaS Template Screenshot"
+      <div className="mt-12 space-y-8">
+        {/* Grid of 2x2 images */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="border rounded-2xl overflow-hidden">
+            <Image
+              src="/products/animatedportfolio.png"
+              alt="Animated Portfolio Screenshot"
               height={400}
               width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
+              className="w-full h-auto rounded-lg shadow-lg"
+            />
           </div>
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax1.png" alt="SaaS Template Screenshot"
+          <div className="border rounded-2xl overflow-hidden">
+            <Image
+              src="/products/animatedportfolio1.png"
+              alt="Animated Portfolio Screenshot"
               height={400}
               width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
+              className="w-full h-auto rounded-lg shadow-lg"
+            />
+          </div>
+          <div className="border rounded-2xl overflow-hidden">
+            <Image
+              src="/products/animatedportfolio2.png"
+              alt="Animated Portfolio Screenshot"
+              height={400}
+              width={600}
+              className="w-full h-auto rounded-lg shadow-lg"
+            />
+          </div>
+          <div className="border rounded-2xl overflow-hidden">
+            <Image
+              src="/products/animatedportfolio.png"
+              alt="Animated Portfolio Screenshot"
+              height={400}
+              width={600}
+              className="w-full h-auto rounded-lg shadow-lg"
+            />
           </div>
         </div>
-        <div className='flex flex-row gap-4'>
-
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax2.png" alt="SaaS Template Screenshot"
-              height={400}
-              width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
-          </div>
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/Syntax.png" alt="SaaS Template Screenshot"
-              height={400}
-              width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
-          </div>
-        </div>
-
       </div>
+
     </div>
   )
 }

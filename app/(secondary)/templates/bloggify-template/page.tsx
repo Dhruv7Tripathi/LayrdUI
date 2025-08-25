@@ -10,7 +10,6 @@ import {
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";
 import FeaturesSection from '@/components/features/ai-agent';
-import Cta from '@/components/layout/cta';
 const techs = [
   { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
   { name: 'React', logo: <IconBrandReact size={34} /> },
@@ -19,9 +18,9 @@ const techs = [
 ]
 const AIAgent = () => {
   return (
-    <div className=' bg-black'>
-      <div className='flex flex-row items-center justify-between'>
-        <div className='flex flex-col ml-6 mt-4'>
+    <div className='bg-black text-white px-6 md:px-16 py-8'>
+      <div className='flex flex-col mb-8 md:flex-row items-start md:items-center justify-between gap-8'>
+        <div className='flex flex-col  mt-4'>
           <h1 className='text-4xl font-bold'>Bloggify</h1>
           <p className='text-neutral-400 mt-6'>
             A modern AI agent template built with Next.js, TypeScript, and Tailwind CSS.
@@ -31,7 +30,7 @@ const AIAgent = () => {
             Includes authentication, responsive design, and essential UI components out of the box.
           </p>
         </div>
-        <div>
+        <div className='mr-16'>
           <Link href={"https://marketing-template-ten.vercel.app/"}>
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
@@ -41,7 +40,7 @@ const AIAgent = () => {
           </Button>
         </div>
       </div>
-      <div className="flex flex-wrap mt-6 ml-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
+      <div className="flex flex-wrap mt-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
         <Tags overlap={true}>
           {techs.map((tech, index) => (
             <TagItem
@@ -84,7 +83,6 @@ const AIAgent = () => {
 
       </div>
       <FeaturesSection />
-      <Cta />
     </div>
   )
 }

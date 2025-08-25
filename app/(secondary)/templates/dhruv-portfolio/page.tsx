@@ -9,7 +9,7 @@ import {
   IconBrandTypescript
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";
-import FeaturesSection from '@/components/features/ai-agent';
+import FeaturesSection from '@/components/features/dhruv-portfolio';
 // import Cta from '@/components/layout/cta';
 const techs = [
   { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
@@ -19,19 +19,19 @@ const techs = [
 ]
 const AIAgent = () => {
   return (
-    <div className=' bg-black'>
-      <div className='flex flex-row items-center justify-between'>
-        <div className='flex flex-col ml-6 mt-4'>
+    <div className='px-6 md:px-16 py-8 bg-black'>
+      <div className='flex flex-row items-center justify-between gap-8'>
+        <div className='flex flex-col  mt-4'>
           <h1 className='text-4xl font-bold'>Dhruv Portfolio</h1>
           <p className='text-neutral-400 mt-6'>
-            A modern portfolio template built with Next.js, TypeScript, and Tailwind CSS.
+            Dhruv Portfolio is a sleek and modern portfolio template designed for developers and creatives.
             <br />
-            Easily customizable and production-ready, this template helps you launch your portfolio faster.
+            Built with Next.js, TypeScript, and Tailwind CSS, it offers a fast, responsive, and easily customizable foundation.
             <br />
-            Includes authentication, responsive design, and essential UI components out of the box.
+            Showcase your projects, skills, and achievements with a clean UI, and deploy your personal site effortlessly.
           </p>
         </div>
-        <div>
+        <div className='mr-16'>
           <Link href={"https://dhruvtripathi.in"}>
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
@@ -41,7 +41,7 @@ const AIAgent = () => {
           </Button>
         </div>
       </div>
-      <div className="flex flex-wrap mt-6 ml-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
+      <div className="flex flex-wrap mt-6  items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
         <Tags overlap={true}>
           {techs.map((tech, index) => (
             <TagItem
@@ -52,7 +52,7 @@ const AIAgent = () => {
         </Tags>
       </div>
       <div className='mt-12'>
-        <div className="flex flex-row gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
             <Image src="/products/dhruv.png" alt="Bloggify Screenshot"
               height={400}
@@ -66,7 +66,7 @@ const AIAgent = () => {
               className='w-full max-w-3xl rounded-lg shadow-lg' />
           </div>
         </div>
-        <div className='flex flex-row gap-4'>
+        <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
 
           <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
             <Image src="/products/dhruv2.png" alt="Bloggify Screenshot"
@@ -84,7 +84,6 @@ const AIAgent = () => {
 
       </div>
       <FeaturesSection />
-      {/* <Cta /> */}
     </div>
   )
 }
