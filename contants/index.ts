@@ -9,7 +9,7 @@ export const navItems = [
   },
   {
     name: "Templates",
-    href: "/products"
+    href: "/templates"
   }
 ]
 

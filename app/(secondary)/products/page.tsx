@@ -64,7 +64,7 @@ const componentPacks = [
 export default function Products() {
   return (
     <div>
-      <Templates />
+      {/* <Templates /> */}
       <div className="min-h-screen mt-4 bg-neutral-900/[1.98]  text-white">
         <div className="container mx-auto px-4 py-16">
           <div className="relative  z-10   mb-12">
