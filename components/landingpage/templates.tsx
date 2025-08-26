@@ -23,7 +23,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Bloggify</h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -88,7 +88,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">AI Agent </h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -153,7 +153,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Startup Landing Page Template</h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -218,7 +218,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Quizzer Template</h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -283,7 +283,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -348,7 +348,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Portfolio</h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -414,7 +414,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Simple Portfolio</h1>
             <p className="text-zinc-400 sm:text-lg">
@@ -480,7 +480,7 @@ export default function Templates() {
           </Button>
         </div>
 
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-8xl border-b pb-12 px-6">
           <div className="max-w-3xl space-y-4">
             <h1 className="text-2xl font-semibold sm:text-4xl">Sidefolio</h1>
             <p className="text-zinc-400 sm:text-lg">
