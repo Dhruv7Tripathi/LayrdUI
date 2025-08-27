@@ -268,7 +268,7 @@ export default function Templates() {
                 asChild
                 className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg hover:bg-background "
               >
-                <Link href="/templates/Simple-portfolio">View Template</Link>
+                <Link href="/templates/pheonix-portfolio">View Template</Link>
               </Button>
             </div>
             {[
@@ -327,7 +327,7 @@ export default function Templates() {
                 asChild
                 className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg hover:bg-background "
               >
-                <Link href="/templates/dhruv-portfoli">View Template</Link>
+                <Link href="/templates/dhruv-portfolio">View Template</Link>
               </Button>
             </div>
             {[

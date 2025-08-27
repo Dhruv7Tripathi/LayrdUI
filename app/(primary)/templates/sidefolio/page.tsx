@@ -9,7 +9,7 @@ import {
   IconBrandTypescript
 } from "@tabler/icons-react";
 import { Tags, TagItem } from "@/components/ui/tags";
-
+import FeaturesSection from '@/components/features/sidefolio';
 
 const techs = [
   { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
@@ -19,9 +19,9 @@ const techs = [
 ]
 const Sidefolio = () => {
   return (
-    <div className='bg-black text-white px-6 md:px-16 py-8 '>
+    <div className='bg-black text-white px-6 md:px-6 py-8 '>
       <div className='flex flex-row items-center justify-between'>
-        <div className='flex flex-col ml-6 mt-4'>
+        <div className='flex flex-col  mt-4'>
           <h1 className='text-4xl font-bold'>Sidefolio</h1>
           <p className='text-neutral-400 mt-6'>
             Sidefolio is a sleek and modern portfolio template designed for developers and creatives.
@@ -41,7 +41,7 @@ const Sidefolio = () => {
           </Button>
         </div>
       </div>
-      <div className="flex flex-wrap mt-6 ml-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
+      <div className="flex flex-wrap mt-6  items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
         <Tags overlap={true}>
           {techs.map((tech, index) => (
             <TagItem
@@ -56,7 +56,7 @@ const Sidefolio = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="border rounded-2xl overflow-hidden">
             <Image
-              src="/products/Syntax.png"
+              src="/products/sidefolio.png"
               alt="SaaS Template Screenshot"
               height={400}
               width={600}
@@ -65,7 +65,7 @@ const Sidefolio = () => {
           </div>
           <div className="border rounded-2xl overflow-hidden">
             <Image
-              src="/products/Syntax1.png"
+              src="/products/sidefolio1.png"
               alt="SaaS Template Screenshot"
               height={400}
               width={600}
@@ -74,7 +74,7 @@ const Sidefolio = () => {
           </div>
           <div className="border rounded-2xl overflow-hidden">
             <Image
-              src="/products/Syntax2.png"
+              src="/products/sidefolio2.png"
               alt="SaaS Template Screenshot"
               height={400}
               width={600}
@@ -83,7 +83,7 @@ const Sidefolio = () => {
           </div>
           <div className="border rounded-2xl overflow-hidden">
             <Image
-              src="/products/Syntax.png"
+              src="/products/sidefolio3.png"
               alt="SaaS Template Screenshot"
               height={400}
               width={600}
@@ -92,7 +92,9 @@ const Sidefolio = () => {
           </div>
         </div>
       </div>
-
+      <div className='mt-20'>
+        <FeaturesSection />
+      </div>
     </div>
   )
 }

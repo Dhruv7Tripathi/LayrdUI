@@ -1,7 +1,7 @@
 export const navItems = [
   {
     name: "Components Pack",
-    href: "/components/footers"
+    href: "/components"
   },
   {
     name: "Pricing",
