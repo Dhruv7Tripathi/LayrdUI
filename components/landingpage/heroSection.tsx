@@ -75,7 +75,7 @@ export const HeroSection = () => {
                             >
                                 <Button
                                     size="lg"
-                                    className="text-lg w-full sm:w-auto bg-white dark:bg-background text-neutral-900 dark:text-neutral-100 group"
+                                    className="text-lg w-full sm:w-auto bg-background hover:bg-background dark:bg-background text-neutral-900 dark:text-neutral-100 group"
                                 >
                                     <Link href="/docs/intro" className="flex items-center">
                                         Browse Docs
