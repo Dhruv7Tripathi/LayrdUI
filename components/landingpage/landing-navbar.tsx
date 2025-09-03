@@ -10,6 +10,7 @@ import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
 import { StackedLayersLogo } from "@/components/icons/logo"
+import Image from "next/image"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
@@ -46,6 +47,7 @@ export default function Navbar() {
               aria-label="home"
               className=" flex items-center p-2 m-2 mr-4 space-x-2">
               <StackedLayersLogo />
+              {/* <Image src="/logo.png" alt="Logo" width={30} height={30} className="rounded-sm" /> */}
               <span className='text-2xl  space-x-2.5 font-bold'>LayrdUI</span>
             </Link>
 
