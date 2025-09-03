@@ -10,7 +10,6 @@ import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
 import { StackedLayersLogo } from "@/components/icons/logo"
-import Image from "next/image"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
