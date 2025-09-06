@@ -33,7 +33,12 @@ import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
 import { Footer } from "./footer";
 import Footer2 from "./footer2";
-
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 const FooterPreview = () => {
 
   const [sourceCode1, setSourceCode1] = useState(false);
@@ -48,6 +53,24 @@ const FooterPreview = () => {
     <>
       <MainContentContainer>
         <MainTitle title={title} description={description} />
+        <Accordion type="single" collapsible>
+          <AccordionItem value="item-1" className="bg-neutral-900 p-3 mt-4 mb-4 rounded-lg border border-neutral-800">
+            <AccordionTrigger className="text-3xl ">Installation</AccordionTrigger>
+            <AccordionContent>
+              <Dependencies step={1} title="Install the packages">
+                <CommandBlock
+                  npmCommand={packagesMap.npm}
+                  pnpmCommand={packagesMap.pnpm}
+                  yarnCommand={packagesMap.yarn}
+                  bunCommand={packagesMap.bun}
+                />
+              </Dependencies>
+              <Dependencies step={2} title="Add util file">
+                <CodeBlock fileName="lib/util.ts" code={utilcode} />
+              </Dependencies>
+            </AccordionContent>
+          </AccordionItem>
+        </Accordion>
         <ToggleButtonGroup
           sourceCode={sourceCode1}
           setSourceCode={setSourceCode1}
@@ -97,7 +120,7 @@ const FooterPreview = () => {
         )}
       </MainContentContainer>
 
-      <MainContentContainer>
+      {/* <MainContentContainer>
         <MainTitle title={title2} description={description2} />
         <ToggleButtonGroup
           sourceCode={sourceCode2}
@@ -147,7 +170,7 @@ const FooterPreview = () => {
           </>
         )}
         <ComponentNavigation previous={nav2.previous} next={nav2.next} />
-      </MainContentContainer>
+      </MainContentContainer> */}
     </>
   );
 };

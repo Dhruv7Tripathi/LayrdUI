@@ -68,7 +68,12 @@ export const metadata: Metadata = {
   category: "developer",
 };
 const Page = () => {
-  return <FooterPreview />;
+  return (
+    <div>
+
+      <FooterPreview />
+    </div>
+  );
 };
 
 export default Page;
