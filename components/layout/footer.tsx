@@ -59,12 +59,12 @@ export const Footer = () => {
                     </Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/components" className="text-muted-foreground hover:text-foreground transition-colors">
                       Components Pack
                     </Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/templates" className="text-muted-foreground hover:text-foreground transition-colors">
                       Templates
                     </Link>
                   </li>
@@ -77,7 +77,7 @@ export const Footer = () => {
 
                 <ul className="space-y-3 text-sm">
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/docs/intro" className="text-muted-foreground hover:text-foreground transition-colors">
                       Getting Started
                     </Link>
                   </li>

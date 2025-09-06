@@ -15,7 +15,7 @@ export function ComponentPackCard({
   previewImage,
 }: ComponentPackCardProps) {
   return (
-    <Card className="bg-neutral-900/[1.98] ring-1 ring-white/10 overflow-hidden rounded-xl duration-300">
+    <Card className="bg-neutral-950 ring-1 ring-white/10 overflow-hidden rounded-xl duration-300">
       <div className="relative h-48 w-full">
         <Image
           src={previewImage || "/placeholder.svg"}

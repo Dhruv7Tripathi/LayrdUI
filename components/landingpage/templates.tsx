@@ -138,7 +138,7 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
-              <h1 className="text-xl font-semibold sm:text-4xl">SaaS Template</h1>
+              <h1 className="text-xl font-semibold sm:text-4xl">Syntax Template</h1>
               <p className="text-zinc-400 max-w-[80%] text-[15px]">
                 A simple, clean, modern and minimalistic AI agent template for startups.
                 Filled with microinteractions to keep your users engaged.
@@ -152,16 +152,16 @@ export default function Templates() {
             </div>
             {[
               {
-                alt: "Deployment dashboard screenshot",
-                src: "/products/syntax.png",
+                alt: "Syntax template screenshot",
+                src: "/products/Syntax.png",
               },
               {
                 alt: "Integrations and analytics screenshot",
-                src: "/products/syntax1.png",
+                src: "/products/Syntax1.png",
               },
               {
                 alt: "Pricing page screenshot",
-                src: "/products/syntax2.png",
+                src: "/products/Syntax2.png",
               },
             ].map((item, i) => (
               <motion.div

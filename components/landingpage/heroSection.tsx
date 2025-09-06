@@ -352,8 +352,6 @@ export const HeroSection = () => {
                     </div>
                 </div>
                 <div className="relative z-10">
-
-                    {/* <FAQSection /> */}
                     <div className="h-150 mt-30">
 
                         <Cta />
