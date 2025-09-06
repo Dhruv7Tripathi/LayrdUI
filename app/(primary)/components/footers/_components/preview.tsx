@@ -11,28 +11,22 @@ import {
   utilcode,
   packagesMap
 } from "./show-code";
-import {
-  code2,
-  democode2,
-  title2,
-  description2,
-  routepoint2,
-  commandMap2,
-  utilcode2,
-  packagesMap as packagesMap2
-} from "./show-code-f2";
+// import {
+//   title2,
+//   packagesMap as packagesMap2
+// } from "./show-code-f2";
 import ToggleButtonGroup from "@/components/content/togglebuttongroup";
 import MainTitle from "@/components/content/maintitle";
 import PreviewComponentContainer from "@/components/content/previewcomponentcontainer";
 import MainContentContainer from "@/components/content/maincontentcontainer";
-import ComponentNavigation from "@/components/layout/componentnavigation";
-import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
+// import ComponentNavigation from "@/components/layout/componentnavigation";
+// import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
 import { ComponentSource } from "@/components/code/componentsource";
 import { CommandBlock } from "@/components/code/command-block";
 import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
 import { Footer } from "./footer";
-import Footer2 from "./footer2";
+// import Footer2 from "./footer2";
 import {
   Accordion,
   AccordionContent,
@@ -43,11 +37,11 @@ const FooterPreview = () => {
 
   const [sourceCode1, setSourceCode1] = useState(false);
   const [sourceManual1, setSourceManual1] = useState(true);
-  const [sourceCode2, setSourceCode2] = useState(false);
-  const [sourceManual2, setSourceManual2] = useState(true);
+  // const [sourceCode2, setSourceCode2] = useState(false);
+  // const [sourceManual2, setSourceManual2] = useState(true);
 
   // const nav1 = getNavigationFeaturedItems(title);
-  const nav2 = getNavigationFeaturedItems(title2);
+  // const nav2 = getNavigationFeaturedItems(title2);
 
   return (
     <>

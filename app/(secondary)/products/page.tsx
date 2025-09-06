@@ -13,6 +13,7 @@ const componentPacks = [
     originalPrice: 18,
     currentPrice: 12,
     previewImage: "/products/aiagent.png",
+    href: "/components/herosections",
   },
   {
     id: "footers",
@@ -22,6 +23,7 @@ const componentPacks = [
     originalPrice: 15,
     currentPrice: 10,
     previewImage: "/others/footers.png",
+    href: "/components/footers",
   },
   {
     id: "pricing-sections",
@@ -31,6 +33,7 @@ const componentPacks = [
     originalPrice: 14,
     currentPrice: 9,
     previewImage: "/others/pricing.png",
+    href: "/components/pricing",
   },
   {
     id: "cta",
@@ -40,6 +43,7 @@ const componentPacks = [
     originalPrice: 15,
     currentPrice: 9,
     previewImage: "/others/ctas.png",
+    href: "/components/cta",
   },
   {
     id: "bento-grids",
@@ -49,6 +53,7 @@ const componentPacks = [
     originalPrice: 18,
     currentPrice: 12,
     previewImage: "/others/bentogrid.png",
+    href: "/components/bentogrids",
   },
   {
     id: "faqs",
@@ -58,6 +63,7 @@ const componentPacks = [
     originalPrice: 15,
     currentPrice: 9,
     previewImage: "/others/faqs.png",
+    href: "/components/faqs",
   },
 ]
 

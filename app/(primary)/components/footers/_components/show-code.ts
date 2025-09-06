@@ -29,7 +29,6 @@ export const packagesMap = {
 };
 
 export const democode =
-
   `
 
 "use client"
