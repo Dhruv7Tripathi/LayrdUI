@@ -306,7 +306,7 @@ export const HeroSection = () => {
                         </div>
                     </motion.section>
                     <div className="text-center relative z-10">
-                        <Link href={"/products"}>
+                        <Link href={"/templates"}>
                             <Button
                                 variant="secondary"
                                 size="lg"
@@ -335,13 +335,10 @@ export const HeroSection = () => {
                             <h1 className="text-4xl font-bold mb-4">
                                 <span className=" text-neutral-900 dark:text-neutral-50 font-semibold">Component Packs</span>
                             </h1>
-                            <TextShimmer
-                                className="cursor-default  text-lg"
-                                repeatDelay={0.5}
-                                delay={1.5}
-                            >
+                            <p className="text-neutral-600 dark:text-neutral-400">
+
                                 A growing collection of building blocks for your website.
-                            </TextShimmer>
+                            </p>
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
