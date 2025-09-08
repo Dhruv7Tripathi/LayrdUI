@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import Dependencies from "@/components/content/dependencies";
 import {
-  code,
+  // code,
   democode,
   title,
   description,
@@ -21,7 +21,7 @@ import PreviewComponentContainer from "@/components/content/previewcomponentcont
 import MainContentContainer from "@/components/content/maincontentcontainer";
 // import ComponentNavigation from "@/components/layout/componentnavigation";
 // import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
-import { ComponentSource } from "@/components/code/componentsource";
+// import { ComponentSource } from "@/components/code/componentsource";
 import { CommandBlock } from "@/components/code/command-block";
 import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
@@ -93,7 +93,7 @@ const FooterPreview = () => {
           />
         ) : (
           <>
-            <Dependencies step={1} title="Install the packages">
+            {/* <Dependencies step={1} title="Install the packages">
               <CommandBlock
                 npmCommand={packagesMap.npm}
                 pnpmCommand={packagesMap.pnpm}
@@ -109,7 +109,7 @@ const FooterPreview = () => {
                 <CodeBlock fileName={`${routepoint}.tsx`} code={code} />
               </ComponentSource>
             </Dependencies>
-            <Dependencies step={4} title="Update the import paths to match your project setup" />
+            <Dependencies step={4} title="Update the import paths to match your project setup" /> */}
           </>
         )}
       </MainContentContainer>

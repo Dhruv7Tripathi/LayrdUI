@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+// import { motion } from "framer-motion";
 
 interface ToggleManualCliProps {
   sourceManual: boolean;
@@ -8,8 +8,8 @@ interface ToggleManualCliProps {
 }
 
 export default function ToggleManualCli({
-  sourceManual,
-  setSourceManual,
+  // sourceManual,
+  // setSourceManual,
 }: ToggleManualCliProps) {
   return (
     <>
@@ -21,10 +21,10 @@ export default function ToggleManualCli({
       </h2>
       <div className="my-6 flex flex-col gap-2 border-b border-neutral-300/50 dark:border-neutral-800/60 xs:flex-row xs:justify-between">
         <div className="relative flex flex-row gap-2">
-          <button
+          {/* <button
             className={`relative inline-flex h-9 items-center justify-center gap-1.5 rounded-none px-4 pb-3 pt-2 text-sm font-medium transition-colors ${!sourceManual
-                ? "text-zinc-950 duration-300 dark:text-white"
-                : "text-neutral-500 dark:text-neutral-400"
+              ? "text-zinc-950 duration-300 dark:text-white"
+              : "text-neutral-500 dark:text-neutral-400"
               }`}
             onClick={() => setSourceManual(false)}
           >
@@ -44,8 +44,8 @@ export default function ToggleManualCli({
           </button>
           <button
             className={`relative inline-flex h-9 items-center justify-center gap-1.5 rounded-none px-4 pb-3 pt-2 text-sm font-medium transition-colors ${sourceManual
-                ? "text-zinc-950 duration-300 dark:text-white"
-                : "text-neutral-500 dark:text-neutral-400"
+              ? "text-zinc-950 duration-300 dark:text-white"
+              : "text-neutral-500 dark:text-neutral-400"
               }`}
             onClick={() => setSourceManual(true)}
           >
@@ -62,7 +62,7 @@ export default function ToggleManualCli({
               />
             )}
             <span>Manual</span>
-          </button>
+          </button> */}
         </div>
       </div>
     </>
