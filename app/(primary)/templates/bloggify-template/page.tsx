@@ -35,7 +35,7 @@ const AIAgent = () => {
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">
-            <Link href={"/zip-files/bloggify.zip"} target="_blank" rel="noreferrer" download>
+            <Link href={"/zip-files/marketing-template.zip"} target="_blank" rel="noreferrer" download>
               Download</Link>
           </Button>
         </div>

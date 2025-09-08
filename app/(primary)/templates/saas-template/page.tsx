@@ -22,7 +22,7 @@ const SaaSTemplate = () => {
     <div className='px-6 md:px-16 py-8 bg-black text-white'>
       <div className='flex flex-row items-center justify-between'>
         <div className='flex flex-col  mt-4'>
-          <h1 className='text-4xl font-bold'>SaaS Template</h1>
+          <h1 className='text-4xl font-bold'>Syntax Template</h1>
           <p className='text-neutral-400 mt-6'>
             Syntax Template is a robust SaaS starter kit designed to accelerate your product launch.
             <br />

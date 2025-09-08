@@ -70,18 +70,19 @@ export default function Components() {
       {/* Background Grid */}
       <div
         className="
-          absolute inset-0
-          h-full w-full
-          pointer-events-none
-          z-0
-          opacity-30
-          [background-size:35px_35px]
-          [background-position:0_0,0_0]
-          [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]
-          [-webkit-mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]
-          bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)]
-          dark:bg-[linear-gradient(to_right,#ffffff18_1px,transparent_1px),linear-gradient(to_bottom,#ffffff18_1px,transparent_1px)]
-        "
+    absolute inset-0
+    h-[550px] w-[100%]
+    pointer-events-none
+    z-0
+    opacity-50
+    [background-size:55px_55px]
+    [background-position:0_0,0_0]
+    [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]
+    [-webkit-mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]
+
+    bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)]
+    dark:bg-[linear-gradient(to_right,#ffffff18_1px,transparent_1px),linear-gradient(to_bottom,#ffffff18_1px,transparent_1px)]
+  "
         aria-hidden="true"
       />
 
