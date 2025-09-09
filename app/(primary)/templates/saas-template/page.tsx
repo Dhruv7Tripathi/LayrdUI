@@ -36,9 +36,15 @@ const SaaSTemplate = () => {
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">
-            <Link href={"/zip-files/Syntax.zip"} target="_blank" rel="noreferrer" download>
-              Download</Link>
+            <Link
+              href="https://drive.google.com/uc?export=download&id=1cxnlcDcmUivwhYebUzQBxM6ejgxL6Pck"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Download
+            </Link>
           </Button>
+
         </div>
       </div>
       <div className="flex flex-wrap mt-6  items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">

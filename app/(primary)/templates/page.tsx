@@ -11,7 +11,7 @@ export default function TemplatesPage() {
     h-[550px] w-[100%]
     pointer-events-none
     z-0
-    opacity-50
+    opacity-80
     [background-size:55px_55px]
     [background-position:0_0,0_0]
     [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]
