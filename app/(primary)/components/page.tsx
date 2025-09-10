@@ -6,7 +6,7 @@ const componentPacks = [
   {
     id: "hero-sections",
     title: "Hero Sections",
-    description: "A collection of hero sections that are modern and stand out",
+    description: "A collection of hero sections that are modern and stand out with micro interactions.",
     componentCount: 9,
     originalPrice: 18,
     currentPrice: 12,
@@ -40,7 +40,7 @@ const componentPacks = [
     componentCount: 6,
     originalPrice: 15,
     currentPrice: 9,
-    previewImage: "/others/ctas.png",
+    previewImage: "/others/cta.png",
     href: "/components/cta",
   },
   {

@@ -363,11 +363,20 @@ export const HeroSection = () => {
     )
 }
 
+// Component packs are curated sets of reusable UI blocks designed to help developers build modern websites faster.
+// Each pack focuses on a specific section or pattern, such as hero sections, footers, pricing tables, FAQs, bento grids, and CTAs.
+// These packs feature clean design, subtle micro-interactions, and minimal animations to enhance user experience.
+// They are ideal for startups, SaaS products, portfolios, and landing pages, providing flexibility and customization out of the box.
+// Component packs are curated sets of reusable UI blocks for modern websites.
+// Each pack focuses on a specific section or pattern, featuring clean design, subtle micro-interactions, and minimal animations.
+// Ideal for startups, SaaS products, portfolios, and landing pages, these packs provide flexibility and easy customization.
 const componentPacks = [
+    // Curated packs of reusable UI blocks for modern websites, each focused on a specific section or pattern.
+    // These packs help developers build faster with clean design, micro-interactions, and easy customization.
     {
         id: "hero-sections",
         title: "Hero Sections",
-        description: "A collection of hero sections that are modern and stand out",
+        description: "A collection of hero sections that are modern and stand out with micro interactions and minimal animations",
         componentCount: 9,
         originalPrice: 18,
         currentPrice: 12,
@@ -397,7 +406,7 @@ const componentPacks = [
     {
         id: "faqs",
         title: "FAQs",
-        description: "Frequently asked questions and answers",
+        description: "FAQ sections with interactive elements and clean design with subtle animations.",
         componentCount: 6,
         originalPrice: 15,
         currentPrice: 9,
@@ -407,7 +416,7 @@ const componentPacks = [
     {
         id: "bento-grids",
         title: "Bento Grids",
-        description: "A set of bento grids for unique layouts",
+        description: "A set of bento grids for unique layouts with micro interactions and minimal animations",
         componentCount: 3,
         originalPrice: 18,
         currentPrice: 12,
@@ -417,11 +426,11 @@ const componentPacks = [
     {
         id: "cta",
         title: "CTAs",
-        description: "Engaging sections to encourage user interaction",
+        description: "Engaging sections to encourage user interaction and conversions with micro interactions and minimal animations",
         componentCount: 2,
         originalPrice: 15,
         currentPrice: 9,
-        previewImage: "/others/ctas.png",
+        previewImage: "/others/cta.png",
         href: "/components/cta",
     },
 ]
