@@ -31,7 +31,7 @@ const componentPacks = [
     originalPrice: 14,
     currentPrice: 9,
     previewImage: "/others/pricing.png",
-    href: "/components/pricing",
+    href: "/components/pricing-sections",
   },
   {
     id: "cta",

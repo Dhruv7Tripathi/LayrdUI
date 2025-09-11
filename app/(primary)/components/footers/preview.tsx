@@ -104,12 +104,12 @@ import {
 } from "./_footer/show-code";
 
 import {
-  democode as democode2,
-  title as title2,
-  description as description2,
-  routepoint as routepoint2,
-  commandMap as commandMap2,
-} from "./_footer/show-code";
+  democode2,
+  title2,
+  description2,
+  routepoint2,
+  commandMap2,
+} from "./_footer2/show-code";
 
 import ToggleButtonGroup from "@/components/content/togglebuttongroup";
 import MainTitle from "@/components/content/maintitle";
@@ -119,7 +119,7 @@ import { CommandBlock } from "@/components/code/command-block";
 import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
 import { Footer as Footer1 } from "./_footer/footer";
-import { Footer as Footer2 } from "./_footer/footer";
+import Footer from "./_footer2/footer";
 import {
   Accordion,
   AccordionContent,
@@ -158,7 +158,7 @@ export default function FooterPreview() {
       </Accordion>
 
       {/* ===== Footer 1 ===== */}
-      <MainTitle title={title1} description={description1} />
+      {/* <MainTitle title={title1} description={description1} /> */}
       <ToggleButtonGroup
         sourceCode={sourceCode1}
         setSourceCode={setSourceCode1}
@@ -183,7 +183,7 @@ export default function FooterPreview() {
       />
 
       {/* ===== Footer 2 ===== */}
-      <MainTitle title={title2} description={description2} />
+      {/* <MainTitle title={title2} description={description2} /> */}
       <ToggleButtonGroup
         sourceCode={sourceCode2}
         setSourceCode={setSourceCode2}
@@ -191,7 +191,7 @@ export default function FooterPreview() {
       />
       {!sourceCode2 ? (
         <PreviewComponentContainer>
-          <Footer2 />
+          <Footer />
         </PreviewComponentContainer>
       ) : (
         <CodeBlock

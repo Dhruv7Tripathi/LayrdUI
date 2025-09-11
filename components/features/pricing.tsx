@@ -160,7 +160,7 @@ export function PricingCard({
               Popular
             </p>
           )}
-          {frequency === 'yearly' && (
+          {/* {frequency === 'yearly' && (
             <p className="bg-primary text-primary-foreground flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs">
               {Math.round(
                 ((plan.price.monthly * 12 - plan.price.yearly) /
@@ -170,7 +170,7 @@ export function PricingCard({
               )}
               % off
             </p>
-          )}
+          )} */}
         </div>
 
         <div className="text-lg font-medium">{plan.name}</div>
