@@ -44,7 +44,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { ArrowRight, Github, Twitter, Linkedin, Heart, ExternalLink } from "lucide-react"
 
-const Footer2 = () => {
+const Footer = () => {
   return (
     <footer className="relative border-t border-border/50 bg-gradient-to-b from-background to-muted/30">
       <div aria-hidden className="absolute inset-0 pointer-events-none opacity-30">
@@ -187,5 +187,5 @@ const Footer2 = () => {
   )
 }
 
-export default Footer2
+export default Footer
 `;
