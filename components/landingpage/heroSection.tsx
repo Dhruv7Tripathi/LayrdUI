@@ -372,7 +372,7 @@ const componentPacks = [
         originalPrice: 18,
         currentPrice: 12,
         previewImage: "/products/aiagent.png",
-        href: "/components/herosections",
+        href: "/components/hero-sections",
     },
     {
         id: "footers",
