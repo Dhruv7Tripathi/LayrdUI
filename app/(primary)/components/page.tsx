@@ -41,7 +41,7 @@ const componentPacks = [
     originalPrice: 15,
     currentPrice: 9,
     previewImage: "/others/cta.png",
-    href: "/components/cta",
+    href: "/components/CTA-Sections",
   },
   {
     id: "bento-grids",

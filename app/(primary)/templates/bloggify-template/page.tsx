@@ -35,9 +35,15 @@ const AIAgent = () => {
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">
-            <Link href={"/zip-files/marketing-template.zip"} target="_blank" rel="noreferrer" download>
-              Download</Link>
+            <Link
+              href="https://drive.google.com/uc?export=download&id=1STXt1yo9xm2P3pZWKI4vIDI7Y0hYwalC"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Download
+            </Link>
           </Button>
+
         </div>
       </div>
       <div className="flex flex-wrap mt-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">

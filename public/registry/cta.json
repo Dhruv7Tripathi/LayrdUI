@@ -1,0 +1,23 @@
+{
+  "name": "cta",
+  "type": "components:ui",
+  "registry": "custom",
+  "files": [
+    {
+      "name": "components/cta.tsx",
+      "content": "// components/cta.tsx\n\"use client\";\n\nimport React from \"react\";\nimport Link from \"next/link\";\n\nfunction TextGlitch({ text }: { text: string }) {\n  return (\n    <div className=\"relative overflow-hidden\">\n      <span className=\"invisible\">{text}</span>\n      <span className=\"absolute left-0 top-0 font-semibold transition-transform duration-500 ease-in-out hover:duration-300 group-hover:-translate-y-full\">\n        {text}\n      </span>\n      <span className=\"absolute left-0 top-0 translate-y-full font-semibold transition-transform duration-500 ease-in-out hover:duration-300 group-hover:translate-y-0\">\n        {text}\n      </span>\n    </div>\n  );\n}\n\nexport default function CTA() {\n  return (\n    <div className=\"bg-black flex flex-col justify-center items-center min-h-screen space-y-4 p-6 rounded-lg shadow-lg\">\n      <div className=\"text-center bg-neutral-950 justify-center w-full rounded-xl p-12 ml-12 mr-12 border border-dashed border-neutral-800 flex flex-col items-center mx-auto\">\n        <h2 className=\"bg-gradient-stop mx-auto max-w-6xl text-balance bg-gradient-to-br from-neutral-800 via-neutral-800 to-neutral-900/30 dark:from-neutral-100 dark:via-neutral-100 via-50% dark:to-neutral-100/30 bg-clip-text py-2 px-2 text-6xl font-bold leading-[1.1] tracking-tighter text-transparent md:text-6xl lg:text-7xl\">\n          Ready to get started?\n        </h2>\n        <p className=\"mt-2 mb-8 max-w-xl text-center text-white text-base\">\n          Join thousands of users who&apos;ve already boosted their productivity with our tools.\n          Whether you&apos;re managing tasks or planning big projects — we&apos;ve got you covered.\n          Sign up now and take control of your time.\n        </p>\n        <Link\n          href={\"/createTodo\"}\n          className=\"group w-40 flex items-center justify-center gap-2 rounded-xl border border-neutral-600 bg-neutral-950 px-5 py-3 text-sm font-semibold text-white shadow-[inset_0px_0px_7px_1px_#535353] transition-all duration-300 hover:bg-neutral-800/50 md:text-[1rem]\"\n        >\n          <TextGlitch text={\"Get Started\"} />\n        </Link>\n      </div>\n    </div>\n  );\n}"
+    }
+  ],
+  "description": "A full-screen call-to-action (CTA) component with animated text glitch effect, styled using Tailwind CSS. Includes heading, description, and a button linking to /createTodo.",
+  "dependencies": [],
+  "devDependencies": [],
+  "keywords": [
+    "cta",
+    "tailwind",
+    "call to action",
+    "component",
+    "get started",
+    "shadcn",
+    "nextjs"
+  ]
+}

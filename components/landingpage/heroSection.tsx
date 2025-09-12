@@ -363,16 +363,7 @@ export const HeroSection = () => {
     )
 }
 
-// Component packs are curated sets of reusable UI blocks designed to help developers build modern websites faster.
-// Each pack focuses on a specific section or pattern, such as hero sections, footers, pricing tables, FAQs, bento grids, and CTAs.
-// These packs feature clean design, subtle micro-interactions, and minimal animations to enhance user experience.
-// They are ideal for startups, SaaS products, portfolios, and landing pages, providing flexibility and customization out of the box.
-// Component packs are curated sets of reusable UI blocks for modern websites.
-// Each pack focuses on a specific section or pattern, featuring clean design, subtle micro-interactions, and minimal animations.
-// Ideal for startups, SaaS products, portfolios, and landing pages, these packs provide flexibility and easy customization.
 const componentPacks = [
-    // Curated packs of reusable UI blocks for modern websites, each focused on a specific section or pattern.
-    // These packs help developers build faster with clean design, micro-interactions, and easy customization.
     {
         id: "hero-sections",
         title: "Hero Sections",
@@ -431,6 +422,6 @@ const componentPacks = [
         originalPrice: 15,
         currentPrice: 9,
         previewImage: "/others/cta.png",
-        href: "/components/cta",
+        href: "/components/CTA-Sections",
     },
 ]
