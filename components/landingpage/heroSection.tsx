@@ -66,7 +66,7 @@ export const HeroSection = () => {
                                     size="lg"
                                     className="text-lg px-8 py-5 w-[18rem] sm:w-auto"
                                 >
-                                    <Link href="/products">Start Building</Link>
+                                    <Link href="/templates">Start Building</Link>
                                 </Button>
                             </motion.div>
 
@@ -83,7 +83,7 @@ export const HeroSection = () => {
                                             whileHover={{ x: 4 }}
                                             transition={{ type: "spring", stiffness: 300, damping: 20 }}
                                         >
-                                            <ChevronRight className="ml-2 size-5 transition-transform group-hover:translate-x-3" />
+                                            <ChevronRight className="ml-2 mt-1 size-5 transition-transform group-hover:translate-x-3" />
                                         </motion.span>
                                     </Link>
                                 </Button>

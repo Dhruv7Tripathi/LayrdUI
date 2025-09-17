@@ -34,7 +34,11 @@ const Quizzer = () => {
           </p>
         </div>
         <div className='mr-16'>
-          <Link href={"https://quizzer-template.vercel.app/"}>
+          <Link href={"https://quizzer-template.vercel.app/"}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block"
+          >
             <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
           </Link>
           <Button asChild variant="default" className="mt-4 ml-2">

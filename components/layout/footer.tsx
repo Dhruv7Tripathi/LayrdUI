@@ -107,7 +107,10 @@ export const Footer = () => {
           <h1 className="flex items-center gap-2 text-center">
             Made with
             <span className="animate-pulse">❤️</span>
-            by this guy
+            by
+            <Link href="https://dhruvtripathi.in" target="_blank" rel="noreferrer" className="hover:text-foreground">
+              Dhruv Tripathi
+            </Link>
           </h1>
         </div>
       </div>

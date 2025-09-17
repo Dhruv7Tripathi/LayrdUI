@@ -60,28 +60,28 @@ export const Footer = () => {
                     </Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/components" className="text-muted-foreground hover:text-foreground transition-colors">
                       Components Pack
                     </Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/templates" className="text-muted-foreground hover:text-foreground transition-colors">
                       Templates
                     </Link>
                   </li>
-                  <li>
+                  {/* <li>
                     <Link href="/docs/install-nextjs" className="text-muted-foreground hover:text-foreground transition-colors">
                       Docs
                     </Link>
-                  </li>
+                  </li> */}
                 </ul>
 
                 <ul className="space-y-3 text-sm">
-                  <li>
+                  {/* <li>
                     <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
                       Getting Started
                     </Link>
-                  </li>
+                  </li> */}
                   <li>
                     <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
                       Terms & Conditions
@@ -102,15 +102,6 @@ export const Footer = () => {
         <h1 className="select-none pb-10 bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
           Layrd UI
         </h1>
-      </div>
-      <div className="border-t-border-gray-200">
-        <div className="mx-auto max-w-6xl px-6 py-6 flex justify-center items-center">
-          <h1 className="flex items-center gap-2 text-center">
-            Made with
-            <span className="animate-pulse">❤️</span>
-            by this guy
-          </h1>
-        </div>
       </div>
     </footer>
   )

@@ -31,10 +31,19 @@ const SimplePortfolio = () => {
             Includes authentication, responsive design, and essential UI components out of the box.
           </p>
         </div>
+
         <div className='mr-16'>
-          <Link href={"https://portfolio-temp-seven-alpha.vercel.app/"}>
-            <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
+          <Link
+            href="https://portfolio-temp-seven-alpha.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block"
+          >
+            <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>
+              Live Preview
+            </button>
           </Link>
+
           <Button asChild variant="default" className="mt-4 ml-2">
             <Link
               href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
@@ -43,9 +52,9 @@ const SimplePortfolio = () => {
               Download
             </Link>
           </Button>
-
-
         </div>
+
+
       </div>
       <div className="flex flex-wrap mt-6 ml-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
         <Tags overlap={true}>
