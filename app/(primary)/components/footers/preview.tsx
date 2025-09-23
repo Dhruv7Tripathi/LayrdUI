@@ -96,7 +96,7 @@ import Dependencies from "@/components/content/dependencies";
 import {
   democode as democode1,
   title as title1,
-  description as description1,
+  // description as description1,
   routepoint as routepoint1,
   commandMap as commandMap1,
   utilcode as utilcode1,
@@ -106,7 +106,7 @@ import {
 import {
   democode2,
   title2,
-  description2,
+  // description2,
   routepoint2,
   commandMap2,
 } from "./_footer2/show-code";
