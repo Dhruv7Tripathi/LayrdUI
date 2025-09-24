@@ -3,15 +3,15 @@ import Link from 'next/link'
 
 const Cta = () => {
   return (
-    <div className=" bg-neutral-100/[1.08] border-neutral-900 border-t-2 border-b-2 border  ml-20 mr-20 rounded-xl max-w-9xl dark:bg-neutral-950 ">
-      <div className="flex py-12   shadow-xs  max-w-8xl mx-auto border-l-2 border-r-2 border-dashed sm:px-6 lg:px-8 flex-col items-center justify-center space-y-4 text-center">
+    <div className=" bg-neutral-100 border-neutral-100 dark:border-neutral-900 border-dashed  border  ml-20 mr-20 rounded-lg max-w-9xl dark:bg-neutral-950 ">
+      <div className="flex py-12   shadow-xs  max-w-8xl mx-auto border-dashed sm:px-6 lg:px-8 flex-col items-center justify-center space-y-4 text-center">
         <h1 className="text-3xl md:text-4xl p-2 font-bold bg-gradient-to-r  from-neutral-800  via-neutral-900 to-neutral-700 dark:from-neutral-100 dark:via-neutral-200 dark:to-neutral-400 bg-clip-text text-transparent">
           Transform Your Vision Into a Stunning Website That Gets Noticed.
         </h1>
 
         <p className="text-muted-foreground max-w-5xl text-base md:text-lg">
           Stand out from the crowd with a website that captivates, converts, and grows your brand.
-          Partner with us for a digital experience that’s sleek, fast, and unforgettable—so you can focus on what you do best.
+          Partner with us for a digital experience that&apos;s sleek, fast, and unforgettable—so you can focus on what you do best.
         </p>
 
         <Link

@@ -96,7 +96,7 @@ export const HeroSection = () => {
                             transition={{ duration: 0.8, delay: 0.9, ease: "easeOut" }}
                             className="mt-12 sm:mt-16 lg:mt-16"
                         >
-                            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-6 opacity-60">
+                            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 lg:gap-6 ">
                                 <Nextjs fontSize={30} />
                                 <ReactIcon fontSize={30} />
                                 <Motion fontSize={30} />
@@ -139,8 +139,7 @@ export const HeroSection = () => {
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
                                     <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                                        A simple, clean, modern and minimalistic blog template for startups.
-                                        Filled with microinteractions to keep your users engaged.
+                                        Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, smooth microinteractions, and easy customization. Perfect for sharing ideas, news, and stories with a professional look.
                                     </p>
                                     <Button
                                         asChild
@@ -199,8 +198,7 @@ export const HeroSection = () => {
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
                                     <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                                        A simple, clean, modern and minimalistic AI agent template for startups.
-                                        Filled with microinteractions to keep your users engaged.
+                                        The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options. Perfect for showcasing AI-powered products, automating support, or building conversational interfaces—all with beautiful microinteractions and effortless customization.
                                     </p>
                                     <Button
                                         asChild
@@ -257,15 +255,14 @@ export const HeroSection = () => {
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
-                                    <p className="text-zinc-400 max-w-[80%]  text-[15px]">
-                                        A simple, clean, modern and minimalistic blog template for startups.
-                                        Filled with microinteractions to keep your users engaged.
+                                    <p className="text-zinc-400 max-w-[80%] text-[15px]">
+                                        Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
                                     </p>
                                     <Button
                                         asChild
                                         className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg hover:bg-background "
                                     >
-                                        <Link href="/templates/Simple-portfolio">View Template</Link>
+                                        <Link href="/templates/pheonix-portfolio">View Template</Link>
                                     </Button>
                                 </div>
                                 {[

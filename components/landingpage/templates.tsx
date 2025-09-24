@@ -50,15 +50,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl  backdrop-blur-sm"
+                className="group relative rounded-lg  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={1000}
                     height={500}
-                    className=" aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                    className=" aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -110,15 +110,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl  backdrop-blur-sm"
+                className="group relative rounded-lg  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] rounded-xl border border-neutral-900 transition-transform duration-300 "
+                    className="w-full aspect-[16/10] rounded-lg border border-neutral-900 transition-transform duration-300 "
                     priority={i === 0}
                   />
                 </div>
@@ -170,15 +170,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl  backdrop-blur-sm"
+                className="group relative rounded-lg  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] rounded-xl border border-neutral-900 transition-transform duration-300 "
+                    className="w-full aspect-[16/10] rounded-lg border border-neutral-900 transition-transform duration-300 "
                     priority={i === 0}
                   />
                 </div>
@@ -230,15 +230,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl  backdrop-blur-sm"
+                className="group relative rounded-lg  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] rounded-xl border border-neutral-900 transition-transform duration-300 "
+                    className="w-full aspect-[16/10] rounded-lg border border-neutral-900 transition-transform duration-300 "
                     priority={i === 0}
                   />
                 </div>
@@ -291,15 +291,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl backdrop-blur-sm"
+                className="group relative rounded-lg backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -350,15 +350,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl backdrop-blur-sm"
+                className="group relative rounded-lg backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -409,15 +409,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl backdrop-blur-sm"
+                className="group relative rounded-lg backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -468,15 +468,15 @@ export default function Templates() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-xl backdrop-blur-sm"
+                className="group relative rounded-lg backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-xl">
+                <div className="overflow-hidden rounded-lg">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
