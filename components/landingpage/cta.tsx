@@ -1,13 +1,8 @@
 import React from 'react'
 import Link from 'next/link'
-// import { GridPatternCard, GridPatternCardBody } from "@/components/ui/card-with-grid-ellipsis-pattern"
-
 const Cta = () => {
   return (
-    // <GridPatternCard>
-    // <GridPatternCardBody>
-
-    <div className="py-24 ml-8 mr-8 px-4 mb-20 border border-l-2 border-r-2 border-dashed sm:px-6 lg:px-8 bg-neutral-100 dark:bg-neutral-950 rounded-lg shadow-xs  max-w-8xl mx-auto">
+    <div className="py-24 ml-8 mr-8 px-4 mb-20 border  border-dashed sm:px-6 lg:px-8 bg-neutral-100 dark:bg-neutral-950 rounded-lg shadow-xs  max-w-8xl mx-auto">
       <div className="flex flex-col items-center justify-center space-y-4 text-center">
         <h1 className="text-3xl md:text-4xl font-bold">
           Try our free templates to kickstart your next project.
@@ -27,8 +22,6 @@ const Cta = () => {
         </Link>
       </div>
     </div>
-    /* </GridPatternCardBody>
-  </GridPatternCard> */
   )
 }
 

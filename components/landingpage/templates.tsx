@@ -8,10 +8,57 @@ export default function Templates() {
   return (
     <div className='dark:bg-black bg-white overflow-hidden space-y-10'>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
+        className="relative border-b border-t border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
+      >
+        <div className="mx-auto  max-w-8xl px-6">
+          <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+
+            <div className="max-w-3xl space-y-4">
+              <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
+                Linear – A modern, sleek, and responsive landing page template built with Next.js and Tailwind CSS. Perfect for startups and SaaS products.              </p>
+              <Button
+                asChild
+                className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
+              >
+                <Link href="/templates/linear-template">View Template</Link>
+              </Button>
+            </div>
+            {[
+              {
+                alt: "Deployment dashboard screenshot",
+                src: "/products/linear.png",
+              },
+              {
+                alt: "Integrations and analytics screenshot",
+                src: "/products/linear1.png",
+              },
+              {
+                alt: "Pricing page screenshot",
+                src: "/products/linear5.png",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+
+                className="group relative rounded-sm  backdrop-blur-sm"
+              >
+                <div className="overflow-hidden rounded-sm">
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    width={1000}
+                    height={500}
+                    className=" aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
+                    priority={i === 0}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </motion.section>
+      <motion.section
         className="relative border-b border-t border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto  max-w-8xl px-6">
@@ -19,9 +66,8 @@ export default function Templates() {
 
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
-              <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                A simple, clean, modern and minimalistic blog template for startups.
-                Filled with microinteractions to keep your users engaged.
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
+                Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.
               </p>
               <Button
                 asChild
@@ -46,19 +92,16 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg  backdrop-blur-sm"
+
+                className="group relative rounded-sm  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={1000}
                     height={500}
-                    className=" aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                    className=" aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -68,10 +111,6 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
@@ -79,9 +118,8 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
-              <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                A simple, clean, modern and minimalistic AI agent template for startups.
-                Filled with microinteractions to keep your users engaged.
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
+                The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
               </p>
               <Button
                 asChild
@@ -106,19 +144,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg  backdrop-blur-sm"
+                className="group relative rounded-sm  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] rounded-lg border border-neutral-900 transition-transform duration-300 "
+                    className="w-full aspect-[16/10] rounded-sm border border-neutral-900 transition-transform duration-300 "
                     priority={i === 0}
                   />
                 </div>
@@ -128,10 +162,6 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
@@ -139,9 +169,8 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Syntax Template</h1>
-              <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                A simple, clean, modern and minimalistic AI agent template for startups.
-                Filled with microinteractions to keep your users engaged.
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[13px]">
+                Syntax Template is a modern SaaS starter kit built with Next.js and Tailwind CSS. It features a clean, responsive design,  and customizable components to help you launch your SaaS product quickly.
               </p>
               <Button
                 asChild
@@ -166,19 +195,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg  backdrop-blur-sm"
+                className="group relative rounded-sm  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] rounded-lg border border-neutral-900 transition-transform duration-300 "
+                    className="w-full aspect-[16/10] rounded-sm border border-neutral-900 transition-transform duration-300 "
                     priority={i === 0}
                   />
                 </div>
@@ -188,10 +213,6 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
@@ -199,9 +220,9 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Quizzer Template</h1>
-              <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                A simple, clean, modern and minimalistic AI agent template for startups.
-                Filled with microinteractions to keep your users engaged.
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
+                Quizzer Template is a modern, interactive quiz platform for startups and educators.
+                It features a clean design, made with Tailwind CSS and Next.js.
               </p>
               <Button
                 asChild
@@ -226,19 +247,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg  backdrop-blur-sm"
+                className="group relative rounded-sm  backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] rounded-lg border border-neutral-900 transition-transform duration-300 "
+                    className="w-full aspect-[16/10] rounded-sm border border-neutral-900 transition-transform duration-300 "
                     priority={i === 0}
                   />
                 </div>
@@ -250,19 +267,15 @@ export default function Templates() {
 
 
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900 border-b dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
-              <p className="text-zinc-400 max-w-[80%]  text-[15px]">
-                A simple, clean, modern and minimalistic blog template for startups.
-                Filled with microinteractions to keep your users engaged.
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[15px]">
+                Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
+
               </p>
               <Button
                 asChild
@@ -287,19 +300,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg backdrop-blur-sm"
+                className="group relative rounded-sm backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -309,19 +318,14 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900 border-b dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Dhruvv Portfolio</h1>
-              <p className="text-zinc-400 max-w-[80%]  text-[15px]">
-                A simple, clean, modern and minimalistic blog template for startups.
-                Filled with microinteractions to keep your users engaged.
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[13px]">
+                Dhruvv Portfolio is a sleek, modern portfolio template crafted for developers and creatives. Built with Next.js and Tailwind CSS, it offers a clean layout,  and easy customization to showcase your work and skills effectively.
               </p>
               <Button
                 asChild
@@ -346,19 +350,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg backdrop-blur-sm"
+                className="group relative rounded-sm backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -368,17 +368,13 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900 border-b dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Simple Portfolio</h1>
-              <p className="text-zinc-400 max-w-[80%]  text-[15px]">
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[15px]">
                 A simple, clean, modern and minimalistic blog template for startups.
                 Filled with microinteractions to keep your users engaged.
               </p>
@@ -405,19 +401,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg backdrop-blur-sm"
+                className="group relative rounded-sm backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -427,17 +419,13 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative text-neutral-900  dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Sidefolio</h1>
-              <p className="text-zinc-400 max-w-[80%]  text-[15px]">
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[15px]">
                 A simple, clean, modern and minimalistic blog template for startups.
                 Filled with microinteractions to keep your users engaged.
               </p>
@@ -464,19 +452,15 @@ export default function Templates() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                className="group relative rounded-lg backdrop-blur-sm"
+                className="group relative rounded-sm backdrop-blur-sm"
               >
-                <div className="overflow-hidden rounded-lg">
+                <div className="overflow-hidden rounded-sm">
                   <Image
                     src={item.src}
                     alt={item.alt}
                     width={560}
                     height={320}
-                    className="w-full aspect-[16/10] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                    className="w-full aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>

@@ -139,7 +139,7 @@ export const HeroSection = () => {
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
                                     <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                                        Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, smooth microinteractions, and easy customization. Perfect for sharing ideas, news, and stories with a professional look.
+                                        Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.
                                     </p>
                                     <Button
                                         asChild
@@ -170,13 +170,13 @@ export const HeroSection = () => {
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
                                         className="group relative rounded-xl  backdrop-blur-sm"
                                     >
-                                        <div className="overflow-hidden rounded-xl">
+                                        <div className="overflow-hidden rounded-lg">
                                             <Image
                                                 src={item.src}
                                                 alt={item.alt}
                                                 width={1000}
                                                 height={500}
-                                                className=" aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                                                className=" aspect-[16/11] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -198,7 +198,7 @@ export const HeroSection = () => {
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
                                     <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                                        The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options. Perfect for showcasing AI-powered products, automating support, or building conversational interfaces—all with beautiful microinteractions and effortless customization.
+                                        The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
                                     </p>
                                     <Button
                                         asChild
@@ -235,7 +235,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={560}
                                                 height={320}
-                                                className="w-full aspect-[16/10] rounded-xl border border-neutral-900 transition-transform duration-300 "
+                                                className="w-full aspect-[16/11] rounded-lg border border-neutral-900 transition-transform duration-300 "
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -287,13 +287,13 @@ export const HeroSection = () => {
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
                                         className="group relative rounded-xl backdrop-blur-sm"
                                     >
-                                        <div className="overflow-hidden rounded-xl">
+                                        <div className="overflow-hidden">
                                             <Image
                                                 src={item.src}
                                                 alt={item.alt}
                                                 width={560}
                                                 height={320}
-                                                className="w-full aspect-[16/10] border border-neutral-900 rounded-xl transition-transform duration-300 ease-out "
+                                                className="w-full aspect-[16/11] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
                                                 priority={i === 0}
                                             />
                                         </div>

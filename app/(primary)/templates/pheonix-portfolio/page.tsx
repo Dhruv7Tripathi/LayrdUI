@@ -2,26 +2,11 @@ import React from 'react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
-import {
-  IconBrandNextjs,
-  IconBrandReact,
-  IconBrandTailwind,
-  IconBrandTypescript
-} from "@tabler/icons-react";
-// import { Tags, TagItem } from "@/components/ui/tags";
 import ReactIcon from '@/components/icons/React';
 import Motion from '@/components/icons/Motion';
 import Nextjs from '@/components/icons/Nextjs';
 import ShadcnIcon from '@/components/icons/Shadcn';
 import TailwindIcon from "@/components/icons/tailwind"
-
-// const techs = [
-//   { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
-//   { name: 'React', logo: <IconBrandReact size={34} /> },
-//   { name: 'Tailwind', logo: <IconBrandTailwind size={34} /> },
-//   { name: 'Typescript', logo: <IconBrandTypescript size={34} /> }
-// ];
-
 const SimplePortfolio = () => {
   return (
     <div className='w-full py-8 bg-white dark:bg-black'>
@@ -37,7 +22,7 @@ const SimplePortfolio = () => {
 
       <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center px-6 mt-12">
         {/* Left: Icons */}
-        <div className="flex flex-wrap items-center gap-4">
+        <div className="flex flex-wrap items-center gap-1">
           <Nextjs fontSize={30} />
           <ReactIcon fontSize={30} />
           <Motion fontSize={30} />
