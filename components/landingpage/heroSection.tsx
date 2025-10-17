@@ -6,7 +6,7 @@ import Navbar from "./landing-navbar"
 import { motion } from "framer-motion"
 import TextShimmer from "@/components/code/textshimmer";
 import { Footer } from "./landing-footer"
-// import { FAQSection } from "./faq"
+import { Button as B2 } from "../ui/moving-border"
 import Nextjs from "../icons/Nextjs"
 import ReactIcon from "../icons/React"
 import Motion from "../icons/Motion"
@@ -137,13 +137,140 @@ export const HeroSection = () => {
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
                                 <div className="max-w-3xl space-y-4">
+                                    <div className="flex items-center space-x-2">
+                                        <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1>
+                                        <B2
+                                            borderRadius="0.5rem"
+                                            className="bg-white px-2 py-1 rounded-lg dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
+                                        >
+                                            Premium
+                                        </B2>
+                                    </div>
+
+                                    <p className="dark:text-neutral-200 text-neutral-800 max-w-[80%] text-[15px]">
+                                        Polar Auth is a modern authentication and Payment gateway Boilerplate designed for startups and creators. Built with Next.js , Tailwind CSS , NextAuth and Polar.sh, it features elegant layouts, and easy customization.
+                                    </p>
+                                    <Button
+                                        asChild
+                                        className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
+                                    >
+                                        <Link href="/templates/polar-auth">View Template</Link>
+                                    </Button>
+                                </div>
+                                {[
+                                    {
+                                        alt: "Deployment dashboard screenshot",
+                                        src: "/products/polar-auth.png",
+                                    },
+                                    {
+                                        alt: "Integrations and analytics screenshot",
+                                        src: "/products/polar-auth-1.png",
+                                    },
+                                    {
+                                        alt: "Pricing page screenshot",
+                                        src: "/products/polar-auth-2.png",
+                                    },
+                                ].map((item, i) => (
+                                    <motion.div
+                                        key={i}
+                                        initial={{ opacity: 0, y: 24 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, margin: "-100px" }}
+                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
+                                        className="group relative rounded-xl  backdrop-blur-sm"
+                                    >
+                                        <div className="overflow-hidden rounded-lg">
+                                            <Image
+                                                src={item.src}
+                                                alt={item.alt}
+                                                width={1000}
+                                                height={500}
+                                                className=" aspect-[16/11] border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out "
+                                                priority={i === 0}
+                                            />
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    </motion.section>
+                    <motion.section
+                        initial={{ opacity: 0, y: 50 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-20"
+                    >
+                        <div className="mx-auto max-w-8xl px-6">
+                            <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+                                {/* Left Text Block */}
+                                <div className="max-w-3xl space-y-4">
+                                    <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
+                                    <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
+                                        The Linear Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
+                                    </p>
+                                    <Button
+                                        asChild
+                                        className="pointer-events-auto  mt-3 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
+                                    >
+                                        <Link href="/templates/linear-template">View Template</Link>
+                                    </Button>
+                                </div>
+                                {[
+                                    {
+                                        alt: "Deployment dashboard screenshot",
+                                        src: "/products/linear.png",
+                                    },
+                                    {
+                                        alt: "Integrations and analytics screenshot",
+                                        src: "/products/linear1.png",
+                                    },
+                                    {
+                                        alt: "Pricing page screenshot",
+                                        src: "/products/linear2.png",
+                                    },
+                                ].map((item, i) => (
+                                    <motion.div
+                                        key={i}
+                                        initial={{ opacity: 0, y: 24 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: true, margin: "-100px" }}
+                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
+                                        className="group relative rounded-xl  backdrop-blur-sm"
+                                    >
+                                        <div className="overflow-hidden rounded-xl">
+                                            <Image
+                                                src={item.src}
+                                                alt={item.alt}
+                                                width={560}
+                                                height={320}
+                                                className="w-full aspect-[16/11] rounded-lg border border-neutral-100 dark:border-neutral-900 transition-transform duration-300 "
+                                                priority={i === 0}
+                                            />
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
+                        </div>
+                    </motion.section>
+                    <motion.section
+                        initial={{ opacity: 0, y: 50 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-100px" }}
+                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        className="relative border-b border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
+                    >
+                        <div className="mx-auto  max-w-8xl px-6">
+                            <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+
+                                <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
-                                    <p className="text-zinc-400 max-w-[80%] text-[15px]">
+                                    <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
+                                        className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
                                     >
                                         <Link href="/templates/bloggify-template">View Template</Link>
                                     </Button>
@@ -190,77 +317,18 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-20"
-                    >
-                        <div className="mx-auto max-w-8xl px-6">
-                            <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
-                                {/* Left Text Block */}
-                                <div className="max-w-3xl space-y-4">
-                                    <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
-                                    <p className="text-zinc-400 max-w-[80%] text-[15px]">
-                                        The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
-                                    </p>
-                                    <Button
-                                        asChild
-                                        className="pointer-events-auto  mt-3 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
-                                    >
-                                        <Link href="/templates/ai-agent">View Template</Link>
-                                    </Button>
-                                </div>
-                                {[
-                                    {
-                                        alt: "Deployment dashboard screenshot",
-                                        src: "/products/aiagent.png",
-                                    },
-                                    {
-                                        alt: "Integrations and analytics screenshot",
-                                        src: "/products/aiagent1.png",
-                                    },
-                                    {
-                                        alt: "Pricing page screenshot",
-                                        src: "/products/aiagent2.png",
-                                    },
-                                ].map((item, i) => (
-                                    <motion.div
-                                        key={i}
-                                        initial={{ opacity: 0, y: 24 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true, margin: "-100px" }}
-                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-xl  backdrop-blur-sm"
-                                    >
-                                        <div className="overflow-hidden rounded-xl">
-                                            <Image
-                                                src={item.src}
-                                                alt={item.alt}
-                                                width={560}
-                                                height={320}
-                                                className="w-full aspect-[16/11] rounded-lg border border-neutral-900 transition-transform duration-300 "
-                                                priority={i === 0}
-                                            />
-                                        </div>
-                                    </motion.div>
-                                ))}
-                            </div>
-                        </div>
-                    </motion.section>
-                    <motion.section
-                        initial={{ opacity: 0, y: 50 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
                         className="relative text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
-                                    <p className="text-zinc-400 max-w-[80%] text-[15px]">
+                                    <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
                                     </p>
                                     <Button
                                         asChild
-                                        className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg hover:bg-background "
+                                        className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md hover:bg-background "
                                     >
                                         <Link href="/templates/pheonix-portfolio">View Template</Link>
                                     </Button>
