@@ -14,6 +14,57 @@ export default function Templates() {
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
             <div className="max-w-3xl space-y-4">
+              <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1>
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
+                PolarAuth is a modern boilerplate packed with seamless authentication and integrated Polar payment gateway, so you can focus on your product, not boilerplate setup.              </p>
+              <Button
+                asChild
+                className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
+              >
+                <Link href="/templates/polar-auth">View Template</Link>
+              </Button>
+            </div>
+            {[
+              {
+                alt: "Deployment dashboard screenshot",
+                src: "/products/polar-auth.png",
+              },
+              {
+                alt: "Integrations and analytics screenshot",
+                src: "/products/polar-auth-1.png",
+              },
+              {
+                alt: "Pricing page screenshot",
+                src: "/products/polar-auth-5.png",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+
+                className="group relative rounded-sm  backdrop-blur-sm"
+              >
+                <div className="overflow-hidden rounded-sm">
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    width={1000}
+                    height={500}
+                    className=" aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
+                    priority={i === 0}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </motion.section>
+      <motion.section
+        className="relative border-b border-t border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
+      >
+        <div className="mx-auto  max-w-8xl px-6">
+          <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+
+            <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Linear – A modern, sleek, and responsive landing page template built with Next.js and Tailwind CSS. Perfect for startups and SaaS products.              </p>
