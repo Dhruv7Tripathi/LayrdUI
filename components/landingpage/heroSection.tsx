@@ -137,11 +137,11 @@ export const HeroSection = () => {
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
                                 <div className="max-w-3xl space-y-4">
-                                    <div className="flex items-center space-x-2">
+                                    <div className="flex items-center space-x-4">
                                         <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1>
                                         <B2
                                             borderRadius="0.5rem"
-                                            className="bg-white px-2 py-1 rounded-lg dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
+                                            className="bg-white px-2 py-1 rounded-sm dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
                                         >
                                             Premium
                                         </B2>
@@ -158,18 +158,9 @@ export const HeroSection = () => {
                                     </Button>
                                 </div>
                                 {[
-                                    {
-                                        alt: "Deployment dashboard screenshot",
-                                        src: "/products/polar-auth.png",
-                                    },
-                                    {
-                                        alt: "Integrations and analytics screenshot",
-                                        src: "/products/polar-auth-1.png",
-                                    },
-                                    {
-                                        alt: "Pricing page screenshot",
-                                        src: "/products/polar-auth-2.png",
-                                    },
+                                    { alt: "Deployment dashboard screenshot", src: "/products/polar-auth.png" },
+                                    { alt: "Integrations and analytics screenshot", src: "/products/polar-auth-1.png" },
+                                    { alt: "Pricing page screenshot", src: "/products/polar-auth-2.png" },
                                 ].map((item, i) => (
                                     <motion.div
                                         key={i}
@@ -177,7 +168,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-xl  backdrop-blur-sm"
+                                        className="group relative"
                                     >
                                         <div className="overflow-hidden rounded-lg">
                                             <Image
@@ -185,12 +176,14 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={1000}
                                                 height={500}
-                                                className=" aspect-[16/11] border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out "
+                                                quality={100}
+                                                className="aspect-[16/11] object-cover border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out"
                                                 priority={i === 0}
                                             />
                                         </div>
                                     </motion.div>
                                 ))}
+
                             </div>
                         </div>
                     </motion.section>
@@ -236,7 +229,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-xl  backdrop-blur-sm"
+                                        className="group relative rounded-lg"
                                     >
                                         <div className="overflow-hidden rounded-xl">
                                             <Image
@@ -244,7 +237,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={560}
                                                 height={320}
-                                                className="w-full aspect-[16/11] rounded-lg border border-neutral-100 dark:border-neutral-900 transition-transform duration-300 "
+                                                className="aspect-[16/11] border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out"
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -295,7 +288,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-xl  backdrop-blur-sm"
+                                        className="group relative rounded-xl"
                                     >
                                         <div className="overflow-hidden rounded-lg">
                                             <Image
@@ -303,7 +296,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={1000}
                                                 height={500}
-                                                className=" aspect-[16/11] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                                                className="aspect-[16/11] border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out"
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -353,7 +346,7 @@ export const HeroSection = () => {
                                         whileInView={{ opacity: 1, y: 0 }}
                                         viewport={{ once: true, margin: "-100px" }}
                                         transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
-                                        className="group relative rounded-xl backdrop-blur-sm"
+                                        className="group relative rounded-xl"
                                     >
                                         <div className="overflow-hidden">
                                             <Image
@@ -361,7 +354,7 @@ export const HeroSection = () => {
                                                 alt={item.alt}
                                                 width={560}
                                                 height={320}
-                                                className="w-full aspect-[16/11] border border-neutral-900 rounded-lg transition-transform duration-300 ease-out "
+                                                className="aspect-[16/11] object-cover border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out"
                                                 priority={i === 0}
                                             />
                                         </div>
@@ -396,14 +389,15 @@ export const HeroSection = () => {
 
                 <div className="min-h-screen max-w-8xl mt-12 bg-neutral-900/[1.98] mr-8 ml-8 text-white">
                     <div className="container mx-auto px-4 py-16">
-                        <div className="relative  z-10   mb-12">
-                            <h1 className="text-4xl font-bold mb-4">
-                                <span className=" text-neutral-900 dark:text-neutral-50 font-semibold">Component Packs</span>
-                            </h1>
-                            <p className="text-neutral-600 dark:text-neutral-400">
-
-                                A growing collection of building blocks for your website.
-                            </p>
+                        <div className="relative z-10 mb-16 flex flex-col items-center justify-center text-center px-4">
+                            <div className="max-w-3xl">
+                                <h1 className="text-6xl font-bold mb-4">
+                                    <span className="text-neutral-50 font-semibold">Component Packs</span>
+                                </h1>
+                                <p className="text-neutral-300 max-w-xl text-sm mx-auto">
+                                    LayrdUI component packs are curated and designed to speed up development. Each pack includes  themeable components built with Next.js, TypeScript, and Tailwind CSS.
+                                </p>
+                            </div>
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">

@@ -15,7 +15,7 @@ const Cta = () => {
         </p>
 
         <Link
-          href="/products"
+          href="/templates"
           className="group w-40 mt-6 flex items-center justify-center gap-2 rounded-xl border border-neutral-300 dark:border-neutral-600 bg-neutral-50 text-black dark:bg-neutral-950 px-5 py-3 text-sm font-semibold dark:text-white shadow-[inset_0px_0px_7px_1px_#535353] transition-all duration-300 hover:bg-neutral-200/50 dark:hover:bg-neutral-800/50 md:text-[1rem]"
         >
           <TextGlitch text="Start Building" />

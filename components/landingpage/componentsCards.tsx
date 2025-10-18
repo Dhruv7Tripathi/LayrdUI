@@ -26,7 +26,7 @@ export function ComponentPackCard({
             alt={`${title} preview`}
             height={192} // 48 * 4 (to maintain aspect ratio and quality)
             width={484}
-            className="object-cover aspect-[2/1] border-b border-black object-top rounded-xl group-hover:scale-100 transition-transform duration-300"
+            className="object-cover aspect-[2/1] border-b border-black object-top  group-hover:scale-100 transition-transform duration-300"
           />
         </div>
         <div className="p-6 mt-4 mb-6">

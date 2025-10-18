@@ -5,14 +5,18 @@ import { useState } from "react"
 import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
 // import { Themetoggle } from '../ui/themetoggle';
+import { useSession } from 'next-auth/react';
 import ThemeToggleButton from "../ui/theme-toggle-button"
 import DocumentSearch from "./search"
 import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
 import { StackedLayersLogo } from "@/components/icons/logo"
+import UserAccountNav from "../(auth)/userAccountNav"
+import SignInButton from "../(auth)/SignInButton"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const { data: session } = useSession();
   return (
     <nav
       className={cn(
@@ -54,14 +58,19 @@ export default function Navbar() {
           >
             <div className="flex items-center ml-24 mr-6 gap-4 ">
               <DocumentSearch />
-              <Link href="https://github.com/dhruv7tripathi" >
+              {/* <Link href="https://github.com/dhruv7tripathi" >
                 <SiGithub size={20} />
               </Link>
               <Link
                 className="ml-2"
                 href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
-              </Link>
+              </Link> */}
+              {session?.user ? (
+                <UserAccountNav user={session.user} />
+              ) : (
+                <SignInButton text="Login" />
+              )}
               <ThemeToggleButton />
             </div>
           </div>
@@ -106,14 +115,19 @@ export default function Navbar() {
                   className="pt-4 border-t space-y-2"
                 >
                   <div>
-                    <Link href="https://github.com/dhruv7tripathi" >
+                    {/* <Link href="https://github.com/dhruv7tripathi" >
                       <SiGithub size={20} />
                     </Link>
                     <Link
                       className="ml-2"
                       href="https://twitter.com/dhruvtripathi77">
                       <SiX size={18} />
-                    </Link>
+                    </Link> */}
+                    {session?.user ? (
+                      <UserAccountNav user={session.user} />
+                    ) : (
+                      <SignInButton text="Login" />
+                    )}
                     <ThemeToggleButton />
 
                   </div>
