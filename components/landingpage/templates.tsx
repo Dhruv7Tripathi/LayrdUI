@@ -335,12 +335,20 @@ export default function Templates() {
                 Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
 
               </p>
-              <Button
-                asChild
-                className="pointer-events-auto mt-2 rounded-sm border-1 border-neutral-200 dark:border-neutral-700 bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg hover:bg-background "
-              >
-                <Link href="/templates/pheonix-portfolio">View Template</Link>
-              </Button>
+              <div className="flex space-x-2 ">
+
+                <Link
+                  href={"#"}
+                  className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md">
+                  Get Access - $29
+                </Link>
+                <Button
+                  asChild
+                  className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
+                >
+                  <Link href="/templates/polar-auth">View Template</Link>
+                </Button>
+              </div>
             </div>
             {[
               {
