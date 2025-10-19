@@ -46,7 +46,7 @@ const SimplePortfolio = () => {
               href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
               download
             >
-              Download
+              Buy Now $29
             </Link>
           </Button>
         </div>

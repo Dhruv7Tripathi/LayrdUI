@@ -8,12 +8,24 @@ import { motion, AnimatePresence } from "framer-motion"
 import { useSession } from 'next-auth/react';
 import ThemeToggleButton from "../ui/theme-toggle-button"
 import DocumentSearch from "./search"
-import { SiX, SiGithub } from "react-icons/si";
+import {
+  Dialog,
+  // DialogClose,
+  DialogContent,
+  DialogDescription,
+  // DialogFooter,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog"
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
 import { StackedLayersLogo } from "@/components/icons/logo"
 import UserAccountNav from "../(auth)/userAccountNav"
 import SignInButton from "../(auth)/SignInButton"
+import { signIn } from "next-auth/react";
+import Image from "next/image"
+import { Button } from "@/components/ui/button"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const { data: session } = useSession();
@@ -66,11 +78,44 @@ export default function Navbar() {
                 href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
               </Link> */}
-              {session?.user ? (
-                <UserAccountNav user={session.user} />
-              ) : (
-                <SignInButton text="Login" />
-              )}
+              <Dialog>
+                <form>
+                  <DialogTrigger asChild>
+                    {/* <Button variant="outline">Open Dialog</Button> */}
+                    {session?.user ? (
+                      <UserAccountNav user={session.user} />
+                    ) : (
+                      // <SignInButton text="Login" />
+                      <Button>Login</Button>
+                    )}
+                  </DialogTrigger>
+                  <DialogContent className="sm:max-w-[425px]">
+                    <DialogHeader>
+                      <DialogTitle>Edit profile</DialogTitle>
+                      <DialogDescription>
+                        Make changes to your profile here. Click save when you&apos;re
+                        done.
+                      </DialogDescription>
+                    </DialogHeader>
+                    <Button
+                      type="button"
+                      className="w-full flex items-center text-black justify-center gap-2 border border-gray-300 font-medium py-3 px-4 rounded-full transition duration-300"
+                      onClick={() => {
+                        signIn("google", { callbackUrl: "/" });
+                      }}
+                    >
+                      <Image src="/google.webp" alt="Google" width={20} height={20} />
+                      Log in with Google
+                    </Button>
+                    {/* <DialogFooter>
+            <DialogClose asChild>
+              <Button variant="outline">Cancel</Button>
+            </DialogClose>
+            <Button type="submit">Save changes</Button>
+          </DialogFooter> */}
+                  </DialogContent>
+                </form>
+              </Dialog>
               <ThemeToggleButton />
             </div>
           </div>

@@ -177,7 +177,7 @@ export const HeroSection = () => {
                                                 width={1000}
                                                 height={500}
                                                 quality={100}
-                                                className="aspect-[16/11] object-cover border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out"
+                                                className="aspect-[16/11]  border dark:border-neutral-900 border-neutral-100 rounded-lg transition-transform duration-300 ease-out"
                                                 priority={i === 0}
                                             />
                                         </div>
