@@ -30,7 +30,7 @@ const UserAccountNav = ({ user }: Props) => {
           }}
         />
       </DropdownMenuTrigger>
-      <DropdownMenuContent className="bg-white dark:bg-black" align="end">
+      <DropdownMenuContent className="bg-white mt-3 dark:bg-black" align="end">
         <div className="flex items-center justify-start gap-2 p-2">
           <div className="flex flex-col space-y-1 leading-none">
             {user.name && <p className="font-medium text-zinc-700 dark:text-zinc-300">{user.name}</p>}
@@ -42,11 +42,11 @@ const UserAccountNav = ({ user }: Props) => {
           </div>
         </div>
         <DropdownMenuSeparator />
-        <DropdownMenuItem asChild>
+        {/* <DropdownMenuItem asChild>
           <Link href="/" className="text-zinc-700 dark:text-zinc-300">Home</Link>
-        </DropdownMenuItem>
+        </DropdownMenuItem> */}
 
-        <DropdownMenuSeparator />
+        {/* <DropdownMenuSeparator /> */}
 
         <DropdownMenuItem
           onSelect={(event) => {

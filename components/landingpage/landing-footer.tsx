@@ -9,7 +9,7 @@ import {
 import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
-    <footer className="bg-white dark:bg-neutral-900/[1.98]">
+    <footer className="bg-white dark:bg-black">
       <div className="border-t ">
         <div className="max-w-8xl ml-8 border-t  py-12 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
@@ -101,6 +101,18 @@ export const Footer = () => {
         <h1 className="select-none pb-10 bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
           Layrd UI
         </h1>
+      </div>
+      <div className="border-t-border-gray-200">
+        <div className="mx-auto max-w-6xl px-6 py-6 flex justify-center items-center">
+          <h1 className="flex items-center gap-2 text-center">
+            Made with
+            <span className="animate-pulse">❤️</span>
+            by
+            <Link href="https://dhruvtripathi.in" target="_blank" rel="noreferrer" className="hover:text-foreground">
+              Dhruv Tripathi
+            </Link>
+          </h1>
+        </div>
       </div>
     </footer>
   )

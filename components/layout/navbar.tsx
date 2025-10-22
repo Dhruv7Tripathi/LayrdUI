@@ -26,6 +26,7 @@ import SignInButton from "../(auth)/SignInButton"
 import { signIn } from "next-auth/react";
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
+import { SiGoogle } from "react-icons/si"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const { data: session } = useSession();
@@ -91,10 +92,11 @@ export default function Navbar() {
                   </DialogTrigger>
                   <DialogContent className="sm:max-w-[425px]">
                     <DialogHeader>
-                      <DialogTitle>Edit profile</DialogTitle>
+                      <DialogTitle>LayrdUI</DialogTitle>
                       <DialogDescription>
-                        Make changes to your profile here. Click save when you&apos;re
-                        done.
+                        LayrdUI is a lightweight, accessible Templates , component library built with Tailwind
+                        CSS and React. It provides dark mode support, and
+                        focus/keyboard accessibility so you can build UIs quickly and consistently.
                       </DialogDescription>
                     </DialogHeader>
                     <Button
@@ -104,7 +106,8 @@ export default function Navbar() {
                         signIn("google", { callbackUrl: "/" });
                       }}
                     >
-                      <Image src="/google.webp" alt="Google" width={20} height={20} />
+                      {/* <Image src="/google.webp" alt="Google" width={20} height={20} /> */}
+                      <SiGoogle />
                       Log in with Google
                     </Button>
                     {/* <DialogFooter>

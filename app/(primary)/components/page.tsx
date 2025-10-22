@@ -51,7 +51,7 @@ const componentPacks = [
     originalPrice: 18,
     currentPrice: 12,
     previewImage: "/others/bento-grid.png",
-    href: "/components/bentogrids",
+    href: "/components/bento-grids",
   },
   {
     id: "faqs",

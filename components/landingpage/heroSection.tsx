@@ -496,8 +496,8 @@ const componentPacks = [
         componentCount: 3,
         originalPrice: 18,
         currentPrice: 12,
-        previewImage: "/others/bentogrid.png",
-        href: "/components/bentogrids",
+        previewImage: "/others/bento-grid.png",
+        href: "/components/bento-grids",
     },
     {
         id: "cta",
