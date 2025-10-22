@@ -13,7 +13,7 @@ export async function POST() {
       products: [process.env.POLAR_PRODUCT_ID!],
       customerEmail: session.user.email,
       externalCustomerId: session.user.email,
-      // successUrl: ${process.env.NEXT_PUBLIC_API_URL}/checkout/success
+      successUrl: `${process.env.NEXT_PUBLIC_API_URL}/checkout/success`
     });
 
     return NextResponse.json({ url: checkout.url });

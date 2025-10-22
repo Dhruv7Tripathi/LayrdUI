@@ -1,36 +1,60 @@
-import React from 'react'
-import Link from 'next/link'
-import { Button } from '@/components/ui/button'
-import Image from 'next/image'
-import ReactIcon from '@/components/icons/React';
-import Motion from '@/components/icons/Motion';
-import Nextjs from '@/components/icons/Nextjs';
-import ShadcnIcon from '@/components/icons/Shadcn';
-import TailwindIcon from "@/components/icons/tailwind"
-import axios from 'axios';
-const SimplePortfolio = () => {
+"use client";
+
+import React, { useEffect, useState } from "react";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
+import ReactIcon from "@/components/icons/React";
+import Motion from "@/components/icons/Motion";
+import Nextjs from "@/components/icons/Nextjs";
+import ShadcnIcon from "@/components/icons/Shadcn";
+import TailwindIcon from "@/components/icons/tailwind";
+import axios from "axios";
+
+const PolarAuth = () => {
+  const [hasPaid, setHasPaid] = useState(false);
+
+  // ✅ Check payment status on mount
+  useEffect(() => {
+    const checkPayment = async () => {
+      try {
+        const { data } = await axios.get("/api/verify-payment");
+        setHasPaid(data?.paid || false);
+      } catch (err) {
+        console.error("Payment check failed:", err);
+      }
+    };
+    checkPayment();
+  }, []);
+
+  // ✅ Start checkout process
   const handleCheckout = async () => {
     try {
-
       const { data } = await axios.post("/api/checkout");
-
       if (data?.url) {
-        window.location.href = data.url;
+        window.location.href = data.url; // redirect to Polar checkout
       }
     } catch (err) {
       console.error("Checkout failed:", err);
     }
   };
+
+  // ✅ Handle download
+  const handleDownload = () => {
+    const fileUrl =
+      "https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt";
+    window.open(fileUrl, "_blank");
+  };
+
   return (
-    <div className='w-full py-8 bg-white dark:bg-black'>
-      <div className='flex flex-col lg:flex-row items-center px-6'>
-        <div className='flex flex-col mt-4'>
-          <h1 className='text-4xl font-bold'>Polar Auth</h1>
-          <p className='text-neutral-400 max-w-xl mt-6'>
+    <div className="w-full py-8 bg-white dark:bg-black">
+      <div className="flex flex-col lg:flex-row items-center px-6">
+        <div className="flex flex-col mt-4">
+          <h1 className="text-4xl font-bold">Polar Auth</h1>
+          <p className="text-neutral-400 max-w-xl mt-6">
             PolarAuth is a modern boilerplate packed with seamless authentication and integrated Polar payment gateway, so you can focus on your product, not boilerplate setup.
           </p>
         </div>
-
       </div>
 
       <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center px-6 mt-12">
@@ -49,26 +73,25 @@ const SimplePortfolio = () => {
             href="https://polar-auth.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
-            className='px-4 py-2 bg-black text-neutral-50 hover:bg-neutral-50 hover:text-black dark:hover:bg-neutral-950 dark:hover:text-white rounded-lg text-center'
+            className="px-4 py-2 bg-black text-neutral-50 hover:bg-neutral-50 hover:text-black dark:hover:bg-neutral-950 dark:hover:text-white rounded-lg text-center"
           >
             Live Preview
           </Link>
 
-          <Button asChild variant="default"
-            // onClick={handleCheckout}
-            className='border'>
-            <Link
-              href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
-              download
-            >
+          {hasPaid ? (
+            <Button onClick={handleDownload} className="border">
+              Download
+            </Button>
+          ) : (
+            <Button onClick={handleCheckout} className="border">
               Buy Now $29
-            </Link>
-          </Button>
+            </Button>
+          )}
         </div>
       </div>
 
       {/* Image Gallery */}
-      <div className='mt-12 w-full px-6'>
+      <div className="mt-12 w-full px-6">
         <div className="flex flex-col gap-6">
           <div className="flex flex-col lg:flex-row gap-4">
             <ImageCard src="/products/polar-auth.png" alt="Screenshot 1" />
@@ -79,26 +102,25 @@ const SimplePortfolio = () => {
             <ImageCard src="/products/polar-auth-3.png" alt="Screenshot 4" />
           </div>
           <div className="flex flex-col lg:flex-row gap-4">
-            <ImageCard src="/products/polar-auth-4.png" alt="Screenshot 3" />
-            <ImageCard src="/products/polar-auth-5.png" alt="Screenshot 4" />
+            <ImageCard src="/products/polar-auth-4.png" alt="Screenshot 5" />
+            <ImageCard src="/products/polar-auth-5.png" alt="Screenshot 6" />
           </div>
-
         </div>
       </div>
     </div>
   );
 };
 
-const ImageCard = ({ src, alt }: { src: string, alt: string }) => (
-  <div className='flex-1 border rounded-lg overflow-hidden shadow-lg'>
+const ImageCard = ({ src, alt }: { src: string; alt: string }) => (
+  <div className="flex-1 border rounded-lg overflow-hidden shadow-lg">
     <Image
       src={src}
       alt={alt}
       height={400}
       width={600}
-      className='w-full h-auto object-cover'
+      className="w-full h-auto object-cover"
     />
   </div>
 );
 
-export default SimplePortfolio;
+export default PolarAuth;
