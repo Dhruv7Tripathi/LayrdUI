@@ -50,7 +50,7 @@ const componentPacks = [
     componentCount: 3,
     originalPrice: 18,
     currentPrice: 12,
-    previewImage: "/others/bentogrid.png",
+    previewImage: "/others/bento-grid.png",
     href: "/components/bentogrids",
   },
   {
@@ -86,7 +86,6 @@ export default function Components() {
         aria-hidden="true"
       />
 
-      {/* Content */}
       <div className="relative container mx-auto px-4 py-16">
         <div className="mb-32 border-b border-neutral-800 pb-44 flex mt-6 flex-col items-center justify-center gap-6 text-center">
           <h1 className="text-4xl sm:text-6xl bg-gradient-stop mx-auto max-w-6xl text-balance bg-gradient-to-br from-neutral-800 via-neutral-800 to-neutral-900/30 dark:from-neutral-100 dark:via-neutral-100 via-50% dark:to-neutral-100/30 bg-clip-text py-2 font-medium leading-[1.1] tracking-tighter text-transparent md:text-6xl lg:text-7xl">
@@ -99,7 +98,6 @@ export default function Components() {
           </p>
         </div>
 
-        {/* Grid Cards */}
         <div className="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {componentPacks.map((pack) => (
             <ComponentPackCard key={pack.id} {...pack} />
