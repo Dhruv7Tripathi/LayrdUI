@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { motion } from "framer-motion"
 import Image from 'next/image'
 import { Button as B2 } from "../ui/moving-border"
+import { Github } from 'lucide-react';
 export default function Templates() {
   return (
     <div className='dark:bg-black bg-white overflow-hidden space-y-10'>
@@ -13,7 +14,7 @@ export default function Templates() {
         <div className="mx-auto  max-w-8xl px-6">
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
-            <div className="max-w-3xl space-y-4">
+            <div className="max-w-3xl space-y-2">
               <div className="flex items-center space-x-4">
                 <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1>
                 <B2
@@ -23,14 +24,30 @@ export default function Templates() {
                   Premium
                 </B2>
               </div>
+              <div className='dark:text-white  text-black'>
+                <h1 className='text-sm'>Get Access with -
+                  <span className='font-bold '>
+
+                    $29
+                  </span>
+                </h1>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 PolarAuth is a modern boilerplate packed with seamless authentication and integrated Polar payment gateway, so you can focus on your product, not boilerplate setup.              </p>
-              <Button
-                asChild
-                className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
-              >
-                <Link href="/templates/polar-auth">View Template</Link>
-              </Button>
+              <div className="flex space-x-2 ">
+
+                {/* <Link
+                  href={"#"}
+                  className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md">
+                  Get Access - $29
+                </Link> */}
+                <Button
+                  asChild
+                  className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
+                >
+                  <Link href="/templates/polar-auth">View Template</Link>
+                </Button>
+              </div>
             </div>
             {[
               {
@@ -73,6 +90,11 @@ export default function Templates() {
 
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Linear – A modern, sleek, and responsive landing page template built with Next.js and Tailwind CSS. Perfect for startups and SaaS products.              </p>
               <Button
@@ -124,6 +146,11 @@ export default function Templates() {
 
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.
               </p>
@@ -176,8 +203,13 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
-                The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
+                The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design,  and robust integration options.
               </p>
               <Button
                 asChild
@@ -227,6 +259,11 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Syntax Template</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[13px]">
                 Syntax Template is a modern SaaS starter kit built with Next.js and Tailwind CSS. It features a clean, responsive design,  and customizable components to help you launch your SaaS product quickly.
               </p>
@@ -278,6 +315,11 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Quizzer Template</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Quizzer Template is a modern, interactive quiz platform for startups and educators.
                 It features a clean design, made with Tailwind CSS and Next.js.
@@ -331,22 +373,21 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[15px]">
                 Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
 
               </p>
               <div className="flex space-x-2 ">
-
-                <Link
-                  href={"#"}
-                  className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md">
-                  Get Access - $29
-                </Link>
                 <Button
                   asChild
                   className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
                 >
-                  <Link href="/templates/polar-auth">View Template</Link>
+                  <Link href="/templates/pheonix-portfolio">View Template</Link>
                 </Button>
               </div>
             </div>
@@ -390,8 +431,13 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Dhruvv Portfolio</h1>
+              <div className='flex items-center space-x-2 mt-2'>
+
+                <Github size={18} />
+                <span className='font-bold text-sm'>Open Source</span>
+              </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[13px]">
-                Dhruvv Portfolio is a sleek, modern portfolio template crafted for developers and creatives. Built with Next.js and Tailwind CSS, it offers a clean layout,  and easy customization to showcase your work and skills effectively.
+                Dhruvv Portfolio is a sleek, modern portfolio template. Built with Next.js and Tailwind CSS, it offers a clean layout,  and easy customization to showcase your work and skills effectively.
               </p>
               <Button
                 asChild

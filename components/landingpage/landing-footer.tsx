@@ -82,12 +82,12 @@ export const Footer = () => {
                     </Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/terms" className="text-muted-foreground hover:text-foreground transition-colors">
                       Terms & Conditions
                     </Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/privacy" className="text-muted-foreground hover:text-foreground transition-colors">
                       Privacy Policy
                     </Link>
                   </li>
@@ -97,11 +97,11 @@ export const Footer = () => {
           </div>
         </div>
       </div>
-      {/* <div className="hidden w-full items-center justify-center md:flex">
+      <div className="hidden w-full items-center justify-center md:flex">
         <h1 className="select-none pb-10 bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
           Layrd UI
         </h1>
-      </div> */}
+      </div>
     </footer>
   )
 }

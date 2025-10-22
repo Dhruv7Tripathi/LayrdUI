@@ -18,7 +18,7 @@ export default function RootLayout({
       <main className="flex-1 overflow-y-auto px-2 pb-8 pt-4 lg:pr-6 xl:pr-10">
         {children}
       </main>
-      <Footer />
+      {/* <Footer /> */}
     </section>
   );
 }

@@ -12,7 +12,7 @@ import ReactIcon from "../icons/React"
 import Motion from "../icons/Motion"
 import TailwindIcon from "../icons/tailwind"
 import ShadcnIcon from "../icons/Shadcn"
-import { ChevronRight, ChevronRightIcon } from 'lucide-react';
+import { ChevronRight, ChevronRightIcon, Github } from 'lucide-react';
 import { ComponentPackCard } from "@/components/landingpage/componentsCards";
 import Image from "next/image"
 import Cta from "./cta"
@@ -136,7 +136,7 @@ export const HeroSection = () => {
                         <div className="mx-auto  max-w-8xl px-6">
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
-                                <div className="max-w-3xl space-y-4">
+                                <div className="max-w-3xl space-y-3">
                                     <div className="flex items-center space-x-4">
                                         <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1>
                                         <B2
@@ -146,17 +146,19 @@ export const HeroSection = () => {
                                             Premium
                                         </B2>
                                     </div>
+                                    <div className='dark:text-white  text-black'>
+                                        <h1 className='text-sm'>Get Access with -
+                                            <span className='font-bold '>
+
+                                                $29
+                                            </span>
+                                        </h1>
+                                    </div>
 
                                     <p className="dark:text-neutral-200 text-neutral-800 max-w-[80%] text-[15px]">
                                         Polar Auth is a modern authentication and Payment gateway Boilerplate designed for startups and creators. Built with Next.js , Tailwind CSS , NextAuth and Polar.sh, it features elegant layouts, and easy customization.
                                     </p>
                                     <div className="flex space-x-2 ">
-
-                                        <Link
-                                            href={"#"}
-                                            className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md">
-                                            Get Access - $29
-                                        </Link>
                                         <Button
                                             asChild
                                             className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-md "
@@ -208,6 +210,11 @@ export const HeroSection = () => {
                                 {/* Left Text Block */}
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
+                                    <div className='flex items-center space-x-2 mt-2'>
+
+                                        <Github size={18} />
+                                        <span className='font-bold text-sm'>Open Source</span>
+                                    </div>
                                     <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         The Linear Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
                                     </p>
@@ -267,6 +274,11 @@ export const HeroSection = () => {
 
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
+                                    <div className='flex items-center space-x-2 mt-2'>
+
+                                        <Github size={18} />
+                                        <span className='font-bold text-sm'>Open Source</span>
+                                    </div>
                                     <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.
                                     </p>
@@ -325,6 +337,11 @@ export const HeroSection = () => {
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
+                                    <div className='flex items-center space-x-2 mt-2'>
+
+                                        <Github size={18} />
+                                        <span className='font-bold text-sm'>Open Source</span>
+                                    </div>
                                     <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
                                     </p>

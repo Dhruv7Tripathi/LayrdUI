@@ -7,7 +7,20 @@ import Motion from '@/components/icons/Motion';
 import Nextjs from '@/components/icons/Nextjs';
 import ShadcnIcon from '@/components/icons/Shadcn';
 import TailwindIcon from "@/components/icons/tailwind"
+import axios from 'axios';
 const SimplePortfolio = () => {
+  const handleCheckout = async () => {
+    try {
+
+      const { data } = await axios.post("/api/checkout");
+
+      if (data?.url) {
+        window.location.href = data.url;
+      }
+    } catch (err) {
+      console.error("Checkout failed:", err);
+    }
+  };
   return (
     <div className='w-full py-8 bg-white dark:bg-black'>
       <div className='flex flex-col lg:flex-row items-center px-6'>
@@ -41,7 +54,9 @@ const SimplePortfolio = () => {
             Live Preview
           </Link>
 
-          <Button asChild variant="default">
+          <Button asChild variant="default"
+            // onClick={handleCheckout}
+            className='border'>
             <Link
               href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
               download

@@ -2,7 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 const Cta = () => {
   return (
-    <div className="py-24 ml-8 mr-8 px-4 mb-20 border  border-dashed sm:px-6 lg:px-8 bg-neutral-100 dark:bg-neutral-900 rounded-md shadow-xs  max-w-8xl mx-auto">
+    <div className="py-18 ml-8 mr-8 px-6 mb-20 border  border-dashed sm:px-6 lg:px-8 bg-neutral-100 dark:bg-neutral-900 rounded-md shadow-xs  max-w-8xl mx-auto">
       <div className="flex flex-col items-center justify-center space-y-4 text-center">
         <h1 className="text-3xl md:text-4xl font-bold">
           Try our free templates to kickstart your next project.
