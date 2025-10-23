@@ -4,29 +4,15 @@ import Link from "next/link"
 import { useState } from "react"
 import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
-// import { Themetoggle } from '../ui/themetoggle';
+import { Themetoggle } from '../ui/themetoggle';
 import { useSession } from 'next-auth/react';
-import ThemeToggleButton from "../ui/theme-toggle-button"
 import DocumentSearch from "./search"
-import {
-  Dialog,
-  // DialogClose,
-  DialogContent,
-  DialogDescription,
-  // DialogFooter,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "@/components/ui/dialog"
+import { LayrdUISignInModal } from "../ui/signin-model"
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
 import { StackedLayersLogo } from "@/components/icons/logo"
 import UserAccountNav from "../(auth)/userAccountNav"
 import SignInButton from "../(auth)/SignInButton"
-import { signIn } from "next-auth/react";
-import Image from "next/image"
-import { Button } from "@/components/ui/button"
-import { SiGoogle } from "react-icons/si"
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const { data: session } = useSession();
@@ -71,55 +57,8 @@ export default function Navbar() {
           >
             <div className="flex items-center ml-24 mr-6 gap-4 ">
               <DocumentSearch />
-              {/* <Link href="https://github.com/dhruv7tripathi" >
-                <SiGithub size={20} />
-              </Link>
-              <Link
-                className="ml-2"
-                href="https://twitter.com/dhruvtripathi77">
-                <SiX size={18} />
-              </Link> */}
-              <Dialog>
-                <form>
-                  <DialogTrigger asChild>
-                    {/* <Button variant="outline">Open Dialog</Button> */}
-                    {session?.user ? (
-                      <UserAccountNav user={session.user} />
-                    ) : (
-                      // <SignInButton text="Login" />
-                      <Button>Login</Button>
-                    )}
-                  </DialogTrigger>
-                  <DialogContent className="sm:max-w-[425px]">
-                    <DialogHeader>
-                      <DialogTitle>LayrdUI</DialogTitle>
-                      <DialogDescription>
-                        LayrdUI is a lightweight, accessible Templates , component library built with Tailwind
-                        CSS and React. It provides dark mode support, and
-                        focus/keyboard accessibility so you can build UIs quickly and consistently.
-                      </DialogDescription>
-                    </DialogHeader>
-                    <Button
-                      type="button"
-                      className="w-full flex items-center text-black justify-center gap-2 border border-gray-300 font-medium py-3 px-4 rounded-full transition duration-300"
-                      onClick={() => {
-                        signIn("google", { callbackUrl: "/" });
-                      }}
-                    >
-                      {/* <Image src="/google.webp" alt="Google" width={20} height={20} /> */}
-                      <SiGoogle />
-                      Log in with Google
-                    </Button>
-                    {/* <DialogFooter>
-            <DialogClose asChild>
-              <Button variant="outline">Cancel</Button>
-            </DialogClose>
-            <Button type="submit">Save changes</Button>
-          </DialogFooter> */}
-                  </DialogContent>
-                </form>
-              </Dialog>
-              <ThemeToggleButton />
+              <LayrdUISignInModal />
+              <Themetoggle />
             </div>
           </div>
 
@@ -176,7 +115,7 @@ export default function Navbar() {
                     ) : (
                       <SignInButton text="Login" />
                     )}
-                    <ThemeToggleButton />
+                    <Themetoggle />
 
                   </div>
                 </div>

@@ -4,8 +4,7 @@ import Link from "next/link"
 import { useState, useEffect } from "react"
 import { IconMenu2, IconX } from "@tabler/icons-react"
 import { motion, AnimatePresence } from "framer-motion"
-// import { Themetoggle } from '../ui/themetoggle';
-import ThemeToggleButton from "../ui/theme-toggle-button"
+import { Themetoggle } from '../ui/themetoggle';
 import { SiX, SiGithub } from "react-icons/si";
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
@@ -80,7 +79,7 @@ export default function Navbar() {
                 href="https://twitter.com/dhruvtripathi77">
                 <SiX size={18} />
               </Link>
-              <ThemeToggleButton />
+              <Themetoggle />
             </div>
           </div>
 

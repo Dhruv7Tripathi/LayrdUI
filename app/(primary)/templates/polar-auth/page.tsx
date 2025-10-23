@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import { useSession, signIn } from "next-auth/react";
 import ReactIcon from "@/components/icons/React";
 import Motion from "@/components/icons/Motion";
 import Nextjs from "@/components/icons/Nextjs";
@@ -12,39 +13,41 @@ import TailwindIcon from "@/components/icons/tailwind";
 import axios from "axios";
 
 const PolarAuth = () => {
+  const { data: session, status } = useSession();
   const [hasPaid, setHasPaid] = useState(false);
 
-  // ✅ Check payment status on mount
+  // ✅ Redirect to login if not authenticated
   useEffect(() => {
+    if (status === "unauthenticated") {
+      signIn(); // automatically redirect to login page
+    }
+  }, [status]);
+
+  // ✅ Check payment status once authenticated
+  useEffect(() => {
+    if (status !== "authenticated") return;
+
     const checkPayment = async () => {
       try {
-        const { data } = await axios.get("/api/verify-payment");
-        setHasPaid(data?.paid || false);
+        const { data } = await axios.get(
+          `${process.env.NEXT_PUBLIC_API_URL}/verify-payment`
+        );
+        setHasPaid(data?.hasPaid || false);
       } catch (err) {
         console.error("Payment check failed:", err);
       }
     };
+
     checkPayment();
-  }, []);
+  }, [status]);
 
-  // ✅ Start checkout process
-  const handleCheckout = async () => {
-    try {
-      const { data } = await axios.post("/api/checkout");
-      if (data?.url) {
-        window.location.href = data.url; // redirect to Polar checkout
-      }
-    } catch (err) {
-      console.error("Checkout failed:", err);
-    }
-  };
+  if (status === "loading") {
+    return <p className="text-center mt-20">Loading...</p>;
+  }
 
-  // ✅ Handle download
-  const handleDownload = () => {
-    const fileUrl =
-      "https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt";
-    window.open(fileUrl, "_blank");
-  };
+  if (status === "unauthenticated") {
+    return <p className="text-center mt-20">Redirecting to login...</p>;
+  }
 
   return (
     <div className="w-full py-8 bg-white dark:bg-black">
@@ -79,11 +82,24 @@ const PolarAuth = () => {
           </Link>
 
           {hasPaid ? (
-            <Button onClick={handleDownload} className="border">
+            <Button onClick={() => window.open(
+              "https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt",
+              "_blank"
+            )} className="border">
               Download
             </Button>
           ) : (
-            <Button onClick={handleCheckout} className="border">
+            <Button
+              onClick={async () => {
+                try {
+                  const { data } = await axios.post("/api/checkout");
+                  if (data?.url) window.location.href = data.url;
+                } catch (err) {
+                  console.error("Checkout failed:", err);
+                }
+              }}
+              className="border"
+            >
               Buy Now $29
             </Button>
           )}

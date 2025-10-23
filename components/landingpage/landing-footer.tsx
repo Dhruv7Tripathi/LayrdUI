@@ -10,8 +10,8 @@ import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
     <footer className="bg-white dark:bg-black">
-      <div className="border-t ">
-        <div className="max-w-8xl ml-8 border-t  py-12 lg:py-16">
+      <div className="">
+        <div className="max-w-8xl ml-8   py-12 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
             <div className="lg:col-span-1 ml-8">
               <Link

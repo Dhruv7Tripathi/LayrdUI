@@ -210,10 +210,16 @@ export const HeroSection = () => {
                                 {/* Left Text Block */}
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
-                                    <div className='flex items-center space-x-2 mt-2'>
-
-                                        <Github size={18} />
-                                        <span className='font-bold text-sm'>Open Source</span>
+                                    <div className="flex items-center  mt-2">
+                                        <Link
+                                            href={"https://github.com/Dhruv7Tripathi/linear-template"}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center space-x-2 text-sm"
+                                        >
+                                            <Github size={18} />
+                                            <span className="font-bold">Open Source</span>
+                                        </Link>
                                     </div>
                                     <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         The Linear Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design, seamless chat UI, and robust integration options.
@@ -337,10 +343,16 @@ export const HeroSection = () => {
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
-                                    <div className='flex items-center space-x-2 mt-2'>
-
-                                        <Github size={18} />
-                                        <span className='font-bold text-sm'>Open Source</span>
+                                    <div className="flex items-center  mt-2">
+                                        <Link
+                                            href={"https://github.com/Dhruv7Tripathi/pheonix-portfolio"}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center space-x-2 text-sm"
+                                        >
+                                            <Github size={18} />
+                                            <span className="font-bold">Open Source</span>
+                                        </Link>
                                     </div>
                                     <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.

@@ -21,7 +21,7 @@ import { ComponentSource } from "@/components/code/componentsource";
 import { CommandBlock } from "@/components/code/command-block";
 import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
-import FAQ from "./_bento/bento";
+import BentoSection from "./_bento/bento";
 
 const BentoPreview = () => {
   const [sourceCode1, setSourceCode1] = useState(false);
@@ -40,7 +40,7 @@ const BentoPreview = () => {
         />
         {!sourceCode1 ? (
           <PreviewComponentContainer>
-            < FAQ />
+            <BentoSection />
           </PreviewComponentContainer>
         ) : (
           <CodeBlock
