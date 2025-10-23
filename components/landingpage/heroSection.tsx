@@ -280,10 +280,16 @@ export const HeroSection = () => {
 
                                 <div className="max-w-3xl space-y-4">
                                     <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
-                                    <div className='flex items-center space-x-2 mt-2'>
-
-                                        <Github size={18} />
-                                        <span className='font-bold text-sm'>Open Source</span>
+                                    <div className="flex items-center  mt-2">
+                                        <Link
+                                            href={"https://github.com/Dhruv7Tripathi/bloggify-template"}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center space-x-2 text-sm"
+                                        >
+                                            <Github size={18} />
+                                            <span className="font-bold">Open Source</span>
+                                        </Link>
                                     </div>
                                     <p className="dark:text-neutral-200 text-neutral-800  max-w-[80%] text-[15px]">
                                         Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.

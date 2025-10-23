@@ -90,10 +90,16 @@ export default function Templates() {
 
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/linear-template"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Linear – A modern, sleek, and responsive landing page template built with Next.js and Tailwind CSS. Perfect for startups and SaaS products.              </p>
@@ -146,10 +152,16 @@ export default function Templates() {
 
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Bloggify</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/bloggify-template"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Bloggify is a modern, minimalistic blog template designed for startups and creators. Built with Next.js and Tailwind CSS, it features elegant layouts, and easy customization.
@@ -203,10 +215,16 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">AI Agent</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/AI-agentlayrdui"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 The AI Agent Template empowers you to launch intelligent, interactive web experiences with ease. Built for modern startups, it features a sleek design,  and robust integration options.
@@ -259,10 +277,16 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Syntax Template</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/LayrdUISyntax"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[13px]">
                 Syntax Template is a modern SaaS starter kit built with Next.js and Tailwind CSS. It features a clean, responsive design,  and customizable components to help you launch your SaaS product quickly.
@@ -315,10 +339,16 @@ export default function Templates() {
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Quizzer Template</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/quizzer-template"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Quizzer Template is a modern, interactive quiz platform for startups and educators.
@@ -373,10 +403,16 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/pheonix-portfolio"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[15px]">
                 Pheonix Portfolio is a simple, modern portfolio template built with Tailwind CSS and TypeScript on Next.js.
@@ -431,10 +467,16 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Dhruvv Portfolio</h1>
-              <div className='flex items-center space-x-2 mt-2'>
-
-                <Github size={18} />
-                <span className='font-bold text-sm'>Open Source</span>
+              <div className="flex items-center  mt-2">
+                <Link
+                  href={"https://github.com/Dhruv7Tripathi/DhruvTripathi"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center space-x-2 text-sm"
+                >
+                  <Github size={18} />
+                  <span className="font-bold">Open Source</span>
+                </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[13px]">
                 Dhruvv Portfolio is a sleek, modern portfolio template. Built with Next.js and Tailwind CSS, it offers a clean layout,  and easy customization to showcase your work and skills effectively.
