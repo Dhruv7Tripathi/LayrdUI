@@ -132,18 +132,18 @@ export default function ToggleManualCli({
 }: ToggleManualCliProps) {
   return (
     <>
-      <h2
+      {/* <h2
         id="installation"
         className="mt-12 scroll-m-20 pb-2 text-2xl font-semibold tracking-tight text-black first:mt-0 dark:text-white"
       >
         Installation
-      </h2>
+      </h2> */}
       <div className="my-6 flex flex-col gap-2 border-b border-neutral-300/50 dark:border-neutral-800/60 xs:flex-row xs:justify-between">
         <div className="relative flex flex-row gap-2">
           <button
             className={`relative inline-flex h-9 items-center justify-center gap-1.5 rounded-none px-4 pb-3 pt-2 text-sm font-medium transition-colors ${!sourceManual
-                ? "text-zinc-950 duration-300 dark:text-white"
-                : "text-neutral-500 dark:text-neutral-400"
+              ? "text-zinc-950 duration-300 dark:text-white"
+              : "text-neutral-500 dark:text-neutral-400"
               }`}
             onClick={() => setSourceManual(false)}
           >
@@ -163,10 +163,10 @@ export default function ToggleManualCli({
           </button>
           <button
             className={`relative inline-flex h-9 items-center justify-center gap-1.5 rounded-none px-4 pb-3 pt-2 text-sm font-medium transition-colors ${sourceManual
-                ? "text-zinc-950 duration-300 dark:text-white"
-                : "text-neutral-500 dark:text-neutral-400"
+              ? "text-zinc-950 duration-300 dark:text-white"
+              : "text-neutral-500 dark:text-neutral-400"
               }`}
-            onClick={() => setSourceManual(true)}
+          // onClick={() => setSourceManual(true)}
           >
             {sourceManual && (
               <motion.div
@@ -180,7 +180,7 @@ export default function ToggleManualCli({
                 }}
               />
             )}
-            <span>Manual</span>
+            {/* <span>Manual</span> */}
           </button>
         </div>
       </div>

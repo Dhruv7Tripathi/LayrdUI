@@ -1,4 +1,4 @@
-// run CMD "npx shadcn@latest add accordion" from SHADCN UI
+// run CMD "npx shadcn@latest add accordion".and button from SHADCN UI
 import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { HelpCircle } from "lucide-react"

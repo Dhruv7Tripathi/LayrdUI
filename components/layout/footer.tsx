@@ -1,11 +1,6 @@
 "use client"
 
 import Link from "next/link"
-import {
-  IconBrandTwitter,
-  IconBrandGithub,
-  IconBrandLinkedin,
-} from "@tabler/icons-react"
 import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
@@ -43,33 +38,6 @@ export const Footer = () => {
               <p className="mt-5 text-sm text-zinc-500 dark:text-zinc-400">
                 © {new Date().getFullYear()} LayrdUI. All rights reserved.
               </p>
-              {/* <p className="text-muted-foreground mt-4 mb-6 text-sm leading-relaxed">
-                Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship
-                faster with our production-ready blocks.
-              </p> */}
-              {/* <div className="flex space-x-4">
-                <Link
-                  href="https://twitter.com/dhruvtripathi77"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="Twitter"
-                >
-                  <IconBrandTwitter size={20} />
-                </Link>
-                <Link
-                  href="/https:github.com/dhruv7tripathi"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="GitHub"
-                >
-                  <IconBrandGithub size={20} />
-                </Link>
-                <Link
-                  href="https://www.linkedin.com/in/dhruv-tripathi-9848792aa/"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="LinkedIn"
-                >
-                  <IconBrandLinkedin size={20} />
-                </Link>
-              </div> */}
             </div>
 
             <div className="flex justify-end mr-28 mx-auto lg:col-span-2">
@@ -119,23 +87,6 @@ export const Footer = () => {
           </div>
         </div>
       </div>
-      {/* <div className="hidden w-full items-center justify-center md:flex">
-        <h1 className="select-none pb-10 bg-gradient-to-b from-neutral-200 to-neutral-400 bg-clip-text text-center text-3xl font-bold text-transparent dark:from-neutral-700 dark:to-neutral-900 md:text-7xl lg:text-[15rem]">
-          Layrd UI
-        </h1>
-      </div>
-      <div className="border-t-border-gray-200">
-        <div className="mx-auto max-w-6xl px-6 py-6 flex justify-center items-center">
-          <h1 className="flex items-center gap-2 text-center">
-            Made with
-            <span className="animate-pulse">❤️</span>
-            by
-            <Link href="https://dhruvtripathi.in" target="_blank" rel="noreferrer" className="hover:text-foreground">
-              Dhruv Tripathi
-            </Link>
-          </h1>
-        </div>
-      </div> */}
     </footer>
   )
 }

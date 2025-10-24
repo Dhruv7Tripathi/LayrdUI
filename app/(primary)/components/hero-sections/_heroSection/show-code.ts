@@ -2,7 +2,7 @@ export const title = "Hero Section";
 export const routepoint = "HeroSection";
 export const description = "Hero section with a background image and call to action.";
 
-export const cliscript = "add https://layrd.vercel.app/registry/heroSection.json";
+export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/heroSection.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,

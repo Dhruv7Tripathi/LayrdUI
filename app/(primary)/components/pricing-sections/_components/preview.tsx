@@ -1,31 +1,31 @@
 "use client";
 import React, { useState } from "react";
-import Dependencies from "@/components/content/dependencies";
+// import Dependencies from "@/components/content/dependencies";
 import {
-  code,
+  // code,
   democode,
   title,
   description,
   routepoint,
   commandMap,
-  utilcode,
-  packagesMap
+  // utilcode,
+  // packagesMap
 } from "./show-code";
 import ToggleButtonGroup from "@/components/content/togglebuttongroup";
 import MainTitle from "@/components/content/maintitle";
 import PreviewComponentContainer from "@/components/content/previewcomponentcontainer";
 import MainContentContainer from "@/components/content/maincontentcontainer";
-import ComponentNavigation from "@/components/layout/componentnavigation";
+// import ComponentNavigation from "@/components/layout/componentnavigation";
 import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
-import { ComponentSource } from "@/components/code/componentsource";
+// import { ComponentSource } from "@/components/code/componentsource";
 import { CommandBlock } from "@/components/code/command-block";
-import ToggleManualCli from "@/components/content/togglemanualcli";
+// import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
 import { PricingSection } from "./pricing";
 
 const PricingPreview = () => {
   const [sourceCode1, setSourceCode1] = useState(false);
-  const [sourceManual1, setSourceManual1] = useState(true);
+  // const [sourceManual1, setSourceManual1] = useState(true);
 
   const nav = getNavigationFeaturedItems(title);
   const PLANS = [
@@ -120,18 +120,18 @@ const PricingPreview = () => {
             code={democode}
           />
         )}
-        <ToggleManualCli
+        {/* <ToggleManualCli
           sourceManual={sourceManual1}
           setSourceManual={setSourceManual1}
+        /> */}
+        {/* {!sourceManual1 ? ( */}
+        <CommandBlock
+          npmCommand={commandMap.npm}
+          pnpmCommand={commandMap.pnpm}
+          yarnCommand={commandMap.yarn}
+          bunCommand={commandMap.bun}
         />
-        {!sourceManual1 ? (
-          <CommandBlock
-            npmCommand={commandMap.npm}
-            pnpmCommand={commandMap.pnpm}
-            yarnCommand={commandMap.yarn}
-            bunCommand={commandMap.bun}
-          />
-        ) : (
+        {/* ) : (
           <>
             <Dependencies step={1} title="Install the packages">
               <CommandBlock
@@ -152,7 +152,7 @@ const PricingPreview = () => {
             <Dependencies step={4} title="Update the import paths to match your project setup" />
           </>
         )}
-        <ComponentNavigation previous={nav.previous} next={nav.next} />
+        <ComponentNavigation previous={nav.previous} next={nav.next} /> */}
       </MainContentContainer>
 
     </>

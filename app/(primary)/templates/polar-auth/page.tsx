@@ -11,17 +11,12 @@ import Nextjs from "@/components/icons/Nextjs";
 import ShadcnIcon from "@/components/icons/Shadcn";
 import TailwindIcon from "@/components/icons/tailwind";
 import axios from "axios";
+import { useRouter } from "next/navigation";
 
 const PolarAuth = () => {
   const { data: session, status } = useSession();
   const [hasPaid, setHasPaid] = useState(false);
-
-  // ✅ Redirect to login if not authenticated
-  useEffect(() => {
-    if (status === "unauthenticated") {
-      signIn(); // automatically redirect to login page
-    }
-  }, [status]);
+  const router = useRouter();
 
   // ✅ Check payment status once authenticated
   useEffect(() => {
@@ -45,9 +40,21 @@ const PolarAuth = () => {
     return <p className="text-center mt-20">Loading...</p>;
   }
 
-  if (status === "unauthenticated") {
-    return <p className="text-center mt-20">Redirecting to login...</p>;
-  }
+  // ✅ Buy button handler
+  const handleBuy = async () => {
+    if (!session) {
+      // 👇 Redirect unauthenticated users to /signin
+      router.push("/signin");
+      return;
+    }
+
+    try {
+      const { data } = await axios.post("/api/checkout");
+      if (data?.url) window.location.href = data.url;
+    } catch (err) {
+      console.error("Checkout failed:", err);
+    }
+  };
 
   return (
     <div className="w-full py-8 bg-white dark:bg-black">
@@ -82,24 +89,19 @@ const PolarAuth = () => {
           </Link>
 
           {hasPaid ? (
-            <Button onClick={() => window.open(
-              "https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt",
-              "_blank"
-            )} className="border">
+            <Button
+              onClick={() =>
+                window.open(
+                  "https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt",
+                  "_blank"
+                )
+              }
+              className="border"
+            >
               Download
             </Button>
           ) : (
-            <Button
-              onClick={async () => {
-                try {
-                  const { data } = await axios.post("/api/checkout");
-                  if (data?.url) window.location.href = data.url;
-                } catch (err) {
-                  console.error("Checkout failed:", err);
-                }
-              }}
-              className="border"
-            >
+            <Button onClick={handleBuy} className="border">
               Buy Now $29
             </Button>
           )}

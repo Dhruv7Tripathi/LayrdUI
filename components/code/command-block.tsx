@@ -41,7 +41,7 @@ export function CommandBlock({
   return (
     <div
       className={cn(
-        "relative overflow-hidden rounded-xl border border-neutral-300/50 bg-neutral-200/30 dark:border-neutral-800/60 dark:bg-neutral-900/40",
+        "relative overflow-hidden mt-8 rounded-xl border border-neutral-300/50 bg-neutral-200/30 dark:border-neutral-800/60 dark:bg-neutral-900/40",
         className,
       )}
     >
