@@ -16,7 +16,7 @@ import MainTitle from "@/components/content/maintitle";
 import PreviewComponentContainer from "@/components/content/previewcomponentcontainer";
 import MainContentContainer from "@/components/content/maincontentcontainer";
 // import ComponentNavigation from "@/components/layout/componentnavigation";
-import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
+// import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
 // import { ComponentSource } from "@/components/code/componentsource";
 import { CommandBlock } from "@/components/code/command-block";
 // import ToggleManualCli from "@/components/content/togglemanualcli";
@@ -27,7 +27,7 @@ const PricingPreview = () => {
   const [sourceCode1, setSourceCode1] = useState(false);
   // const [sourceManual1, setSourceManual1] = useState(true);
 
-  const nav = getNavigationFeaturedItems(title);
+  // const nav = getNavigationFeaturedItems(title);
   const PLANS = [
     {
       id: 'basic',

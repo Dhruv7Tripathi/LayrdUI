@@ -1,33 +1,33 @@
 "use client";
 import React, { useState } from "react";
-import Dependencies from "@/components/content/dependencies";
+// import Dependencies from "@/components/content/dependencies";
 import {
-  code,
+  // code,
   democode,
   title,
   description,
   routepoint,
-  commandMap,
-  utilcode,
-  packagesMap
+  // commandMap,
+  // utilcode,
+  // packagesMap
 } from "./_bento/show-code";
 import ToggleButtonGroup from "@/components/content/togglebuttongroup";
 import MainTitle from "@/components/content/maintitle";
 import PreviewComponentContainer from "@/components/content/previewcomponentcontainer";
 import MainContentContainer from "@/components/content/maincontentcontainer";
-import ComponentNavigation from "@/components/layout/componentnavigation";
-import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
-import { ComponentSource } from "@/components/code/componentsource";
-import { CommandBlock } from "@/components/code/command-block";
-import ToggleManualCli from "@/components/content/togglemanualcli";
+// import ComponentNavigation from "@/components/layout/componentnavigation";
+// import { getNavigationFeaturedItems } from "@/lib/getNavigationFeaturedItems";
+// import { ComponentSource } from "@/components/code/componentsource";
+// import { CommandBlock } from "@/components/code/command-block";
+// import ToggleManualCli from "@/components/content/togglemanualcli";
 import { CodeBlock } from "@/components/code/CodeBlock";
 import BentoSection from "./_bento/bento";
 
 const BentoPreview = () => {
   const [sourceCode1, setSourceCode1] = useState(false);
-  const [sourceManual1, setSourceManual1] = useState(true);
+  // const [sourceManual1, setSourceManual1] = useState(true);
 
-  const nav = getNavigationFeaturedItems(title);
+  // const nav = getNavigationFeaturedItems(title);
 
   return (
     <>
@@ -48,7 +48,7 @@ const BentoPreview = () => {
             code={democode}
           />
         )}
-        <ToggleManualCli
+        {/* <ToggleManualCli
           sourceManual={sourceManual1}
           setSourceManual={setSourceManual1}
         />
@@ -80,7 +80,7 @@ const BentoPreview = () => {
             <Dependencies step={4} title="Update the import paths to match your project setup" />
           </>
         )}
-        <ComponentNavigation previous={nav.previous} next={nav.next} />
+        <ComponentNavigation previous={nav.previous} next={nav.next} /> */}
       </MainContentContainer>
 
     </>

@@ -10,7 +10,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import UserAvatar from "./userAvatar";
-import Link from "next/link";
+// import Link from "next/link";
 import { signOut } from "next-auth/react";
 import { LogOut } from "lucide-react";
 

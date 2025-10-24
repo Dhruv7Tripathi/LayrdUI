@@ -1,7 +1,6 @@
 "use client"
 import { signIn } from "next-auth/react";
 import * as React from "react"
-import { StackedLayersLogo } from "../icons/logo";
 import { Button } from "../ui/button";
 
 import { CheckCircle2 } from "lucide-react"

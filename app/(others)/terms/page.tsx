@@ -1,10 +1,3 @@
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-
-export const metadata = {
-  title: "Terms & Conditions - LayrdUI",
-  description: "Terms and conditions for LayrdUI component library",
-}
 
 export default function TermsPage() {
   return (
@@ -24,7 +17,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-2xl font-bold text-foreground mb-4">1. Acceptance of Terms</h2>
             <p className="text-foreground/90 leading-relaxed">
-              By accessing and using LayrdUI ("the Service"), you accept and agree to be bound by the terms and
+              By accessing and using LayrdUI, you accept and agree to be bound by the terms and
               provision of this agreement. If you do not agree to abide by the above, please do not use this service.
             </p>
           </section>
@@ -112,7 +105,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-2xl font-bold text-foreground mb-4">6. Disclaimer of Warranties</h2>
             <p className="text-foreground/90 leading-relaxed">
-              LayrdUI is provided on an "AS IS" and "AS AVAILABLE" basis. LayrdUI makes no representations or warranties
+              LayrdUI is provided on an &apos;AS IS&apos; and &apos;AS AVAILABLE&apos; basis. LayrdUI makes no representations or warranties
               of any kind, express or implied, as to the operation of the Service or the information, content, or
               materials included on the Service. To the fullest extent permissible by applicable law, LayrdUI disclaims
               all warranties, express or implied, including but not limited to implied warranties of merchantability and
@@ -135,7 +128,7 @@ export default function TermsPage() {
             <h2 className="text-2xl font-bold text-foreground mb-4">8. Indemnification</h2>
             <p className="text-foreground/90 leading-relaxed">
               You agree to indemnify and hold harmless LayrdUI and its officers, directors, employees, and agents from
-              any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising
+              any and all claims, damages, losses, costs, and expenses (including reasonable attorneys fees) arising
               from your use of the Service or violation of these Terms.
             </p>
           </section>

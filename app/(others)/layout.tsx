@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/navbar";
-import { Footer } from "@/components/layout/footer";
 export const metadata: Metadata = {
   title: "LayrdUI - Beautiful Templates and Components",
   description: " Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship faster with our production-ready blocks.",

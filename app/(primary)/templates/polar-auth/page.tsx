@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
-import { useSession, signIn } from "next-auth/react";
+import { useSession } from "next-auth/react";
 import ReactIcon from "@/components/icons/React";
 import Motion from "@/components/icons/Motion";
 import Nextjs from "@/components/icons/Nextjs";

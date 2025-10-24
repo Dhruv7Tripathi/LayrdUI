@@ -1,11 +1,4 @@
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-
-export const metadata = {
-  title: "Privacy Policy - LayrdUI",
-  description: "Privacy policy for LayrdUI component library",
-}
-
+"use client"
 export default function PrivacyPage() {
   return (
     <main className="min-h-screen bg-white dark:bg-black">
@@ -25,7 +18,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-2xl font-bold text-foreground mb-4">1. Introduction</h2>
             <p className="text-foreground/90 leading-relaxed">
-              LayrdUI ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy
+              LayrdUI  is committed to protecting your privacy. This Privacy Policy
               explains how we collect, use, disclose, and safeguard your information when you visit our website and use
               our component library and templates.
             </p>
@@ -89,7 +82,7 @@ export default function PrivacyPage() {
             <ul className="list-disc list-inside space-y-2 text-foreground/90">
               <li>
                 <strong>By Law or to Protect Rights:</strong> If we believe the release of information is necessary to
-                comply with the law, enforce our Site policies, or protect ours or others' rights, property, and safety
+                comply with the law, enforce our Site policies, or protect ours or others rights, property, and safety
               </li>
               <li>
                 <strong>Third-Party Service Providers:</strong> We may share your information with third parties that
@@ -174,19 +167,9 @@ export default function PrivacyPage() {
             </ul>
           </section>
 
-          {/* Section 9 */}
-          <section>
-            <h2 className="text-2xl font-bold text-foreground mb-4">9. Children's Privacy</h2>
-            <p className="text-foreground/90 leading-relaxed">
-              LayrdUI does not knowingly collect personal information from children under the age of 13. If we become
-              aware that a child under 13 has provided us with personal information, we will take steps to delete such
-              information and terminate the child's account.
-            </p>
-          </section>
-
           {/* Section 10 */}
           <section>
-            <h2 className="text-2xl font-bold text-foreground mb-4">10. Data Retention</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-4">9. Data Retention</h2>
             <p className="text-foreground/90 leading-relaxed">
               We will retain your personal information for as long as necessary to fulfill the purposes for which it was
               collected, including to satisfy any legal, accounting, or reporting requirements. The retention period may
@@ -196,7 +179,7 @@ export default function PrivacyPage() {
 
           {/* Section 11 */}
           <section>
-            <h2 className="text-2xl font-bold text-foreground mb-4">11. International Data Transfers</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-4">10. International Data Transfers</h2>
             <p className="text-foreground/90 leading-relaxed">
               Your information may be transferred to, stored in, and processed in countries other than your country of
               residence. These countries may have data protection laws that differ from your home country. By using the
@@ -206,10 +189,10 @@ export default function PrivacyPage() {
 
           {/* Section 12 */}
           <section>
-            <h2 className="text-2xl font-bold text-foreground mb-4">12. Changes to This Privacy Policy</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-4">11. Changes to This Privacy Policy</h2>
             <p className="text-foreground/90 leading-relaxed">
               We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal
-              requirements, or other factors. We will notify you of any material changes by updating the "Last updated"
+              requirements, or other factors. We will notify you of any material changes by updating the Last updated
               date of this Privacy Policy. Your continued use of the Site following the posting of revised Privacy
               Policy means that you accept and agree to the changes.
             </p>
@@ -217,7 +200,7 @@ export default function PrivacyPage() {
 
           {/* Section 13 */}
           <section>
-            <h2 className="text-2xl font-bold text-foreground mb-4">13. Contact Us</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-4">12. Contact Us</h2>
             <p className="text-foreground/90 leading-relaxed mb-4">
               If you have questions or comments about this Privacy Policy, please contact us at:
             </p>
