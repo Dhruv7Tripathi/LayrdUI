@@ -9,7 +9,7 @@ export default function Templates() {
   return (
     <div className='dark:bg-black bg-white overflow-hidden space-y-10'>
       <motion.section
-        className="relative  border-t border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
+        className="relative  border-t border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto  max-w-8xl px-6">
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -73,7 +73,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={1000}
                     height={500}
-                    className=" aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
+                    className=" aspect-[16/10] border border-neutral-200 dark:border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -83,7 +83,7 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        className="relative  border-t border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
+        className="relative  border-t border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto  max-w-8xl px-6">
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -135,7 +135,7 @@ export default function Templates() {
                     alt={item.alt}
                     width={1000}
                     height={500}
-                    className=" aspect-[16/10] border border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
+                    className=" aspect-[16/10] border border-neutral-100 dark:border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
                     priority={i === 0}
                   />
                 </div>
@@ -145,7 +145,7 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        className="relative border-b border-t border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
+        className="relative border-b border-t border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto  max-w-8xl px-6">
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -208,7 +208,7 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-14 mb-12"
+        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-200 dark:border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -270,7 +270,7 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-14 mb-12"
+        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-200 dark:border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -332,7 +332,7 @@ export default function Templates() {
         </div>
       </motion.section>
       <motion.section
-        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-14 mb-12"
+        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-200 dark:border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">

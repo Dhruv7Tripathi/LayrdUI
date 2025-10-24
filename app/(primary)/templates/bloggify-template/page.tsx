@@ -31,7 +31,7 @@ const AIAgent = () => {
           </p>
         </div>
         <div className='mr-16'>
-          <Link href={"https://marketing-template-ten.vercel.app/"}
+          <Link href={"https://bloggify-template.vercel.app/"}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block"

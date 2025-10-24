@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { Themetoggle } from '../ui/themetoggle';
 import { useSession } from 'next-auth/react';
 import DocumentSearch from "./search"
-import { LayrdUISignInModal } from "../ui/signin-model"
+// import { LayrdUISignInModal } from "../ui/signin-model"
 import { navItems } from "@/contants"
 import { cn } from "@/lib/utils"
 import { StackedLayersLogo } from "@/components/icons/logo"
@@ -57,7 +57,16 @@ export default function Navbar() {
           >
             <div className="flex items-center ml-24 mr-6 gap-4 ">
               <DocumentSearch />
-              <LayrdUISignInModal />
+              <div className="flex items-center justify-between">
+                {/* <span className="text-gray-700 font-medium">Login</span> */}
+                <div>
+                  {session?.user ? (
+                    <UserAccountNav user={session.user} />
+                  ) : (
+                    <SignInButton text="Login" />
+                  )}
+                </div>
+              </div>
               <Themetoggle />
             </div>
           </div>
