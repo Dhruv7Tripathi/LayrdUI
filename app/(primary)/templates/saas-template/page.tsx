@@ -2,116 +2,93 @@ import React from 'react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
-import {
-  IconBrandNextjs,
-  IconBrandReact,
-  IconBrandTailwind,
-  IconBrandTypescript
-} from "@tabler/icons-react";
-import { Tags, TagItem } from "@/components/ui/tags";
-import FeaturesSection from '@/components/features/saas-feature';
-
-const techs = [
-  { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
-  { name: 'React', logo: <IconBrandReact size={34} /> },
-  { name: 'Tailwind', logo: <IconBrandTailwind size={34} /> },
-  { name: 'Typescript', logo: <IconBrandTypescript size={34} /> }
-]
-const SaaSTemplate = () => {
+import ReactIcon from '@/components/icons/React';
+import Motion from '@/components/icons/Motion';
+import Nextjs from '@/components/icons/Nextjs';
+import ShadcnIcon from '@/components/icons/Shadcn';
+import TailwindIcon from "@/components/icons/tailwind"
+const SimplePortfolio = () => {
   return (
-    <div className='px-6 md:px-16 py-8 bg-black text-white'>
-      <div className='flex flex-row items-center justify-between'>
-        <div className='flex flex-col  mt-4'>
+    <div className='w-full py-8 bg-white dark:bg-black'>
+      <div className='flex flex-col lg:flex-row items-center px-6'>
+        <div className='flex flex-col mt-4'>
           <h1 className='text-4xl font-bold'>Syntax Template</h1>
-          <p className='text-neutral-400 mt-6'>
+          <p className='dark:text-neutral-300 text-neutral-800 mt-6'>
             Syntax Template is a robust SaaS starter kit designed to accelerate your product launch.
             <br />
             Built with Next.js, TypeScript, and Tailwind CSS, it offers a clean architecture, authentication, and responsive layouts.
             <br />
             Easily customizable, Syntax Template provides essential UI components and best practices for building scalable SaaS applications.
+
           </p>
         </div>
-        <div className='mr-16'>
-          <Link href={"https://layrd-ui-syntax.vercel.app/"}
+
+      </div>
+
+      <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center px-6 mt-12">
+        {/* Left: Icons */}
+        <div className="flex flex-wrap items-center gap-1">
+          <Nextjs fontSize={30} />
+          <ReactIcon fontSize={30} />
+          <Motion fontSize={30} />
+          <TailwindIcon />
+          <ShadcnIcon fontSize={30} />
+        </div>
+
+        {/* Right: Buttons */}
+        <div className="flex flex-col sm:flex-row gap-3 mt-6 lg:mt-0">
+          <Link
+            href="https://layrd-ui-syntax.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block"
+            className='px-4 py-2 bg-black text-neutral-50 hover:bg-neutral-50 hover:text-black dark:hover:bg-neutral-950 dark:hover:text-white rounded-lg text-center'
           >
-            <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
+            Live Preview
           </Link>
-          <Button asChild variant="default" className="mt-4 ml-2">
+
+          <Button asChild variant="default">
             <Link
-              href="https://drive.google.com/uc?export=download&id=1cxnlcDcmUivwhYebUzQBxM6ejgxL6Pck"
-              target="_blank"
-              rel="noreferrer"
+              href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
+              download
             >
               Download
             </Link>
           </Button>
-
-        </div>
-      </div>
-      <div className="flex flex-wrap mt-6  items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
-        <Tags overlap={true}>
-          {techs.map((tech, index) => (
-            <TagItem
-              key={index}
-              item={tech}
-            />
-          ))}
-        </Tags>
-      </div>
-      <div className="mt-12 space-y-8">
-        {/* Row 1 */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="border rounded-2xl overflow-hidden">
-            <Image
-              src="/products/Syntax.png"
-              alt="SaaS Template Screenshot"
-              height={400}
-              width={600}
-              className="w-full h-auto rounded-lg shadow-lg"
-            />
-          </div>
-          <div className="border rounded-2xl overflow-hidden">
-            <Image
-              src="/products/Syntax1.png"
-              alt="SaaS Template Screenshot"
-              height={400}
-              width={600}
-              className="w-full h-auto rounded-lg shadow-lg"
-            />
-          </div>
-        </div>
-
-        {/* Row 2 */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="border rounded-2xl overflow-hidden">
-            <Image
-              src="/products/Syntax2.png"
-              alt="SaaS Template Screenshot"
-              height={400}
-              width={600}
-              className="w-full h-auto rounded-lg shadow-lg"
-            />
-          </div>
-          <div className="border rounded-2xl overflow-hidden">
-            <Image
-              src="/products/Syntax.png"
-              alt="SaaS Template Screenshot"
-              height={400}
-              width={600}
-              className="w-full h-auto rounded-lg shadow-lg"
-            />
-          </div>
         </div>
       </div>
 
-      <div>
-        <FeaturesSection />
+      {/* Image Gallery */}
+      <div className='mt-12 w-full px-6'>
+        <div className="flex flex-col gap-6">
+          <div className="flex flex-col lg:flex-row gap-4">
+            <ImageCard src="/products/Syntax.png" alt="Screenshot 1" />
+            <ImageCard src="/products/Syntax1.png" alt="Screenshot 2" />
+          </div>
+          <div className="flex flex-col lg:flex-row gap-4">
+            <ImageCard src="/products/Syntax2.png" alt="Screenshot 3" />
+            <ImageCard src="/products/Syntax.png" alt="Screenshot 4" />
+          </div>
+          {/* <div className="flex flex-col lg:flex-row gap-4">
+            <ImageCard src="/products/linear4.png" alt="Screenshot 3" />
+            <ImageCard src="/products/linear5.png" alt="Screenshot 4" />
+          </div> */}
+
+        </div>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default SaaSTemplate
+const ImageCard = ({ src, alt }: { src: string, alt: string }) => (
+  <div className='flex-1 border rounded-lg overflow-hidden shadow-lg'>
+    <Image
+      src={src}
+      alt={alt}
+      height={400}
+      width={600}
+      className='w-full h-auto object-cover'
+    />
+  </div>
+);
+
+export default SimplePortfolio;

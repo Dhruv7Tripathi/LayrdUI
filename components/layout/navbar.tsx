@@ -22,7 +22,7 @@ export default function Navbar() {
         "w-full transition-all border-b border-neutral-300 dark:border-neutral-800/50 dark:bg-black bg-white  backdrop-blur-md sticky top-0 z-50 duration-300",
       )}
     >
-      <div className="mx-auto max-w-8xl mr-12 ml-12">
+      <div className="mx-auto max-w-8xl mr-2 sm:mr-4 lg:mr-12 ml-2 sm:ml-4 lg:ml-12">
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center">
             <Link

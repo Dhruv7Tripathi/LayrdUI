@@ -2,99 +2,91 @@ import React from 'react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
-import {
-  IconBrandNextjs,
-  IconBrandReact,
-  IconBrandTailwind,
-  IconBrandTypescript
-} from "@tabler/icons-react";
-import { Tags, TagItem } from "@/components/ui/tags";
-import FeaturesSection from '@/components/features/ai-agent';
-const techs = [
-  { name: 'NextJS', logo: <IconBrandNextjs size={34} /> },
-  { name: 'React', logo: <IconBrandReact size={34} /> },
-  { name: 'Tailwind', logo: <IconBrandTailwind size={34} /> },
-  { name: 'Typescript', logo: <IconBrandTypescript size={34} /> }
-]
-const AIAgent = () => {
+import ReactIcon from '@/components/icons/React';
+import Motion from '@/components/icons/Motion';
+import Nextjs from '@/components/icons/Nextjs';
+import ShadcnIcon from '@/components/icons/Shadcn';
+import TailwindIcon from "@/components/icons/tailwind"
+const SimplePortfolio = () => {
   return (
-    <div className='bg-black text-white px-6 md:px-16 py-8'>
-      <div className='flex flex-col mb-8 md:flex-row items-start md:items-center justify-between gap-8'>
-        <div className='flex flex-col  mt-4'>
-          <h1 className='text-4xl font-bold'>Bloggify</h1>
-          <p className='text-neutral-400 mt-6'>
-            A modern AI agent template built with Next.js, TypeScript, and Tailwind CSS.
+    <div className='w-full py-8 bg-white dark:bg-black'>
+      <div className='flex flex-col lg:flex-row items-center px-6'>
+        <div className='flex flex-col mt-4'>
+          <h1 className='text-4xl font-bold'>Bloggify Template</h1>
+          <p className='dark:text-neutral-300 text-neutral-800 mt-6'>
+            Bloggify is a modern, content-first blog template built with Next.js, TypeScript, and Tailwind CSS.
             <br />
-            Easily customizable and production-ready, this template helps you launch your AI product faster.
-            <br />
-            Includes authentication, responsive design, and essential UI components out of the box.
+            It provides a clean, SEO-friendly layout with responsive and accessible components, dark mode support,
+
           </p>
         </div>
-        <div className='mr-16'>
-          <Link href={"https://bloggify-template.vercel.app/"}
+
+      </div>
+
+      <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center px-6 mt-12">
+        {/* Left: Icons */}
+        <div className="flex flex-wrap items-center gap-1">
+          <Nextjs fontSize={30} />
+          <ReactIcon fontSize={30} />
+          <Motion fontSize={30} />
+          <TailwindIcon />
+          <ShadcnIcon fontSize={30} />
+        </div>
+
+        {/* Right: Buttons */}
+        <div className="flex flex-col sm:flex-row gap-3 mt-6 lg:mt-0">
+          <Link
+            href="https://bloggify-template.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block"
+            className='px-4 py-2 bg-black text-neutral-50 hover:bg-neutral-50 hover:text-black dark:hover:bg-neutral-950 dark:hover:text-white rounded-lg text-center'
           >
-            <button className='px-4 py-2 bg-neutral-800 text-white rounded-lg'>Live Preview</button>
+            Live Preview
           </Link>
-          <Button asChild variant="default" className="mt-4 ml-2">
+
+          <Button asChild variant="default">
             <Link
-              href="https://drive.google.com/uc?export=download&id=1STXt1yo9xm2P3pZWKI4vIDI7Y0hYwalC"
-              target="_blank"
-              rel="noreferrer"
+              href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
+              download
             >
               Download
             </Link>
           </Button>
+        </div>
+      </div>
+
+      {/* Image Gallery */}
+      <div className='mt-12 w-full px-6'>
+        <div className="flex flex-col gap-6">
+          <div className="flex flex-col lg:flex-row gap-4">
+            <ImageCard src="/products/Bloggify.png" alt="Screenshot 1" />
+            <ImageCard src="/products/Bloggify1.png" alt="Screenshot 2" />
+          </div>
+          <div className="flex flex-col lg:flex-row gap-4">
+            <ImageCard src="/products/Bloggify2.png" alt="Screenshot 3" />
+            <ImageCard src="/products/Bloggify3.png" alt="Screenshot 4" />
+          </div>
+          {/* <div className="flex flex-col lg:flex-row gap-4">
+            <ImageCard src="/products/linear4.png" alt="Screenshot 3" />
+            <ImageCard src="/products/linear5.png" alt="Screenshot 4" />
+          </div> */}
 
         </div>
       </div>
-      <div className="flex flex-wrap mt-6 items-center gap-2 sm:gap-2 lg:gap-2 opacity-60">
-        <Tags overlap={true}>
-          {techs.map((tech, index) => (
-            <TagItem
-              key={index}
-              item={tech}
-            />
-          ))}
-        </Tags>
-      </div>
-      <div className='mt-12'>
-        <div className="flex flex-row gap-4">
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/bloggify.png" alt="Bloggify Screenshot"
-              height={400}
-              width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
-          </div>
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/bloggify1.png" alt="Bloggify Screenshot"
-              height={400}
-              width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
-          </div>
-        </div>
-        <div className='flex flex-row gap-4'>
-
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/bloggify2.png" alt="Bloggify Screenshot"
-              height={400}
-              width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
-          </div>
-          <div className='flex flex-col border mt-3 mb-6 rounded-2xl'>
-            <Image src="/products/bloggify3.png" alt="Bloggify Screenshot"
-              height={400}
-              width={600}
-              className='w-full max-w-3xl rounded-lg shadow-lg' />
-          </div>
-        </div>
-
-      </div>
-      <FeaturesSection />
     </div>
-  )
-}
+  );
+};
 
-export default AIAgent
+const ImageCard = ({ src, alt }: { src: string, alt: string }) => (
+  <div className='flex-1 border rounded-lg overflow-hidden shadow-lg'>
+    <Image
+      src={src}
+      alt={alt}
+      height={400}
+      width={600}
+      className='w-full h-auto object-cover'
+    />
+  </div>
+);
+
+export default SimplePortfolio;
