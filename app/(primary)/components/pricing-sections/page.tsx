@@ -1,5 +1,5 @@
 import React from "react";
-import PricingPreview from "./_components/preview";
+import PricingPreview from "./preview";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

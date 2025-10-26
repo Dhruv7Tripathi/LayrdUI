@@ -102,11 +102,11 @@ import {
 } from "./_heroSection/show-code";
 
 import {
-  democode,
-  title,
+  democode as democode2,
+  title as title2,
   // description2,
-  routepoint,
-  commandMap,
+  routepoint as routepoint2,
+  commandMap as commandMap2,
 } from "./_simpleHeroSection/show-code";
 
 import ToggleButtonGroup from "@/components/content/togglebuttongroup";
@@ -181,7 +181,7 @@ export default function FooterPreview() {
       <ToggleButtonGroup
         sourceCode={sourceCode2}
         setSourceCode={setSourceCode2}
-        routepoint={routepoint}
+        routepoint={routepoint2}
       />
       {!sourceCode2 ? (
         <PreviewComponentContainer>
@@ -189,15 +189,15 @@ export default function FooterPreview() {
         </PreviewComponentContainer>
       ) : (
         <CodeBlock
-          fileName={`${title.replace(/\s+/g, "")}Example.tsx`}
-          code={democode}
+          fileName={`${title2.replace(/\s+/g, "")}Example.tsx`}
+          code={democode2}
         />
       )}
       <CommandBlock
-        npmCommand={commandMap.npm}
-        pnpmCommand={commandMap.pnpm}
-        yarnCommand={commandMap.yarn}
-        bunCommand={commandMap.bun}
+        npmCommand={commandMap2.npm}
+        pnpmCommand={commandMap2.pnpm}
+        yarnCommand={commandMap2.yarn}
+        bunCommand={commandMap2.bun}
       />
     </MainContentContainer>
   );
