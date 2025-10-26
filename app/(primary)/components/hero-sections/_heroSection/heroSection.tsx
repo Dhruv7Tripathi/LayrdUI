@@ -3,7 +3,7 @@ import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { ChevronRight } from "lucide-react"
-export default function HeroSection() {
+export function HeroSection() {
   const itemVariants = {
     hidden: { opacity: 0, y: 30 },
     visible: {

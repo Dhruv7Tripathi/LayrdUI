@@ -2,7 +2,7 @@ export const title2 = "Footer";
 export const routepoint2 = "footer";
 export const description2 = "Footer component with social media links and navigation.";
 
-export const cliscript = "add https://layrd.vercel.app/registry/footer2.json";
+export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/footer2.json";
 
 export const commandMap2 = {
   npm: `npx shadcn@latest ${cliscript}`,
