@@ -46,14 +46,21 @@ const features = [
 
 export default function FeaturesSection() {
   return (
-    <section className="bg-black text-white py-16">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <h2 className="text-3xl font-bold mb-12">Features</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-10">
+    <section className="dark:bg-black bg-white dark:text-white text-black py-16 px-4 sm:px-6 lg:px-8">
+      <div className=" mx-auto">
+        {/* <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-12 text-center">
+          Features
+        </h2> */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
           {features.map((feature, idx) => (
-            <div key={idx}>
-              <h3 className="text-lg font-semibold">{feature.title}</h3>
-              <p className="text-gray-400 mt-2">{feature.description}</p>
+            <div
+              key={idx}
+              className="p-6 border rounded-lg dark:border-neutral-700 border-neutral-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <h3 className="text-lg sm:text-xl font-semibold">{feature.title}</h3>
+              <p className="dark:text-neutral-300 text-neutral-700 mt-2 text-sm sm:text-base">
+                {feature.description}
+              </p>
             </div>
           ))}
         </div>

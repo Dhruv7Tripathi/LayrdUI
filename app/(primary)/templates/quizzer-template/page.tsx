@@ -7,6 +7,8 @@ import Motion from '@/components/icons/Motion';
 import Nextjs from '@/components/icons/Nextjs';
 import ShadcnIcon from '@/components/icons/Shadcn';
 import TailwindIcon from "@/components/icons/tailwind"
+import FeaturesSection from '@/components/features/ai-agent';
+import { CodeBlock } from '@/components/code/CodeBlock';
 const SimplePortfolio = () => {
   return (
     <div className='w-full py-8 bg-white dark:bg-black'>
@@ -70,6 +72,16 @@ const SimplePortfolio = () => {
           </div> */}
 
         </div>
+      </div>
+      <div className='mt-4 ml-6 mr-6'>
+
+        <CodeBlock
+          fileName={"Clone Repository"}
+          code={"git clone https://github.com/Dhruv7Tripathi/quizzer-template.git"}
+        />
+      </div>
+      <div>
+        <FeaturesSection />
       </div>
     </div>
   );

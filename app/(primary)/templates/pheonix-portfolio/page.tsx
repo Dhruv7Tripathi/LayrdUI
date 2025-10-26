@@ -7,6 +7,8 @@ import Motion from '@/components/icons/Motion';
 import Nextjs from '@/components/icons/Nextjs';
 import ShadcnIcon from '@/components/icons/Shadcn';
 import TailwindIcon from "@/components/icons/tailwind"
+import { CodeBlock } from '@/components/code/CodeBlock';
+import FeaturesSection from '@/components/features/dhruv-portfolio';
 const SimplePortfolio = () => {
   return (
     <div className='w-full py-8 bg-white dark:bg-black'>
@@ -64,6 +66,16 @@ const SimplePortfolio = () => {
             <ImageCard src="/products/pheonix3.png" alt="Screenshot 4" />
           </div>
         </div>
+      </div>
+      <div className='mt-4 ml-6 mr-6'>
+
+        <CodeBlock
+          fileName={"Clone Repository"}
+          code={"git clone https://github.com/Dhruv7Tripathi/pheonix-portfolio.git"}
+        />
+      </div>
+      <div>
+        <FeaturesSection />
       </div>
     </div>
   );

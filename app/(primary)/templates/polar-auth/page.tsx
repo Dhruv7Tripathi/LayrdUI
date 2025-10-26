@@ -12,7 +12,7 @@ import ShadcnIcon from "@/components/icons/Shadcn";
 import TailwindIcon from "@/components/icons/tailwind";
 import axios from "axios";
 import { useRouter } from "next/navigation";
-
+import PolarAuthFeatures from "@/components/features/polar-auth";
 const PolarAuth = () => {
   const { data: session, status } = useSession();
   const [hasPaid, setHasPaid] = useState(false);
@@ -125,6 +125,7 @@ const PolarAuth = () => {
           </div>
         </div>
       </div>
+      <PolarAuthFeatures />
     </div>
   );
 };

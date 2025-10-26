@@ -153,27 +153,6 @@ function PricingCard({ tier, paymentFrequency }: PricingCardProps) {
   )
 }
 
-// Optional: Container component for responsive grid layout
-function PricingGrid({
-  children,
-  className
-}: {
-  children: React.ReactNode
-  className?: string
-}) {
-  return (
-    <div className={cn(
-      "grid gap-4 sm:gap-6 lg:gap-8",
-      // Responsive grid columns
-      "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3",
-      // Center single cards on larger screens
-      "place-items-center sm:place-items-stretch",
-      className
-    )}>
-      {children}
-    </div>
-  )
-}
 interface PricingSectionProps {
   tiers: PricingTier[]
   frequencies: string[]

@@ -184,7 +184,7 @@ export default function IntroductionPage() {
               enabling consistent, high-quality interfaces.
             </p>
             <p>
-              <strong>Poor design</strong> can undermine your product's credibility. LayrdUI's curated blocks and
+              <strong>Poor design</strong> can undermine your product&apos;s credibility. LayrdUI&apos;s curated blocks and
               templates help you avoid common pitfalls and present a polished, reliable experience.
             </p>
             <p>
@@ -241,7 +241,7 @@ export default function IntroductionPage() {
             Ready to get started?
           </h2>
           <p className="text-base sm:text-lg md:text-lg lg:text-lg text-muted-foreground">
-            Explore LayrdUI's collection of components, templates, and boilerplates to accelerate your next project.
+            Explore LayrdUI&apos;s collection of components, templates, and boilerplates to accelerate your next project.
           </p>
           <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 pt-4">
             <Link href="/templates">
