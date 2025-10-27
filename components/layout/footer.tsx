@@ -44,7 +44,7 @@ export const Footer = () => {
               <div className="flex space-x-24">
                 <ul className="space-y-3 text-sm">
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
                       Home
                     </Link>
                   </li>

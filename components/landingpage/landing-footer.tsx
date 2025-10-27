@@ -54,7 +54,7 @@ export const Footer = () => {
               <div className="flex space-x-24">
                 <ul className="space-y-3 text-sm">
                   <li>
-                    <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
                       Home
                     </Link>
                   </li>
@@ -69,7 +69,7 @@ export const Footer = () => {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/docs/install-nextjs" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/intro" className="text-muted-foreground hover:text-foreground transition-colors">
                       Docs
                     </Link>
                   </li>
@@ -77,7 +77,7 @@ export const Footer = () => {
 
                 <ul className="space-y-3 text-sm">
                   <li>
-                    <Link href="/docs/intro" className="text-muted-foreground hover:text-foreground transition-colors">
+                    <Link href="/templates" className="text-muted-foreground hover:text-foreground transition-colors">
                       Getting Started
                     </Link>
                   </li>

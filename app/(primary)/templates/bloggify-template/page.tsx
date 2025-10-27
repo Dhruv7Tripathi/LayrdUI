@@ -48,12 +48,12 @@ const SimplePortfolio = () => {
 
           <Button asChild variant="default">
             <Link
-              href="https://drive.google.com/uc?export=download&id=16LBDOV9aLwNNEXHTy_ALzAQ6LI2cRvDt"
-              download
+              href="https://drive.google.com/uc?export=download&id=1oLbwVtL7Kk_AvA7FFY_EjSTme7KdvE_l"
             >
               Download
             </Link>
           </Button>
+
         </div>
       </div>
 
