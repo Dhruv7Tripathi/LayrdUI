@@ -2,7 +2,7 @@ export const title = "CTA Section";
 export const routepoint = "ctaSection";
 export const description = "Call-to-action section with a compelling message and a button.";
 
-export const cliscript = "add https://layrd.vercel.app/registry/cta.json";
+export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/cta.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,
