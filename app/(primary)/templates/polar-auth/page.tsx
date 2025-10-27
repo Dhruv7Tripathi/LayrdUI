@@ -27,7 +27,12 @@ const PolarAuth = () => {
         const { data } = await axios.get(
           `${process.env.NEXT_PUBLIC_API_URL}/verify-payment`
         );
-        setHasPaid(data?.hasPaid || false);
+        setHasPaid(data?.isPremium || false);
+        // if (data?.hasPaid || data?.userType === "premium") {
+        //   setHasPaid(true);
+        // } else {
+        //   setHasPaid(false);
+        // }
       } catch (err) {
         console.error("Payment check failed:", err);
       }
