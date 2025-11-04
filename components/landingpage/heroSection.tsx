@@ -34,7 +34,13 @@ export const HeroSection = () => {
 
                 <section className="px-4 sm:px-6 min-h-screen py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto  mt-14 text-center">
-                        <div className="flex justify-center items-center">
+                        <motion.div
+
+                            initial={{ opacity: 0, y: 24 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, margin: "-100px" }}
+                            transition={{ duration: 0.6, ease: "easeOut" }}
+                            className="flex justify-center items-center">
 
                             {/* <a href="https://peerlist.io/dhruvtripathi/project/layrdui" target="_blank" rel="noreferrer">
                                 <img
@@ -49,6 +55,7 @@ export const HeroSection = () => {
                                 rel="noreferrer"
                             >
                                 <Image
+
                                     width={250}
                                     height={250}
                                     src={"/launch.png"}
@@ -56,7 +63,7 @@ export const HeroSection = () => {
                                     className="dark:invert"
                                 />
                             </Link>
-                        </div>
+                        </motion.div>
                         <motion.h1
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -150,10 +157,6 @@ export const HeroSection = () => {
                     </div>
 
                     <motion.section
-                        initial={{ opacity: 0, y: 50 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
                         className="relative border-b border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto  px-6">
@@ -198,10 +201,6 @@ export const HeroSection = () => {
                                 ].map((item, i) => (
                                     <motion.div
                                         key={i}
-                                        initial={{ opacity: 0, y: 24 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true, margin: "-100px" }}
-                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
                                         className="group relative"
                                     >
                                         <div className="overflow-hidden rounded-lg">
@@ -222,10 +221,6 @@ export const HeroSection = () => {
                         </div>
                     </motion.section>
                     <motion.section
-                        initial={{ opacity: 0, y: 50 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
                         className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-200 dark:border-neutral-800 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
@@ -270,10 +265,6 @@ export const HeroSection = () => {
                                 ].map((item, i) => (
                                     <motion.div
                                         key={i}
-                                        initial={{ opacity: 0, y: 24 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true, margin: "-100px" }}
-                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
                                         className="group relative rounded-lg"
                                     >
                                         <div className="overflow-hidden rounded-xl">
@@ -292,10 +283,6 @@ export const HeroSection = () => {
                         </div>
                     </motion.section>
                     <motion.section
-                        initial={{ opacity: 0, y: 50 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
                         className="relative border-b border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto  max-w-8xl px-6">
@@ -340,10 +327,6 @@ export const HeroSection = () => {
                                 ].map((item, i) => (
                                     <motion.div
                                         key={i}
-                                        initial={{ opacity: 0, y: 24 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true, margin: "-100px" }}
-                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
                                         className="group relative rounded-xl"
                                     >
                                         <div className="overflow-hidden rounded-lg">
@@ -362,10 +345,6 @@ export const HeroSection = () => {
                         </div>
                     </motion.section>
                     <motion.section
-                        initial={{ opacity: 0, y: 50 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
                         className="relative text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
@@ -409,10 +388,6 @@ export const HeroSection = () => {
                                 ].map((item, i) => (
                                     <motion.div
                                         key={i}
-                                        initial={{ opacity: 0, y: 24 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true, margin: "-100px" }}
-                                        transition={{ delay: 0.15 * i, duration: 0.6, ease: "easeOut" }}
                                         className="group relative rounded-xl"
                                     >
                                         <div className="overflow-hidden">
