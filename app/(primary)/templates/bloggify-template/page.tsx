@@ -61,12 +61,12 @@ const SimplePortfolio = () => {
       <div className='mt-12 w-full px-6'>
         <div className="flex flex-col gap-6">
           <div className="flex flex-col lg:flex-row gap-4">
-            <ImageCard src="/products/Bloggify.png" alt="Screenshot 1" />
-            <ImageCard src="/products/Bloggify1.png" alt="Screenshot 2" />
+            <ImageCard src="/products/bloggify.png" alt="Screenshot 1" />
+            <ImageCard src="/products/bloggify1.png" alt="Screenshot 2" />
           </div>
           <div className="flex flex-col lg:flex-row gap-4">
-            <ImageCard src="/products/Bloggify2.png" alt="Screenshot 3" />
-            <ImageCard src="/products/Bloggify3.png" alt="Screenshot 4" />
+            <ImageCard src="/products/bloggify2.png" alt="Screenshot 3" />
+            <ImageCard src="/products/bloggify3.png" alt="Screenshot 4" />
           </div>
           {/* <div className="flex flex-col lg:flex-row gap-4">
             <ImageCard src="/products/linear4.png" alt="Screenshot 3" />
