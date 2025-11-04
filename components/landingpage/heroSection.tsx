@@ -60,7 +60,7 @@ export const HeroSection = () => {
                                     height={250}
                                     src={"/launch.png"}
                                     alt="LayrdUI"
-                                    className="dark:invert"
+                                    className="dark:invert dark:bg-neutral-950/[1.98] rounded-md"
                                 />
                             </Link>
                         </motion.div>
