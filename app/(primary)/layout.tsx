@@ -16,10 +16,10 @@ export default function RootLayout({
     <section className="dark:bg-black bg-white">
 
       <Navbar />
-      <main className="flex-1 overflow-y-auto ml-12 px-2 pb-8 pt-4 lg:pr-6 xl:pr-10">
+      <main className="flex-1 overflow-y-auto ml-3 md:ml-8 lg:ml-12 px-2 pb-8 pt-4 lg:pr-6 xl:pr-10">
         {children}
       </main>
-      <div className="min-h-screen justify-center items-center flex  px-20">
+      <div className="min-h-screen justify-center items-center flex px-10 sm:px-10 lg:px-20">
         <Cta />
       </div>
 

@@ -145,7 +145,7 @@ export default function Navbar() {
                       href="https://twitter.com/dhruvtripathi77">
                       <SiX size={18} />
                     </Link>
-                    {/* <ThemeToggleButton /> */}
+                    <Themetoggle />
 
                   </div>
                 </div>
