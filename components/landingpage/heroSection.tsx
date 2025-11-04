@@ -154,7 +154,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative border-b border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
+                        className="relative border-b border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto  px-6">
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -226,7 +226,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-800 py-20"
+                        className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-200 dark:border-neutral-800 py-20"
                     >
                         <div className="mx-auto max-w-8xl px-6">
                             <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -296,7 +296,7 @@ export const HeroSection = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative border-b border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
+                        className="relative border-b border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
                     >
                         <div className="mx-auto  max-w-8xl px-6">
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
@@ -459,9 +459,9 @@ export const HeroSection = () => {
                         <div className="relative z-10 mb-16 flex flex-col items-center justify-center text-center px-4">
                             <div className="max-w-3xl">
                                 <h1 className="text-6xl font-bold mb-4">
-                                    <span className="text-neutral-50 font-semibold">Component Packs</span>
+                                    <span className="text-neutral-900 dark:text-neutral-50 font-semibold">Component Packs</span>
                                 </h1>
-                                <p className="text-neutral-300 max-w-xl text-sm mx-auto">
+                                <p className="text-neutral-800 dark:text-neutral-300 max-w-xl text-sm mx-auto">
                                     LayrdUI component packs are curated and designed to speed up development. Each pack includes  themeable components built with Next.js, TypeScript, and Tailwind CSS.
                                 </p>
                             </div>
