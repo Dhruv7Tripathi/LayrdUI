@@ -37,7 +37,7 @@ export default function Navbar() {
           : "border-transparent bg-transparent shadow-none backdrop-blur-none",
       )}
     >
-      <div className="mx-auto max-w-8xl  ml-8 ">
+      <div className="mx-auto max-w-8xl ml-2 lg:ml-8 ">
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center">
             <Link

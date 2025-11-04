@@ -34,6 +34,29 @@ export const HeroSection = () => {
 
                 <section className="px-4 sm:px-6 min-h-screen py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto  mt-14 text-center">
+                        <div className="flex justify-center items-center">
+
+                            {/* <a href="https://peerlist.io/dhruvtripathi/project/layrdui" target="_blank" rel="noreferrer">
+                                <img
+                                    src="https://peerlist.io/api/v1/projects/embed/PRJHJKNN7JJJD7OR61R7K68KEN9JDD?showUpvote=true&theme=light"
+                                    alt="LayrdUI"
+                                    style={{ width: "auto", height: "72px" }}
+                                />
+                            </a> */}
+                            <Link
+                                href="https://peerlist.io/dhruvtripathi/project/layrdui"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                <Image
+                                    width={250}
+                                    height={250}
+                                    src={"/launch.png"}
+                                    alt="LayrdUI"
+                                    className="dark:invert"
+                                />
+                            </Link>
+                        </div>
                         <motion.h1
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -106,7 +129,7 @@ export const HeroSection = () => {
                         </motion.div>
                     </div>
                 </section>
-                <section className=" ml-8 mr-8">
+                <section className="ml-4 lg:ml-8 mr-4 lg:mr-8">
                     <div className="flex flex-col items-center justify-center gap-4 text-center">
                         {/* <span className="text-sm font-semibold text-neutral-500">Build</span> */}
                         <TextShimmer
@@ -133,7 +156,7 @@ export const HeroSection = () => {
                         transition={{ duration: 0.8, ease: "easeOut" }}
                         className="relative border-b border-neutral-800 text-neutral-900 dark:text-neutral-50 py-20"
                     >
-                        <div className="mx-auto  max-w-8xl px-6">
+                        <div className="mx-auto  px-6">
                             <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
                                 <div className="max-w-3xl space-y-3">

@@ -11,7 +11,7 @@ export default function Templates() {
       <motion.section
         className="relative  border-t border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
       >
-        <div className="mx-auto  max-w-8xl px-6">
+        <div className="lg:mx-auto  px-0 md:px-4 lg:px-6">
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
             <div className="max-w-3xl space-y-2">

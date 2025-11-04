@@ -4,7 +4,7 @@ import Templates from "@/components/landingpage/templates";
 
 export default function TemplatesPage() {
   return (
-    <div className="relative min-h-screen py-16">
+    <div className="relative min-h-screen py-16 overflow-x-hidden">
       <div
         className="
     absolute inset-0
@@ -47,7 +47,7 @@ export default function TemplatesPage() {
           Perfect for developers who want to accelerate their workflow without sacrificing quality.
         </p>
       </div>
-      <div className="relative z-10">
+      <div className="relative sm:px-0 px-2 z-10">
         <Templates />
       </div>
     </div>

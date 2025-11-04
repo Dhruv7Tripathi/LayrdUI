@@ -1,19 +1,14 @@
 "use client"
 
 import Link from "next/link"
-import {
-  IconBrandTwitter,
-  IconBrandGithub,
-  IconBrandLinkedin,
-} from "@tabler/icons-react"
 import { StackedLayersLogo } from "@/components/icons/logo"
 export const Footer = () => {
   return (
     <footer className="bg-white dark:bg-black">
-      <div className="">
-        <div className="max-w-8xl ml-8   py-12 lg:py-16">
+      <div className="border-t ">
+        <div className="mx-auto max-w-8xl ml-12 border-t px-4 py-12 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
-            <div className="lg:col-span-1 ml-8">
+            <div className="lg:col-span-1">
               <Link
                 href="/"
                 aria-label="home"
@@ -21,33 +16,28 @@ export const Footer = () => {
                 <StackedLayersLogo />
                 <span className='text-2xl font-bold'>LayrdUI</span>
               </Link>
-              <p className="text-muted-foreground mt-4 mb-6 text-sm leading-relaxed">
-                Beautiful, responsive UI components and templates built with React, TypeScript, and Tailwind CSS. Ship
-                faster with our production-ready blocks.
-              </p>
-              <div className="flex space-x-4">
+              <div className="mr-2 mt-4 max-w-fit">
                 <Link
-                  href="https://twitter.com/dhruvtripathi77"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="Twitter"
+                  href="https://x.com/"
+                  target="_blank"
                 >
-                  <IconBrandTwitter size={20} />
-                </Link>
-                <Link
-                  href="/https:github.com/dhruv7tripathi"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="GitHub"
-                >
-                  <IconBrandGithub size={20} />
-                </Link>
-                <Link
-                  href="https://www.linkedin.com/in/dhruv-tripathi-9848792aa/"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                  aria-label="LinkedIn"
-                >
-                  <IconBrandLinkedin size={20} />
+                  <div className="flex flex-row items-center gap-2 rounded-md bg-neutral-200 px-3 py-2 text-zinc-900 dark:bg-neutral-800 dark:text-zinc-200">
+                    Share Your Thoughts On
+                    <svg
+                      height="14"
+                      viewBox="0 0 1200 1227"
+                      fill="currentColor"
+                      width="14"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z" />
+                    </svg>
+                  </div>
                 </Link>
               </div>
+              <p className="mt-5 text-sm text-zinc-500 dark:text-zinc-400">
+                © {new Date().getFullYear()} LayrdUI. All rights reserved.
+              </p>
             </div>
 
             <div className="flex justify-end mr-28 mx-auto lg:col-span-2">
@@ -117,3 +107,4 @@ export const Footer = () => {
     </footer>
   )
 }
+
