@@ -166,7 +166,8 @@ export default function TermsPage() {
           <section>
             <h2 className="text-2xl font-bold text-foreground mb-4">12. Contact Information</h2>
             <p className="text-foreground/90 leading-relaxed">
-              If you have any questions about these Terms & Conditions, please contact us at support@layrdui.com
+              If you have any questions about these Terms & Conditions, please contact us at support {" "}
+              <a href="https://x.com/dhruvtripathi77" target="_blank" rel="noopener noreferrer">https://x.com/dhruvtripathi77</a>
             </p>
           </section>
         </div>

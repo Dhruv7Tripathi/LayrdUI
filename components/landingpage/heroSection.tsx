@@ -18,7 +18,7 @@ import Image from "next/image"
 import Cta from "./cta"
 export const HeroSection = () => {
     return (
-        <div className="bg-white/[0.96] dark:bg-neutral-900/[1.96] ">
+        <div className="bg-white/[0.96] dark:bg-black ">
             <Navbar />
             {/* <Spotlight /> */}
             <div
