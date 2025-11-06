@@ -2,7 +2,7 @@ export const title = "FAQs";
 export const routepoint = "FAQSection";
 export const description = "FAQ section with a list of questions and answers.";
 
-export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/faq.json";
+export const cliscript = "add https://www.layrdui.in/registry/faq.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,

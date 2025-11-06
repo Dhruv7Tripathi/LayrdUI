@@ -2,7 +2,7 @@ export const title = "Hero Section with Animated Elements";
 export const routepoint = "hero-section-animated-elements";
 export const description = "Hero section with animated elements and a call to action.";
 
-export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/hero-section-animated-elements.json";
+export const cliscript = "add https://www.layrdui.in/registry/hero-section-animated-elements.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,

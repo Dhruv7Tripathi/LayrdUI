@@ -2,7 +2,7 @@ export const title = "Bento Grids";
 export const routepoint = "Bento Grids ";
 export const description = "A bento grid is a compact, modular UI layout that arranges content blocks (cards) in a flexible grid resembling a bento box.";
 
-export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/bentogrid.json";
+export const cliscript = "add https://www.layrdui.in/registry/bentogrid.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,

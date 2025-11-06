@@ -2,7 +2,7 @@ export const title = "Footer";
 export const routepoint = "footer";
 export const description = "Footer component with social media links and navigation.";
 
-export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/footer.json";
+export const cliscript = "add https://www.layrdui.in/registry/footer.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,

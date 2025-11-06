@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://layrdui.dhruvtripathi.in"),
+  metadataBase: new URL("https://www.layrdui.in"),
   title: {
     default: "LayrdUI - Beautiful UI Templates & Components",
     template: "%s | LayrdUI",
@@ -39,11 +39,11 @@ export const metadata: Metadata = {
     title: "LayrdUI - Beautiful UI Templates & Components",
     description:
       "Build stunning web interfaces faster with LayrdUI — responsive templates and reusable UI blocks for modern web apps.",
-    url: "https://layrdui.dhruvtripathi.in",
+    url: "https://www.layrdui.in",
     siteName: "LayrdUI",
     images: [
       {
-        url: "https://layrdui.dhruvtripathi.in/og-image.png",
+        url: "https://www.layrdui.in/og-image.png",
         width: 1200,
         height: 630,
         alt: "LayrdUI - Beautiful UI Templates & Components",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     title: "LayrdUI - Beautiful UI Templates & Components",
     description:
       "Beautiful, responsive UI templates built with React, TypeScript, and Tailwind CSS.",
-    images: ["https://layrdui.dhruvtripathi.in/og-image.png"],
+    images: ["https://www.layrdui.in/og-image.png"],
     creator: "@dhruvtripathi",
   },
   icons: {
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://layrdui.dhruvtripathi.in",
+    canonical: "https://www.layrdui.in",
   },
 };
 

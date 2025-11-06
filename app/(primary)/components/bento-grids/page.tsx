@@ -39,11 +39,11 @@ export const metadata: Metadata = {
       "Pricing Section Component for React — Smooth UI/UX with Framer Motion | LayrdUI",
     description:
       "Build stunning Pricing Sections with LayrdUI's React component. Smooth UX, accessible design, and easy integration with Tailwind CSS & Framer Motion. Perfect for modern web apps and SaaS products.",
-    url: "https://layrdui.dhruvtripathi.in/components/pricing-sections",
+    url: "https://www.layrdui.in/components/pricing-sections",
     siteName: "LayrdUI",
     images: [
       {
-        url: "https://layrdui.dhruvtripathi.in/LayrdUI-ogimage-v2.png",
+        url: "https://www.layrdui.in/LayrdUI-ogimage-v2.png",
         width: 1200,
         height: 630,
         alt: "LayrdUI Open Graph Image",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
       "Bento Grid Component for React — Smooth UI/UX with Framer Motion | LayrdUI",
     description:
       "LayrdUI's Bento Grid component enables smooth, accessible, and customizable grids in React apps. Powered by TailwindCSS & Framer Motion.",
-    images: ["https://layrdui.dhruvtripathi.in/LayrdUI-ogimage-v2.png"],
+    images: ["https://www.layrdui.in/LayrdUI-ogimage-v2.png"],
     site: "@dhruv7tripathi",
     creator: "@dhruv7tripathi",
   },

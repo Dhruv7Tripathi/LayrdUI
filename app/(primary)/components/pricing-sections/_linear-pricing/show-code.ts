@@ -2,7 +2,7 @@ export const title = "Pricing Section";
 export const routepoint = "pricingSection";
 export const description = "Pricing section with different plans and features.";
 
-export const cliscript = "add https://layrdui.dhruvtripathi.in/registry/linearpricingSection.json";
+export const cliscript = "add https://www.layrdui.in/registry/linearpricingSection.json";
 
 export const commandMap = {
   npm: `npx shadcn@latest ${cliscript}`,
