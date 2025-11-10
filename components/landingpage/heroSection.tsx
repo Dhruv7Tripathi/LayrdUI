@@ -34,36 +34,7 @@ export const HeroSection = () => {
 
                 <section className="px-4 sm:px-6 min-h-screen py-16 sm:py-20 lg:py-32">
                     <div className="mx-auto  mt-14 text-center">
-                        <motion.div
 
-                            initial={{ opacity: 0, y: 24 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-100px" }}
-                            transition={{ duration: 0.6, ease: "easeOut" }}
-                            className="flex justify-center items-center">
-
-                            {/* <a href="https://peerlist.io/dhruvtripathi/project/layrdui" target="_blank" rel="noreferrer">
-                                <img
-                                    src="https://peerlist.io/api/v1/projects/embed/PRJHJKNN7JJJD7OR61R7K68KEN9JDD?showUpvote=true&theme=light"
-                                    alt="LayrdUI"
-                                    style={{ width: "auto", height: "72px" }}
-                                />
-                            </a> */}
-                            <Link
-                                href="https://peerlist.io/dhruvtripathi/project/layrdui"
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                <Image
-
-                                    width={250}
-                                    height={250}
-                                    src={"/launch.png"}
-                                    alt="LayrdUI"
-                                    className="dark:invert dark:bg-neutral-950/[1.98] rounded-md"
-                                />
-                            </Link>
-                        </motion.div>
                         <motion.h1
                             initial={{ opacity: 0, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
