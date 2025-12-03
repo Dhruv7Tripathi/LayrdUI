@@ -460,7 +460,7 @@ export default function Templates() {
           </div>
         </div>
       </motion.section>
-      {/* <motion.section
+      <motion.section
         className="relative text-neutral-900 border-b dark:text-neutral-50 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
@@ -520,7 +520,7 @@ export default function Templates() {
             ))}
           </div>
         </div>
-      </motion.section> */}
+      </motion.section>
       {/* <motion.section
         className="relative text-neutral-900 border-b dark:text-neutral-50 py-14 mb-12"
       >
