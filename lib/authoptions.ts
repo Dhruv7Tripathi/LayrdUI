@@ -2,7 +2,7 @@ import db from "@/lib/db";
 import { NextAuthOptions, type DefaultSession } from "next-auth";
 import GoogleProvider from "next-auth/providers/google";
 
-export const authOptions = {
+export const authOptions: NextAuthOptions = {
   providers: [
     GoogleProvider({
       clientId: process.env.GOOGLE_CLIENT_ID ?? "",
@@ -74,7 +74,7 @@ export const authOptions = {
       };
     },
   },
-} satisfies NextAuthOptions;
+};
 
 declare module "next-auth" {
   interface Session {
