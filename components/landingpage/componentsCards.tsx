@@ -19,23 +19,24 @@ export function ComponentPackCard({
 }: ComponentPackCardProps) {
   return (
     <Link href={href} className="block group">
-      <Card className="dark:bg-neutral-950 bg-neutral-50 ring-1 ring-white/10 overflow-hidden rounded-xl duration-300">
-        <div className="relative h-48 w-full">
+      <Card className="dark:bg-neutral-950 bg-neutral-50 border border-neutral-200 dark:border-neutral-900 overflow-hidden rounded-lg duration-300">
+        <div className="relative h-48 w-full group">
           <Image
             src={previewImage || "/placeholder.svg"}
             alt={`${title} preview`}
-            height={192} // 48 * 4 (to maintain aspect ratio and quality)
+            height={192}
             width={484}
-            className="object-cover aspect-[2/1] border-b border-black object-top  group-hover:scale-100 transition-transform duration-300"
+            className="object-cover aspect-[2/1] p-2 rounded-xl grayscale group-hover:grayscale-0 border-b border-black object-top transition-all duration-300"
           />
         </div>
-        <div className="p-6 mt-4 mb-6">
-          <div className="flex items-center justify-between mb-3">
+
+        <div className="p-6">
+          <div className="flex items-center justify-between mb-2">
             <h3 className="text-xl font-semibold text-black dark:text-white transition-colors">
               {title}
             </h3>
           </div>
-          <p className="text-neutral-400 text-sm leading-relaxed">{description}</p>
+          <p className="dark:text-neutral-300 text-neutral-700 text-sm leading-relaxed">{description}</p>
         </div>
       </Card>
     </Link>
