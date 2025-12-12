@@ -16,9 +16,9 @@ const SimplePortfolio = () => {
         <div className='flex flex-col mt-4'>
           <h1 className='text-4xl font-bold'>Linear Template</h1>
           <p className='text-neutral-400 max-w-xl mt-6'>
-            Linear – A modern, sleek, and responsive landing page template built with Next.js and Tailwind CSS. Perfect for startups and SaaS products.          </p>
-        </div>
 
+            Linear is a modern, responsive landing page template built with Next.js and TypeScript, styled using Tailwind CSS. It focuses on performance, accessibility, and easy customization so you can quickly ship a polished SaaS or product landing page.                 </p>
+        </div>
       </div>
 
       <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center px-6 mt-12">
@@ -42,7 +42,8 @@ const SimplePortfolio = () => {
             Live Preview
           </Link>
 
-          <Button asChild variant="default">
+          <Button asChild variant="default"
+            className='px-4'>
             <Link
               href="https://drive.google.com/uc?export=download&id=1phM2yxIygabcGp0jV_52UJnQGi37Sx7B"
               download
