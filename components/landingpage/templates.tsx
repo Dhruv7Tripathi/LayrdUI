@@ -276,7 +276,7 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
-              <h1 className="text-xl font-semibold sm:text-4xl">Syntax Template</h1>
+              <h1 className="text-xl font-semibold sm:text-4xl">Syntax</h1>
               <div className="flex items-center  mt-2">
                 <Link
                   href={"https://github.com/Dhruv7Tripathi/LayrdUISyntax"}
@@ -338,7 +338,7 @@ export default function Templates() {
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
-              <h1 className="text-xl font-semibold sm:text-4xl">Quizzer Template</h1>
+              <h1 className="text-xl font-semibold sm:text-4xl">Quizzer</h1>
               <div className="flex items-center  mt-2">
                 <Link
                   href={"https://github.com/Dhruv7Tripathi/quizzer-template"}
@@ -402,7 +402,7 @@ export default function Templates() {
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
-              <h1 className="text-xl font-semibold sm:text-4xl">Pheonix Portfolio</h1>
+              <h1 className="text-xl font-semibold sm:text-4xl">Pheonix</h1>
               <div className="flex items-center  mt-2">
                 <Link
                   href={"https://github.com/Dhruv7Tripathi/pheonix-portfolio"}
@@ -466,7 +466,7 @@ export default function Templates() {
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
             <div className="max-w-3xl space-y-4">
-              <h1 className="text-xl font-semibold sm:text-4xl">Dhruvv Portfolio</h1>
+              <h1 className="text-xl font-semibold sm:text-4xl">Dhruv</h1>
               <div className="flex items-center  mt-2">
                 <Link
                   href={"https://github.com/Dhruv7Tripathi/DhruvTripathi"}
