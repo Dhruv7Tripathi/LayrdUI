@@ -18,7 +18,7 @@ export const Footer = () => {
               </Link>
               <div className="mr-2 mt-4 max-w-fit">
                 <Link
-                  href="https://x.com/"
+                  href="https://x.com/dhruvtripathi77"
                   target="_blank"
                 >
                   <div className="flex flex-row items-center gap-2 rounded-md bg-neutral-200 px-3 py-2 text-zinc-900 dark:bg-neutral-800 dark:text-zinc-200">
