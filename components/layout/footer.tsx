@@ -12,7 +12,7 @@ export const Footer = () => {
               <Link
                 href="/"
                 aria-label="home"
-                className=" flex items-center space-x-4">
+                className=" flex items-center space-x-2">
                 <StackedLayersLogo />
                 <span className='text-2xl font-bold'>LayrdUI</span>
               </Link>
