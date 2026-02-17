@@ -89,6 +89,72 @@ export default function Templates() {
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
             <div className="max-w-3xl space-y-4">
+              <h1 className="text-xl font-semibold sm:text-4xl">Cortex</h1>
+
+              <div className='dark:text-white text-black'>
+                <h1 className='text-sm'>Get Access with -
+                  <span className='font-bold'>
+                    $49
+                  </span>
+                </h1>
+              </div>
+              <B2
+                borderRadius="0.5rem"
+                className="bg-white px-2 py-1 rounded-sm dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
+              >
+                Premium
+              </B2>
+              <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
+                Cortex is a premium, feature-rich template designed specifically for tech startups. Built with Next.js and Tailwind CSS, A modern design system to accelerate your product launch.
+              </p>
+              <Button
+                asChild
+                className="pointer-events-auto mt-2 hover:bg-background border-1 border-neutral-200 dark:border-neutral-700 rounded-sm bg-background px-5 py-2 text-sm font-medium text-neutral-900 dark:text-neutral-50 shadow-lg "
+              >
+                <Link href="/templates/linear-template">View Template</Link>
+              </Button>
+            </div>
+            {[
+              {
+                alt: "Deployment dashboard screenshot",
+                src: "/products/cortex.png",
+              },
+              {
+                alt: "Integrations and analytics screenshot",
+                src: "/products/cortex1.png",
+              },
+              {
+                alt: "Pricing page screenshot",
+                src: "/products/cortex3.png",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+
+                className="group relative rounded-sm"
+              >
+                <div className="overflow-hidden rounded-sm">
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    width={1000}
+                    height={500}
+                    className=" aspect-[16/10] border border-neutral-100 dark:border-neutral-900 rounded-sm transition-transform duration-300 ease-out "
+                    priority={i === 0}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </motion.section>
+      <motion.section
+        className="relative  border-t border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-neutral-50 py-14 mb-12"
+      >
+        <div className="mx-auto  max-w-8xl px-6">
+          <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
+
+            <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Linear</h1>
               <div className="flex items-center  mt-2">
                 <Link
