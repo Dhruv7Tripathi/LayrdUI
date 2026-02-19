@@ -85,7 +85,7 @@ const PolarAuth = () => {
         {/* Right: Buttons */}
         <div className="flex flex-col sm:flex-row gap-3 mt-6 lg:mt-0">
           <Link
-            href="https://polar-auth.vercel.app"
+            href="https://cortex-sepia-chi.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 bg-black text-neutral-50 hover:bg-neutral-50 hover:text-black dark:hover:bg-neutral-950 dark:hover:text-white rounded-lg text-center"
