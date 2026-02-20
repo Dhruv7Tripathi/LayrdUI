@@ -22,21 +22,6 @@ export default function TemplatesPage() {
   "
         aria-hidden="true"
       />
-      {/* <div
-        style={{
-          WebkitMaskImage:
-            "radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 110%)",
-          maskImage:
-            "radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 110%)",
-        }}
-        className="absolute -z-10 inset-0 opacity-80 h-[600px] w-full 
-    bg-[linear-gradient(to_right,#f0f0f0_1px,transparent_1px),linear-gradient(to_bottom,#f0f0f0_1px,transparent_1px)] 
-    dark:bg-[linear-gradient(to_right,#333_1px,transparent_1px),linear-gradient(to_bottom,#333_1px,transparent_1px)]
-    bg-[size:6rem_5rem]"
-      /> */}
-
-
-
       <div className="mb-32 pb-8 mt-14 flex flex-col items-center justify-center gap-6 text-center relative z-10">
         <h1 className="text-4xl sm:text-6xl md:text-6xl lg:text-7xl mx-auto max-w-6xl text-balance bg-gradient-to-br from-neutral-800 via-neutral-800 to-neutral-900/30 dark:from-neutral-100 dark:via-neutral-100 dark:to-neutral-100/30 bg-clip-text py-2 font-medium leading-[1.1] tracking-tighter text-transparent px-2">
           LayrdUI Templates

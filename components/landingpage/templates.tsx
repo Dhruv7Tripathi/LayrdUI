@@ -89,21 +89,25 @@ export default function Templates() {
           <div className=" grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
 
             <div className="max-w-3xl space-y-4">
-              <h1 className="text-xl font-semibold sm:text-4xl">Cortex</h1>
 
-              {/* <div className='dark:text-white text-black'>
+              <div className="flex items-center space-x-4">
+                <h1 className="text-xl font-semibold sm:text-4xl">Cortex</h1>
+                {/* <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1> */}
+                <B2
+                  borderRadius="0.5rem"
+                  className="bg-white px-2 py-1 rounded-sm dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
+                >
+                  Premium
+                </B2>
+              </div>
+              <div className='dark:text-white  text-black'>
                 <h1 className='text-sm'>Get Access with -
-                  <span className='font-bold'>
-                    $49
+                  <span className='font-bold '>
+
+                    $29
                   </span>
                 </h1>
               </div>
-              <B2
-                borderRadius="0.5rem"
-                className="bg-white px-2 py-1 rounded-sm dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
-              >
-                Premium
-              </B2> */}
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Cortex is a premium, feature-rich template designed specifically for tech startups. Built with Next.js and Tailwind CSS, A modern design system to accelerate your product launch.
               </p>
