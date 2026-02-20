@@ -94,17 +94,11 @@ const PolarAuth = () => {
           </Link>
 
           {hasPaid ? (
-            <Button
-              onClick={() =>
-                window.open(
-                  "https://drive.google.com/uc?export=download&id=1dXKGCge3pphkl1LHGG8jxnJDF6Coi_lK",
-                  "_blank"
-                )
-              }
-              className="border"
-            >
-              Download
-            </Button>
+            <a href="/templates/cortex.zip" download>
+              <Button className="border">
+                Download
+              </Button>
+            </a>
           ) : (
             <Button onClick={handleBuy} className="border">
               Buy Now $29
