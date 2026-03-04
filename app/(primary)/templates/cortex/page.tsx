@@ -101,7 +101,7 @@ const PolarAuth = () => {
             </a>
           ) : (
             <Button onClick={handleBuy} className="border">
-              Buy Now $29
+              Get ALL Access
             </Button>
           )}
         </div>

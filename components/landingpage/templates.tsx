@@ -24,14 +24,14 @@ export default function Templates() {
                   Premium
                 </B2>
               </div>
-              <div className='dark:text-white  text-black'>
+              {/* <div className='dark:text-white  text-black'>
                 <h1 className='text-sm'>Get Access with -
                   <span className='font-bold '>
 
                     $29
                   </span>
                 </h1>
-              </div>
+              </div> */}
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 PolarAuth is a modern boilerplate packed with seamless authentication and integrated Polar payment gateway, so you can focus on your product, not boilerplate setup.              </p>
               <div className="flex space-x-2 ">
@@ -100,14 +100,14 @@ export default function Templates() {
                   Premium
                 </B2>
               </div>
-              <div className='dark:text-white  text-black'>
+              {/* <div className='dark:text-white  text-black'>
                 <h1 className='text-sm'>Get Access with -
                   <span className='font-bold '>
 
                     $29
                   </span>
                 </h1>
-              </div>
+              </div> */}
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Cortex is a premium, feature-rich template designed specifically for tech startups. Built with Next.js and Tailwind CSS, A modern design system to accelerate your product launch.
               </p>

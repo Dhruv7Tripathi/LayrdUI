@@ -63,7 +63,7 @@ export default function Navbar() {
                   {session?.user ? (
                     <UserAccountNav user={session.user} />
                   ) : (
-                    <SignInButton text="Login" />
+                    <SignInButton text="Get All Access" />
                   )}
                 </div>
               </div>
@@ -122,7 +122,7 @@ export default function Navbar() {
                     {session?.user ? (
                       <UserAccountNav user={session.user} />
                     ) : (
-                      <SignInButton text="Login" />
+                      <SignInButton text="Get All Access" />
                     )}
                     <Themetoggle />
 
