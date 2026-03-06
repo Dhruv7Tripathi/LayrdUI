@@ -39,7 +39,7 @@ const SimplePortfolio = () => {
             href="https://quizzer-template.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
-            className='px-4 py-2 bg-black text-neutral-50 hover:bg-neutral-50 hover:text-black dark:hover:bg-neutral-950 dark:hover:text-white rounded-lg text-center'
+            className='px-4 py-2 bg-neutral-100 dark:bg-neutral-900 text-neutral-50 hover:bg-neutral-100 hover:text-black dark:hover:bg-neutral-900 dark:hover:text-white rounded-lg text-center'
           >
             Live Preview
           </Link>
