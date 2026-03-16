@@ -64,7 +64,8 @@ const SimplePortfolio = () => {
 
           <Button asChild variant="default">
             <Link
-              href="https://drive.google.com/uc?export=download&id=1nha4ILeKrF7qDN2KL2I-5io1AFzZwSWE"
+              // href="https://drive.google.com/uc?export=download&id=1nha4ILeKrF7qDN2KL2I-5io1AFzZwSWE"
+              href={"/templates/portfolio.zip"}
               download
             >
               Download

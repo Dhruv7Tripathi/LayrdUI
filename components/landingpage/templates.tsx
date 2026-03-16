@@ -565,11 +565,11 @@ export default function Templates() {
               },
               {
                 alt: "Integrations and analytics screenshot",
-                src: "/products/dhruv1.png",
+                src: "/products/dhruv-2.png",
               },
               {
                 alt: "Pricing page screenshot",
-                src: "/products/dhruv2.png",
+                src: "/products/dhruv-3.png",
               },
             ].map((item, i) => (
               <motion.div
