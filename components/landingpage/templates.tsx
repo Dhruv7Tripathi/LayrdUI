@@ -90,24 +90,20 @@ export default function Templates() {
 
             <div className="max-w-3xl space-y-4">
 
-              <div className="flex items-center space-x-4">
+              <div className="flex flex-col  space-x-4">
                 <h1 className="text-xl font-semibold sm:text-4xl">Cortex</h1>
-                {/* <h1 className="text-xl font-semibold sm:text-4xl">Polar Auth</h1> */}
-                <B2
-                  borderRadius="0.5rem"
-                  className="bg-white px-2 py-1 rounded-sm dark:bg-black font-bold text-black dark:text-white border border-neutral-200 dark:border-neutral-800"
-                >
-                  Premium
-                </B2>
+                <div className="flex items-center  mt-2">
+                  <Link
+                    href={"https://github.com/Dhruv7Tripathi/cortex"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center space-x-2 text-sm"
+                  >
+                    <Github size={18} />
+                    <span className="font-bold">Open Source</span>
+                  </Link>
+                </div>
               </div>
-              {/* <div className='dark:text-white  text-black'>
-                <h1 className='text-sm'>Get Access with -
-                  <span className='font-bold '>
-
-                    $29
-                  </span>
-                </h1>
-              </div> */}
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%] text-[15px]">
                 Cortex is a premium, feature-rich template designed specifically for tech startups. Built with Next.js and Tailwind CSS, A modern design system to accelerate your product launch.
               </p>
@@ -401,12 +397,11 @@ export default function Templates() {
           </div>
         </div>
       </motion.section>
-      <motion.section
+      {/* <motion.section
         className="relative text-neutral-900 dark:text-neutral-50 border-b border-neutral-200 dark:border-neutral-800 py-14 mb-12"
       >
         <div className="mx-auto max-w-8xl px-6">
           <div className="mt-10 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-4">
-            {/* Left Text Block */}
             <div className="max-w-3xl space-y-4">
               <h1 className="text-xl font-semibold sm:text-4xl">Quizzer</h1>
               <div className="flex items-center  mt-2">
@@ -463,7 +458,7 @@ export default function Templates() {
             ))}
           </div>
         </div>
-      </motion.section>
+      </motion.section> */}
 
 
       <motion.section
@@ -549,7 +544,7 @@ export default function Templates() {
                 </Link>
               </div>
               <p className="text-neutral-800 dark:text-neutral-300 max-w-[80%]  text-[13px]">
-                Dhruvv Portfolio is a sleek, modern portfolio template. Built with Next.js and Tailwind CSS, it offers a clean layout,  and easy customization to showcase your work and skills effectively.
+                Dhruv Portfolio is a sleek, modern portfolio template. Built with Next.js and Tailwind CSS, it offers a clean layout,  and easy customization to showcase your work and skills effectively.
               </p>
               <Button
                 asChild

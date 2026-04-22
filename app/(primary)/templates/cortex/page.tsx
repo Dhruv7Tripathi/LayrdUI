@@ -14,52 +14,7 @@ import axios from "axios";
 import { useRouter } from "next/navigation";
 import PolarAuthFeatures from "@/components/features/polar-auth";
 const PolarAuth = () => {
-  const { data: session, status } = useSession();
-  const [hasPaid, setHasPaid] = useState(false);
-  const router = useRouter();
 
-  // ✅ Check payment status once authenticated
-  useEffect(() => {
-    if (status !== "authenticated") return;
-
-    const checkPayment = async () => {
-      try {
-        const { data } = await axios.get(
-          `${process.env.NEXT_PUBLIC_API_URL}/verify-payment`
-        );
-        setHasPaid(data?.isPremium || false);
-        // if (data?.hasPaid || data?.userType === "premium") {
-        //   setHasPaid(true);
-        // } else {
-        //   setHasPaid(false);
-        // }
-      } catch (err) {
-        console.error("Payment check failed:", err);
-      }
-    };
-
-    checkPayment();
-  }, [status]);
-
-  if (status === "loading") {
-    return <p className="text-center mt-20">Loading...</p>;
-  }
-
-  // ✅ Buy button handler
-  const handleBuy = async () => {
-    if (!session) {
-      // 👇 Redirect unauthenticated users to /signin
-      router.push("/signin");
-      return;
-    }
-
-    try {
-      const { data } = await axios.post("/api/checkout");
-      if (data?.url) window.location.href = data.url;
-    } catch (err) {
-      console.error("Checkout failed:", err);
-    }
-  };
 
   return (
     <div className="w-full py-8 bg-white dark:bg-black">
@@ -85,25 +40,24 @@ const PolarAuth = () => {
         {/* Right: Buttons */}
         <div className="flex flex-col sm:flex-row gap-3 mt-6 lg:mt-0">
           <Link
-            href="https://cortex-sepia-chi.vercel.app"
+            href="https://cortex-sepia-chi.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-4 py-2 bg-neutral-100 dark:bg-neutral-900 text-neutral-50 hover:bg-neutral-100 hover:text-black dark:hover:bg-neutral-900 dark:hover:text-white rounded-lg text-center"
+            className='px-4 py-2 bg-neutral-100 dark:bg-neutral-900 text-neutral-50 hover:bg-neutral-100 hover:text-black dark:hover:bg-neutral-900 dark:hover:text-white rounded-lg text-center'
           >
             Live Preview
           </Link>
 
-          {hasPaid ? (
-            <a href="/templates/cortex.zip" download>
-              <Button className="border">
-                Download
-              </Button>
-            </a>
-          ) : (
-            <Button onClick={handleBuy} className="border">
-              Get ALL Access
-            </Button>
-          )}
+          <Button asChild variant="default">
+            <Link
+              // href="https://drive.google.com/uc?export=download&id=1nha4ILeKrF7qDN2KL2I-5io1AFzZwSWE"
+              href={"/templates/cortex.zip"}
+              download
+            >
+              Download
+            </Link>
+          </Button>
+
         </div>
       </div>
 
