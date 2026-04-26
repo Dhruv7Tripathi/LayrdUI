@@ -1,0 +1,226 @@
+export const title = "CTA Section";
+export const routepoint = "ctaSection";
+export const description = "Call-to-action section with a compelling message and a button.";
+
+export const cliscript = "add https://www.layrdui.in/registry/cta-orbital-section.json";
+
+export const commandMap = {
+  npm: `npx shadcn@latest ${cliscript}`,
+  pnpm: `pnpm dlx shadcn@latest ${cliscript}`,
+  yarn: `npx shadcn@latest ${cliscript}`,
+  bun: `bunx --bun shadcn@latest ${cliscript}`,
+};
+
+export const utilcode = `import { ClassValue, clsx } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+`;
+
+const packagescript = "motion react-icons clsx tailwind-merge";
+
+export const packagesMap = {
+  npm: `npm i ${packagescript}`,
+  pnpm: `pnpm add ${packagescript}`,
+  yarn: `yarn add ${packagescript}`,
+  bun: `bun add ${packagescript}`,
+};
+
+export const democode = `"use client"
+
+import { motion } from "framer-motion"
+import { Button } from "@/components/ui/button"
+import {
+  Apple,
+  Github,
+  Slack,
+  Twitter,
+  MessageCircle,
+  Cloud,
+  Globe,
+  Share2,
+} from "lucide-react"
+
+const icons = [
+  { Icon: Apple, color: "text-neutral-900 dark:text-white" },
+  { Icon: Github, color: "text-neutral-800 dark:text-neutral-100" },
+  { Icon: Slack, color: "text-[#4A154B]" },
+  { Icon: Twitter, color: "text-[#1DA1F2]" },
+  { Icon: MessageCircle, color: "text-[#22C55E]" },
+  { Icon: Cloud, color: "text-[#38BDF8]" },
+  { Icon: Globe, color: "text-[#A855F7]" },
+  { Icon: Share2, color: "text-[#F97316]" },
+]
+
+export default function CTASection() {
+  return (
+    <section className="relative overflow-hidden flex flex-col items-center justify-center py-32 bg-white dark:bg-black border-t border-neutral-200 dark:border-neutral-800">
+      {/* Orbital background */}
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div className="relative w-full max-w-4xl aspect-square flex items-center justify-center">
+          {/* Concentric circles */}
+          {[1, 2, 3].map((circle) => (
+            <div
+              key={circle}
+              className="absolute rounded-full border border-neutral-200 dark:border-neutral-800"
+              style={{
+                width: \`\${circle * 33}%\`,
+                height: \`\${circle * 33}%\`,
+              }}
+            />
+          ))}
+
+          {/* Orbiting Icons */}
+          {icons.map(({ Icon, color }, index) => {
+            const orbit = (index % 3) + 1
+            const duration = 20 + index * 4
+            const radius = orbit * 110
+
+            return (
+              <motion.div
+                key={index}
+                className="absolute inset-0 flex items-center justify-center"
+                animate={{ rotate: 360 }}
+                transition={{
+                  duration,
+                  repeat: Infinity,
+                  ease: "linear",
+                }}
+              >
+                <div
+                  className={\`\p-3 rounded-xl border shadow-lg backdrop-blur-sm bg-white dark:bg-neutral-900 border-neutral-200 dark:border-neutral-800 ${`color`}\`}
+                  style={{
+                    transform: \`\translateX(${`radius`}px)\`,
+                  }}
+                >
+                  <Icon size={28} />
+                </div>
+              </motion.div>
+            )
+          })}
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-8 leading-[1.1] text-neutral-900 dark:text-white">
+          Connect your Current Stack
+          <br className="hidden md:block" />
+          and Start Automating
+        </h2>
+
+        <Button
+          size="lg"
+          className="px-10 py-7 text-lg font-semibold rounded-full shadow-2xl transition-all
+            bg-neutral-900 text-white hover:bg-neutral-800
+            dark:bg-neutral-100 dark:text-black dark:hover:bg-neutral-200"
+        >
+          Start Building for Free
+        </Button>
+      </div>
+    </section>
+  )
+}
+`;
+
+export const code = `"use client"
+
+import { motion } from "framer-motion"
+import { Button } from "@/components/ui/button"
+import {
+  Apple,
+  Github,
+  Slack,
+  Twitter,
+  MessageCircle,
+  Cloud,
+  Globe,
+  Share2,
+} from "lucide-react"
+
+const icons = [
+  { Icon: Apple, color: "text-neutral-900 dark:text-white" },
+  { Icon: Github, color: "text-neutral-800 dark:text-neutral-100" },
+  { Icon: Slack, color: "text-[#4A154B]" },
+  { Icon: Twitter, color: "text-[#1DA1F2]" },
+  { Icon: MessageCircle, color: "text-[#22C55E]" },
+  { Icon: Cloud, color: "text-[#38BDF8]" },
+  { Icon: Globe, color: "text-[#A855F7]" },
+  { Icon: Share2, color: "text-[#F97316]" },
+]
+
+export default function CTASection() {
+  return (
+    <section className="relative overflow-hidden flex flex-col items-center justify-center py-32 bg-white dark:bg-black border-t border-neutral-200 dark:border-neutral-800">
+      {/* Orbital background */}
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div className="relative w-full max-w-4xl aspect-square flex items-center justify-center">
+          {/* Concentric circles */}
+          {[1, 2, 3].map((circle) => (
+            <div
+              key={circle}
+              className="absolute rounded-full border border-neutral-200 dark:border-neutral-800"
+              style={{
+                width:\`\${circle * 33}%\`,
+                height: \`\${circle * 33}%\`,
+              }}
+            />
+          ))}
+
+          {/* Orbiting Icons */}
+          {icons.map(({ Icon, color }, index) => {
+            const orbit = (index % 3) + 1
+            const duration = 20 + index * 4
+            const radius = orbit * 110
+
+            return (
+              <motion.div
+                key={index}
+                className="absolute inset-0 flex items-center justify-center"
+                animate={{ rotate: 360 }}
+                transition={{
+                  duration,
+                  repeat: Infinity,
+                  ease: "linear",
+                }}
+              >
+                <div
+                  className={\`\p-3 rounded-xl border shadow-lg backdrop-blur-sm
+                    bg-white dark:bg-neutral-900
+                    border-neutral-200 dark:border-neutral-800
+                    ${`color`}\`}
+                  style={{
+                    transform: \`\translateX(${`radius`}px)\`,
+                  }}
+                >
+                  <Icon size={28} />
+                </div>
+              </motion.div>
+            )
+          })}
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-8 leading-[1.1] text-neutral-900 dark:text-white">
+          Connect your Current Stack
+          <br className="hidden md:block" />
+          and Start Automating
+        </h2>
+
+        <Button
+          size="lg"
+          className="px-10 py-7 text-lg font-semibold rounded-full shadow-2xl transition-all
+            bg-neutral-900 text-white hover:bg-neutral-800
+            dark:bg-neutral-100 dark:text-black dark:hover:bg-neutral-200"
+        >
+          Start Building for Free
+        </Button>
+      </div>
+    </section>
+  )
+}
+`;

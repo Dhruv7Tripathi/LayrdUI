@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "LayrdUI",
     images: [
       {
-        url: "https://layrd.vercel.app/LayrdUI-ogimage-v2.png",
+        url: "https://layrdui.in/LayrdUI-ogimage-v2.png",
         width: 1200,
         height: 630,
         alt: "LayrdUI Open Graph Image",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
       "Footer Component for React — Smooth UI/UX with Framer Motion | LayrdUI",
     description:
       "LayrdUI's Footer component enables smooth, accessible, and customizable forms in React apps. Powered by TailwindCSS & Framer Motion.",
-    images: ["https://layrd.vercel.app/LayrdUI-ogimage-v2.png"],
+    images: ["https://layrdui.in/LayrdUI-ogimage-v2.png"],
     site: "@dhruv7tripathi",
     creator: "@dhruv7tripathi",
   },
