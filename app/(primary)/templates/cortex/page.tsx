@@ -1,17 +1,17 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
-import { useSession } from "next-auth/react";
+// import { useSession } from "next-auth/react";
 import ReactIcon from "@/components/icons/React";
 import Motion from "@/components/icons/Motion";
 import Nextjs from "@/components/icons/Nextjs";
 import ShadcnIcon from "@/components/icons/Shadcn";
 import TailwindIcon from "@/components/icons/tailwind";
-import axios from "axios";
-import { useRouter } from "next/navigation";
+// import axios from "axios";
+// import { useRouter } from "next/navigation";
 import PolarAuthFeatures from "@/components/features/polar-auth";
 const PolarAuth = () => {
 
