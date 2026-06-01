@@ -97,8 +97,9 @@ const PolarAuth = () => {
             <Button
               onClick={() =>
                 window.open(
-                  "https://drive.google.com/uc?export=download&id=1dXKGCge3pphkl1LHGG8jxnJDF6Coi_lK",
-                  "_blank"
+                  // "https://drive.google.com/uc?export=download&id=1dXKGCge3pphkl1LHGG8jxnJDF6Coi_lK",
+                  "/templates/saas-starter.zip",
+                  // "_blank"
                 )
               }
               className="border"
