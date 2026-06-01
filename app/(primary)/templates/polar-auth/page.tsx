@@ -66,7 +66,7 @@ const PolarAuth = () => {
       <div className="flex flex-col lg:flex-row items-center px-6">
         <div className="flex flex-col mt-4">
           <h1 className="text-4xl font-bold">Polar Auth</h1>
-          <p className="text-neutral-400 max-w-xl mt-6">
+          <p className="text-neutral-200 max-w-xl mt-6">
             PolarAuth is a modern boilerplate packed with seamless authentication and integrated Polar payment gateway, so you can focus on your product, not boilerplate setup.
           </p>
         </div>
@@ -97,8 +97,8 @@ const PolarAuth = () => {
             <Button
               onClick={() =>
                 window.open(
-                  // "https://drive.google.com/uc?export=download&id=1dXKGCge3pphkl1LHGG8jxnJDF6Coi_lK",
-                  "/templates/saas-starter.zip",
+                  "https://drive.google.com/uc?export=download&id=1dXKGCge3pphkl1LHGG8jxnJDF6Coi_lK",
+                  // "/templates/saas-starter.zip",
                   // "_blank"
                 )
               }
