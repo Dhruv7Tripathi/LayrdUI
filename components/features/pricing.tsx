@@ -125,7 +125,7 @@ export function PricingCard({ plan }: PricingCardProps) {
             ) : showOneTime ? (
               <>
                 <span className="text-3xl font-bold">
-                  ${plan.price.oneTime}
+                  <CountUpDollarAmount value={plan.price.oneTime} />
                 </span>
                 <span className="text-sm text-muted-foreground">
                   / one-time
@@ -134,9 +134,9 @@ export function PricingCard({ plan }: PricingCardProps) {
             ) : (
               <>
                 <span className="text-3xl font-bold">
-                  ${plan.price.monthly}
+                  <CountUpDollarAmount value={plan.price.monthly} />
                 </span>
-                <span className="text-sm text-muted-foreground">/ free</span>
+                <span className="text-sm text-muted-foreground">/ month</span>
               </>
             )}
           </h3>
@@ -192,6 +192,55 @@ export function PricingCard({ plan }: PricingCardProps) {
   );
 }
 
+type CountUpDollarAmountProps = {
+  value?: string;
+  duration?: number;
+};
+
+function CountUpDollarAmount({
+  value,
+  duration = 1800,
+}: CountUpDollarAmountProps) {
+  const target = Number(value);
+  const shouldAnimate = Number.isFinite(target) && target > 0;
+  const [displayValue, setDisplayValue] = React.useState(
+    shouldAnimate ? 0 : target
+  );
+  const [isAnimating, setIsAnimating] = React.useState(shouldAnimate);
+
+  React.useEffect(() => {
+    if (!shouldAnimate || !isAnimating) {
+      return;
+    }
+
+    let animationFrame = 0;
+    let startTime: number | null = null;
+
+    const updateValue = (timestamp: number) => {
+      startTime ??= timestamp;
+
+      const progress = Math.min((timestamp - startTime) / duration, 1);
+      setDisplayValue(Math.round(progress * target));
+
+      if (progress < 1) {
+        animationFrame = requestAnimationFrame(updateValue);
+      } else {
+        setIsAnimating(false);
+      }
+    };
+
+    animationFrame = requestAnimationFrame(updateValue);
+
+    return () => cancelAnimationFrame(animationFrame);
+  }, [duration, shouldAnimate, target, isAnimating]);
+
+  if (!Number.isFinite(target)) {
+    return <>${value}</>;
+  }
+
+  return <>${displayValue}</>;
+}
+
 type BorderTrailProps = {
   className?: string;
   size?: number;
@@ -218,10 +267,18 @@ export function BorderTrail({
   return (
     <div className="pointer-events-none absolute inset-0 rounded-[inherit] border border-transparent [mask-clip:padding-box,border-box] [mask-composite:exclude] [mask-image:linear-gradient(#000,#000),linear-gradient(#000,#000)] [-webkit-mask-clip:padding-box,border-box] [-webkit-mask-composite:xor]">
       <motion.div
-        className={cn("absolute aspect-square bg-zinc-500", className)}
+        className={cn("absolute aspect-square", className)}
         style={{
           width: size,
           offsetPath: `rect(0 auto auto 0 round ${size}px)`,
+          background: `conic-gradient(
+            from 90deg at 50% 50%,
+            transparent 0deg,
+            transparent 200deg,
+            theme('colors.neutral.400') 270deg,
+            theme('colors.neutral.200') 310deg,
+            white 360deg
+          )`,
           ...style,
         }}
         animate={{
