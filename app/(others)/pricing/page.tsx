@@ -10,7 +10,7 @@ export default function PricingPage() {
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className="flex min-h-screen items-center justify-center py-16"
+      className="min-h-[85.5vh] flex items-center justify-center"
     >
       <PricingSection
         plans={PLANS}

@@ -11,10 +11,7 @@ import {
 import { cn } from "@/lib/utils";
 import { CheckCircleIcon, StarIcon } from "lucide-react";
 import Link from "next/link";
-import { motion, Transition } from "framer-motion";
-
-// type FREQUENCY = "monthly";
-// const frequencies: FREQUENCY[] = ["monthly"];
+import { motion, type Transition } from "framer-motion";
 
 interface Plan {
   id: string;
@@ -58,7 +55,7 @@ export function PricingSection({
       {...props}
     >
       <div className="mx-auto max-w-xl space-y-2">
-        <h2 className="text-center text-2xl font-bold  md:text-3xl lg:text-4xl">
+        <h2 className="text-center text-2xl font-bold md:text-3xl lg:text-4xl">
           {heading}
         </h2>
         {description && (
@@ -68,7 +65,6 @@ export function PricingSection({
         )}
       </div>
 
-      {/* Pricing Cards */}
       <div className="mx-auto grid w-full max-w-5xl grid-cols-1 gap-6 md:grid-cols-3">
         {plans.map((plan) => (
           <PricingCard key={plan.id} plan={plan} />
@@ -83,103 +79,114 @@ type PricingCardProps = {
 };
 
 export function PricingCard({ plan }: PricingCardProps) {
-  const isPremium = plan.highlighted;
+  const isPremium = !!plan.highlighted;
   const showOneTime = !!plan.price.oneTime;
   const comingSoon = !!plan.price.upcoming;
 
   return (
     <div
       className={cn(
-        "relative flex w-full mt-4 flex-col rounded-2xl border transition hover:shadow-lg",
-        isPremium && " bg-white dark:bg-black"
+        "relative mt-4 flex w-full overflow-hidden rounded-2xl border transition hover:shadow-lg",
+        isPremium && "bg-white dark:bg-black"
       )}
     >
+      {isPremium && (
+        <BorderTrail
+          className="bg-primary"
+          size={90}
+          transition={{ repeat: Infinity, duration: 5, ease: "linear" }}
+        />
+      )}
 
-
-      <div
-        className={cn(
-          "rounded-t-2xl border-b p-4 bg-muted/20",
-          isPremium && "bg-muted/30"
-        )}
-      >
-        <div className="absolute top-3 right-3 z-10 flex items-center gap-2">
-          {isPremium && (
-            <p className="bg-background flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs">
-              <StarIcon className="h-3 w-3 fill-current" />
-              Popular
-            </p>
+      <div className="relative z-10 flex w-full flex-col">
+        <div
+          className={cn(
+            "rounded-t-2xl border-b bg-muted/20 p-4",
+            isPremium && "bg-muted/30"
           )}
+        >
+          <div className="absolute right-3 top-3 z-10 flex items-center gap-2">
+            {isPremium && (
+              <p className="bg-background flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs">
+                <StarIcon className="h-3 w-3 fill-current" />
+                Popular
+              </p>
+            )}
+          </div>
+
+          <div className="text-lg font-semibold">{plan.name}</div>
+          <p className="text-muted-foreground text-sm">{plan.info}</p>
+
+          <h3 className="mt-3 flex items-end gap-1">
+            {comingSoon ? (
+              <span className="text-xl font-medium text-muted-foreground">
+                Coming Soon
+              </span>
+            ) : showOneTime ? (
+              <>
+                <span className="text-3xl font-bold">
+                  ${plan.price.oneTime}
+                </span>
+                <span className="text-sm text-muted-foreground">
+                  / one-time
+                </span>
+              </>
+            ) : (
+              <>
+                <span className="text-3xl font-bold">
+                  ${plan.price.monthly}
+                </span>
+                <span className="text-sm text-muted-foreground">/ free</span>
+              </>
+            )}
+          </h3>
         </div>
 
-        <div className="text-lg font-semibold">{plan.name}</div>
-        <p className="text-muted-foreground text-sm">{plan.info}</p>
-
-        <h3 className="mt-3 flex items-end gap-1">
-          {comingSoon ? (
-            <span className="text-xl font-medium text-muted-foreground">
-              Coming Soon
-            </span>
-          ) : showOneTime ? (
-            <>
-              <span className="text-3xl font-bold">${plan.price.oneTime}</span>
-              <span className="text-sm text-muted-foreground">/ one-time</span>
-            </>
-          ) : (
-            <>
-              <span className="text-3xl font-bold">${plan.price.monthly}</span>
-              <span className="text-sm text-muted-foreground">/ free</span>
-            </>
+        <div
+          className={cn(
+            "text-muted-foreground space-y-4 px-5 py-6 text-sm",
+            isPremium && "bg-muted/10"
           )}
-        </h3>
-      </div>
-
-      {/* Features */}
-      <div
-        className={cn(
-          "text-muted-foreground space-y-4 px-5 py-6 text-sm",
-          isPremium && "bg-muted/10"
-        )}
-      >
-        {plan.features.map((feature) => (
-          <div key={feature.id} className="flex items-center gap-2">
-            <CheckCircleIcon className="text-foreground h-4 w-4" />
-            <TooltipProvider>
-              <Tooltip delayDuration={0}>
-                <TooltipTrigger asChild>
-                  <p
-                    className={cn(
-                      feature.tooltip &&
-                      "cursor-pointer border-b border-dashed"
-                    )}
-                  >
-                    {feature.text}
-                  </p>
-                </TooltipTrigger>
-                {feature.tooltip && (
-                  <TooltipContent>
-                    <p>{feature.tooltip}</p>
-                  </TooltipContent>
-                )}
-              </Tooltip>
-            </TooltipProvider>
-          </div>
-        ))}
-      </div>
-
-      {/* Button */}
-      <div
-        className={cn(
-          "mt-auto w-full border-t p-3 rounded-b-2xl",
-          isPremium && "bg-muted/30"
-        )}
-      >
-        <Button
-          className="w-full"
-          variant={isPremium ? "default" : "outline"}
-          asChild
         >
-          <Link href={plan.btn.href}>{plan.btn.text}</Link>
-        </Button>
+          {plan.features.map((feature) => (
+            <div key={feature.id} className="flex items-center gap-2">
+              <CheckCircleIcon className="text-foreground h-4 w-4" />
+              <TooltipProvider>
+                <Tooltip delayDuration={0}>
+                  <TooltipTrigger asChild>
+                    <p
+                      className={cn(
+                        feature.tooltip && "cursor-pointer border-b border-dashed"
+                      )}
+                    >
+                      {feature.text}
+                    </p>
+                  </TooltipTrigger>
+                  {feature.tooltip && (
+                    <TooltipContent>
+                      <p>{feature.tooltip}</p>
+                    </TooltipContent>
+                  )}
+                </Tooltip>
+              </TooltipProvider>
+            </div>
+          ))}
+        </div>
+
+        <div
+          className={cn(
+            "mt-auto w-full rounded-b-2xl border-t p-3",
+            isPremium && "bg-muted/30"
+          )}
+        >
+          <Button
+            className="w-full"
+            variant={isPremium ? "default" : "outline"}
+            asChild
+          >
+            <Link href={plan.btn.href}>{plan.btn.text}</Link>
+          </Button>
+        </div>
       </div>
     </div>
   );
@@ -202,13 +209,14 @@ export function BorderTrail({
   onAnimationComplete,
   style,
 }: BorderTrailProps) {
-  const BASE_TRANSITION = {
+  const BASE_TRANSITION: Transition = {
     repeat: Infinity,
     duration: 5,
+    ease: "linear",
   };
 
   return (
-    <div className="pointer-events-none absolute inset-0 rounded-[inherit] border border-transparent [mask-clip:padding-box,border-box] [mask-composite:intersect] [mask-image:linear-gradient(transparent,transparent),linear-gradient(#000,#000)]">
+    <div className="pointer-events-none absolute inset-0 rounded-[inherit] border border-transparent [mask-clip:padding-box,border-box] [mask-composite:exclude] [mask-image:linear-gradient(#000,#000),linear-gradient(#000,#000)] [-webkit-mask-clip:padding-box,border-box] [-webkit-mask-composite:xor]">
       <motion.div
         className={cn("absolute aspect-square bg-zinc-500", className)}
         style={{
@@ -221,7 +229,7 @@ export function BorderTrail({
         }}
         transition={{
           ...(transition ?? BASE_TRANSITION),
-          delay: delay,
+          delay,
         }}
         onAnimationComplete={onAnimationComplete}
       />
