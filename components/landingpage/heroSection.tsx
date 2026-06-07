@@ -424,10 +424,10 @@ export const HeroSection = () => {
                     </div>
                 </div>
                 <div className="relative z-10">
-                    <div className="h-150 mt-30">
+                    {/* <div className="h-150 mt-30">
 
                         <Cta />
-                    </div>
+                    </div> */}
                     <Footer />
                 </div>
             </main>
@@ -464,7 +464,7 @@ const componentPacks = [
         originalPrice: 14,
         currentPrice: 9,
         previewImage: "/others/pricing.png",
-        href: "/components/pricing",
+        href: "/components/pricing-sections",
     },
     {
         id: "faqs",
