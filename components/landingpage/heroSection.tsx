@@ -15,7 +15,7 @@ import ShadcnIcon from "../icons/Shadcn"
 import { ChevronRight, ChevronRightIcon, Github } from 'lucide-react';
 import { ComponentPackCard } from "@/components/landingpage/componentsCards";
 import Image from "next/image"
-import Cta from "./cta"
+// import Cta from "./cta"
 export const HeroSection = () => {
     return (
         <div className="bg-white/[0.96] dark:bg-black ">
