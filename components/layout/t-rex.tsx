@@ -1,14 +1,14 @@
 'use client';
 
-import { useRef, useEffect, useState, useCallback } from 'react';
+import { useRef, useEffect, useState } from 'react';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
-const W = 800;
-const H = 280;
-const GROUND_Y = H - 55;
-const TREX_X = 90;
-const TREX_W = 38;
-const TREX_H = 46;
+const W = 900;
+const H = 300;
+const GROUND_Y = H - 60;
+const TREX_X = 80;
+const TREX_W = 45;
+const TREX_H = 50;
 const GRAVITY = 0.55;
 const JUMP_V = -13.5;
 const BASE_SPEED = 5;
@@ -72,45 +72,44 @@ interface GameState {
   milestone: number;
   milestoneAlpha: number;
   nightMode: boolean;
-  skyTransition: number; // 0 = day, 1 = night
+  skyTransition: number;
   trexBlink: number;
   blinkTimer: number;
   invincible: number;
 }
 
-// ─── Colour themes ────────────────────────────────────────────────────────────
 const DAY = {
-  sky: '#e8f4fd',
-  groundLine: '#1a1a2e',
-  groundDash: '#b0bec5',
-  trex: '#1a1a2e',
-  trexEye: '#fff',
-  trexPupil: '#1a1a2e',
-  cloud: '#cfd8dc',
-  obstacle: '#2e7d32',
-  obstacleShade: '#4caf50',
-  bird: '#546e7a',
-  scoreText: '#1a1a2e',
-  dust: '#90a4ae',
-  accent: '#6c63ff',
+  sky: '#ffffff',
+  groundLine: '#2d2d2d',
+  groundDash: '#d4d4d8',
+  trex: '#2d2d2d',
+  trexEye: '#ffffff',
+  trexPupil: '#2d2d2d',
+  cloud: '#e4e4e7',
+  obstacle: '#4b5563',
+  obstacleShade: '#6b7280',
+  bird: '#52525b',
+  scoreText: '#2d2d2d',
+  dust: '#c4c4c8',
+  accent: '#7c3aed',
   groundFill: '#f5f5f5',
 };
 
 const NIGHT = {
-  sky: '#0d1117',
-  groundLine: '#e0e0e0',
-  groundDash: '#37474f',
-  trex: '#e0e0e0',
-  trexEye: '#0d1117',
-  trexPupil: '#e0e0e0',
-  cloud: '#1e2a38',
-  obstacle: '#1b5e20',
-  obstacleShade: '#388e3c',
-  bird: '#b0bec5',
-  scoreText: '#e0e0e0',
-  dust: '#546e7a',
+  sky: '#1a1a1a',
+  groundLine: '#ffffff',
+  groundDash: '#52525b',
+  trex: '#ffffff',
+  trexEye: '#1a1a1a',
+  trexPupil: '#ffffff',
+  cloud: '#39393a',
+  obstacle: '#fbbf24',
+  obstacleShade: '#f59e0b',
+  bird: '#e4e4e7',
+  scoreText: '#ffffff',
+  dust: '#6b7280',
   accent: '#a78bfa',
-  groundFill: '#161b22',
+  groundFill: '#0f0f0f',
 };
 
 function lerp(a: number, b: number, t: number) {
@@ -148,8 +147,8 @@ export function TRexGame() {
       jumpsLeft: 2,
       obstacles: [],
       clouds: [
-        { x: 600, y: 35, w: 80, speed: 0.5 },
-        { x: 300, y: 55, w: 55, speed: 0.3 },
+        { x: 700, y: 35, w: 80, speed: 0.5 },
+        { x: 350, y: 55, w: 55, speed: 0.3 },
         { x: 150, y: 28, w: 65, speed: 0.4 },
       ],
       stars: Array.from({ length: 40 }, () => ({
@@ -319,11 +318,11 @@ export function TRexGame() {
         const count = Math.random() > 0.55 ? 2 : 1;
         const h = 30 + Math.random() * 24;
         for (let i = 0; i < count; i++) {
-          s.obstacles.push({ x: W + i * 24, y: GROUND_Y - h, w: 20, h, type: 'cactus', clustered: count > 1 });
+          s.obstacles.push({ x: W + i * 28, y: GROUND_Y - h, w: 22, h, type: 'cactus', clustered: count > 1 });
         }
       } else {
-        const birdY = GROUND_Y - 80 - Math.random() * 50;
-        s.obstacles.push({ x: W, y: birdY, w: 52, h: 20, type: 'bird', bwing: 0 });
+        const birdY = GROUND_Y - 85 - Math.random() * 45;
+        s.obstacles.push({ x: W, y: birdY, w: 52, h: 22, type: 'bird', bwing: 0 });
       }
     }
 
@@ -334,12 +333,12 @@ export function TRexGame() {
     });
     s.obstacles = s.obstacles.filter(o => o.x > -100);
 
-    // Collision
+    // Collision - improved alignment
     if (s.invincible <= 0) {
       for (const o of s.obstacles) {
-        const margin = 5;
+        const margin = 6;
         const tx = TREX_X + margin, ty = s.trexY + margin;
-        const tw = TREX_W - margin * 2, th = TREX_H - margin;
+        const tw = TREX_W - margin * 2, th = TREX_H - margin * 2;
         if (tx < o.x + o.w && tx + tw > o.x && ty < o.y + o.h && ty + th > o.y) {
           s.phase = 'dead';
           s.deathFlash = 14;
@@ -383,15 +382,15 @@ export function TRexGame() {
     // Moon / Sun
     if (s.skyTransition > 0.3) {
       ctx.globalAlpha = (s.skyTransition - 0.3) / 0.7;
-      ctx.fillStyle = '#fef3c7';
-      ctx.beginPath(); ctx.arc(W - 80, 40, 18, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#fbbf24';
+      ctx.beginPath(); ctx.arc(W - 100, 50, 20, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = theme.sky;
-      ctx.beginPath(); ctx.arc(W - 72, 36, 14, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(W - 92, 46, 16, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 1;
     } else {
       ctx.globalAlpha = 1 - s.skyTransition * 2;
-      ctx.fillStyle = '#fef08a';
-      ctx.beginPath(); ctx.arc(W - 80, 40, 14, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#fbbf24';
+      ctx.beginPath(); ctx.arc(W - 100, 50, 16, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 1;
     }
 
@@ -425,17 +424,17 @@ export function TRexGame() {
       const alpha = Math.min(1, s.milestoneAlpha);
       ctx.save();
       ctx.globalAlpha = alpha;
-      ctx.fillStyle = 'rgba(108,99,255,0.18)';
-      roundRect(ctx, W / 2 - 120, H / 2 - 28, 240, 52, 12);
+      ctx.fillStyle = 'rgba(124,58,237,0.15)';
+      roundRect(ctx, W / 2 - 130, H / 2 - 30, 260, 60, 12);
       ctx.fill();
-      ctx.strokeStyle = 'rgba(108,99,255,0.7)';
-      ctx.lineWidth = 1.5;
-      roundRect(ctx, W / 2 - 120, H / 2 - 28, 240, 52, 12);
+      ctx.strokeStyle = 'rgba(124,58,237,0.6)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, W / 2 - 130, H / 2 - 30, 260, 60, 12);
       ctx.stroke();
-      ctx.fillStyle = '#6c63ff';
-      ctx.font = 'bold 22px system-ui, sans-serif';
+      ctx.fillStyle = '#7c3aed';
+      ctx.font = 'bold 24px system-ui, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(`🏆 ${s.milestone} Points!`, W / 2, H / 2 + 8);
+      ctx.fillText(`🏆 ${s.milestone} Points!`, W / 2, H / 2 + 10);
       ctx.restore();
     }
 
@@ -461,11 +460,11 @@ export function TRexGame() {
     ctx.fillStyle = theme.groundFill;
     ctx.fillRect(0, gy, W, H - gy);
     ctx.strokeStyle = theme.groundLine;
-    ctx.lineWidth = 2;
+    ctx.lineWidth = 2.5;
     ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
 
     // Dashes
-    ctx.lineWidth = 1;
+    ctx.lineWidth = 1.5;
     ctx.strokeStyle = theme.groundDash;
     for (let i = -s.groundOffset; i < W; i += 40) {
       ctx.beginPath(); ctx.moveTo(i, gy + 8); ctx.lineTo(i + 22, gy + 8); ctx.stroke();
@@ -481,38 +480,38 @@ export function TRexGame() {
     const flash = isDead && Math.floor(s.deathFlash) % 2 === 0;
     const invincFlash = s.invincible > 0 && Math.floor(s.invincible * 0.3) % 2 === 0;
 
-    if (invincFlash) { ctx.globalAlpha = 0.4; }
+    if (invincFlash) { ctx.globalAlpha = 0.5; }
 
-    const col = flash ? '#e53935' : theme.trex;
+    const col = flash ? '#ef4444' : theme.trex;
     ctx.fillStyle = col;
 
-    // Body
-    ctx.fillRect(x + 6, y + 8, TREX_W - 8, TREX_H - 20);
+    // Body - improved proportions
+    ctx.fillRect(x + 6, y + 10, TREX_W - 10, TREX_H - 22);
     // Neck / head
-    ctx.fillRect(x + 16, y - 14, 22, 24);
-    // Jaw lower
-    ctx.fillRect(x + 16, y + 8, 26, 6);
+    ctx.fillRect(x + 18, y - 12, 20, 24);
+    // Jaw
+    ctx.fillRect(x + 18, y + 10, 24, 6);
     // Arm
-    ctx.fillRect(x + 2, y + 10, 10, TREX_H - 26);
+    ctx.fillRect(x + 3, y + 12, 9, TREX_H - 28);
 
     // Eye
     const blinking = s.trexBlink > 0 && s.trexBlink < 6;
     ctx.fillStyle = theme.trexEye;
-    if (!blinking) ctx.fillRect(x + 24, y - 9, 7, 7);
+    if (!blinking) ctx.fillRect(x + 25, y - 6, 6, 6);
     ctx.fillStyle = theme.trexPupil;
-    if (!blinking) ctx.fillRect(x + 27, y - 7, 3, 3);
+    if (!blinking) ctx.fillRect(x + 27, y - 4, 3, 3);
 
     // Nostril
-    ctx.fillStyle = col === '#e53935' ? '#e53935' : theme.trexEye;
-    ctx.fillRect(x + 38, y + 2, 3, 2);
+    ctx.fillStyle = col === '#ef4444' ? '#ef4444' : theme.trexEye;
+    ctx.fillRect(x + 38, y + 3, 3, 2);
 
     // Tail
     ctx.fillStyle = col;
     ctx.beginPath();
-    ctx.moveTo(x + 6, y + 22);
-    ctx.lineTo(x - 16, y + 34);
-    ctx.lineTo(x - 10, y + 40);
-    ctx.lineTo(x + 6, y + 32);
+    ctx.moveTo(x + 6, y + 24);
+    ctx.lineTo(x - 14, y + 36);
+    ctx.lineTo(x - 8, y + 42);
+    ctx.lineTo(x + 6, y + 34);
     ctx.closePath();
     ctx.fill();
 
@@ -520,27 +519,27 @@ export function TRexGame() {
     const onGround = s.trexY >= GROUND_Y - 1;
     const l1extra = s.legToggle && onGround ? 10 : 0;
     const l2extra = !s.legToggle && onGround ? 10 : 0;
-    const legW = 9, legBase = y + TREX_H - 18;
+    const legW = 10, legBase = y + TREX_H - 18;
 
-    ctx.fillRect(x + 10, legBase, legW, 14 + l1extra);
-    ctx.fillRect(x + 24, legBase, legW, 14 + l2extra);
+    ctx.fillRect(x + 10, legBase, legW, 15 + l1extra);
+    ctx.fillRect(x + 25, legBase, legW, 15 + l2extra);
     // Feet
-    ctx.fillRect(x + 8, legBase + 13 + l1extra, legW + 5, 5);
-    ctx.fillRect(x + 22, legBase + 13 + l2extra, legW + 5, 5);
+    ctx.fillRect(x + 8, legBase + 14 + l1extra, legW + 4, 5);
+    ctx.fillRect(x + 23, legBase + 14 + l2extra, legW + 4, 5);
 
     ctx.globalAlpha = 1;
   }
 
   function drawCactus(ctx: CanvasRenderingContext2D, o: Obstacle, theme: ReturnType<typeof getTheme>) {
     ctx.fillStyle = theme.obstacle;
-    ctx.fillRect(o.x + 6, o.y, 8, o.h);
+    ctx.fillRect(o.x + 7, o.y, 8, o.h);
     if (o.h > 26) {
-      ctx.fillRect(o.x, o.y + 10, 20, 7);
-      ctx.fillRect(o.x, o.y + 4, 6, 14);
-      ctx.fillRect(o.x + 14, o.y + 8, 6, 12);
+      ctx.fillRect(o.x, o.y + 11, 22, 7);
+      ctx.fillRect(o.x, o.y + 5, 7, 14);
+      ctx.fillRect(o.x + 15, o.y + 9, 7, 12);
     }
     ctx.fillStyle = theme.obstacleShade;
-    ctx.fillRect(o.x + 9, o.y + 2, 3, Math.min(o.h - 4, 16));
+    ctx.fillRect(o.x + 10, o.y + 2, 3, Math.min(o.h - 4, 16));
   }
 
   function drawBird(ctx: CanvasRenderingContext2D, o: Obstacle, theme: ReturnType<typeof getTheme>) {
@@ -549,89 +548,85 @@ export function TRexGame() {
 
     // Body
     ctx.beginPath();
-    ctx.ellipse(o.x + 26, o.y + 10, 14, 7, 0, 0, Math.PI * 2);
+    ctx.ellipse(o.x + 26, o.y + 11, 14, 8, 0, 0, Math.PI * 2);
     ctx.fill();
 
     // Wings
     ctx.beginPath();
-    ctx.moveTo(o.x + 14, o.y + 10);
-    ctx.quadraticCurveTo(o.x + 26, o.y - 2 + wing, o.x + 40, o.y + 10);
-    ctx.quadraticCurveTo(o.x + 26, o.y + 18 - wing, o.x + 14, o.y + 10);
+    ctx.moveTo(o.x + 14, o.y + 11);
+    ctx.quadraticCurveTo(o.x + 26, o.y - 1 + wing, o.x + 40, o.y + 11);
+    ctx.quadraticCurveTo(o.x + 26, o.y + 20 - wing, o.x + 14, o.y + 11);
     ctx.fill();
 
     // Beak
-    ctx.fillStyle = '#f57c00';
+    ctx.fillStyle = theme.obstacleShade;
     ctx.beginPath();
-    ctx.moveTo(o.x + 38, o.y + 9);
-    ctx.lineTo(o.x + 50, o.y + 11);
-    ctx.lineTo(o.x + 38, o.y + 13);
+    ctx.moveTo(o.x + 38, o.y + 10);
+    ctx.lineTo(o.x + 50, o.y + 12);
+    ctx.lineTo(o.x + 38, o.y + 14);
     ctx.closePath();
     ctx.fill();
 
     // Eye
-    ctx.fillStyle = '#fff';
-    ctx.beginPath(); ctx.arc(o.x + 34, o.y + 8, 2.5, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = '#212121';
-    ctx.beginPath(); ctx.arc(o.x + 35, o.y + 8, 1.2, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = theme.trexEye;
+    ctx.beginPath(); ctx.arc(o.x + 34, o.y + 9, 2.5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = theme.trex;
+    ctx.beginPath(); ctx.arc(o.x + 35, o.y + 9, 1.2, 0, Math.PI * 2); ctx.fill();
   }
 
   function drawOverlay(ctx: CanvasRenderingContext2D, s: GameState, theme: ReturnType<typeof getTheme>) {
-    ctx.fillStyle = 'rgba(0,0,0,0.62)';
+    ctx.fillStyle = s.skyTransition > 0.5
+      ? 'rgba(0,0,0,0.65)'
+      : 'rgba(255,255,255,0.65)';
     ctx.fillRect(0, 0, W, H);
 
     const cx = W / 2, cy = H / 2;
 
     if (s.phase === 'idle') {
-      // Logo dino silhouette
-      ctx.fillStyle = '#6c63ff';
-      ctx.font = 'bold 28px system-ui, sans-serif';
-      ctx.textAlign = 'center';
-      // ctx.fillText('DINO RUN', cx, cy - 30);
-
-      ctx.fillStyle = 'rgba(108,99,255,0.25)';
-      ctx.beginPath(); ctx.arc(cx, cy - 42, 22, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = 'rgba(255,255,255,0.55)';
-      ctx.font = '22px system-ui';
-      // ctx.fillText('🦕', cx, cy - 32);
-
-      ctx.fillStyle = 'rgba(255,255,255,0.85)';
-      ctx.font = '15px system-ui, sans-serif';
-      ctx.fillText('Press Space or tap to start', cx, cy + 6);
-
-      ctx.fillStyle = 'rgba(255,255,255,0.4)';
-      ctx.font = '12px system-ui, sans-serif';
-      ctx.fillText('Double jump supported  ·  Day/Night cycle  ·  Speed ramps up', cx, cy + 30);
-
-    } else if (s.phase === 'dead') {
-      // Red x icon
-      ctx.fillStyle = '#ef5350';
+      ctx.fillStyle = theme.scoreText;
       ctx.font = 'bold 32px system-ui, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('GAME OVER', cx, cy - 24);
+      ctx.fillText('DINO RUN', cx, cy - 35);
 
-      ctx.fillStyle = 'rgba(255,255,255,0.9)';
-      ctx.font = '500 16px system-ui, sans-serif';
-      ctx.fillText(`Score: ${Math.floor(s.score)}`, cx - 70, cy + 10);
-      ctx.fillText(`Best: ${hiRef.current}`, cx + 70, cy + 10);
+      ctx.fillStyle = theme.accent;
+      ctx.font = '18px system-ui, sans-serif';
+      ctx.fillText('Press Space or Tap to Start', cx, cy + 15);
 
-      // Divider
-      ctx.strokeStyle = 'rgba(255,255,255,0.2)';
-      ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(cx - 50, cy + 14); ctx.lineTo(cx + 50, cy + 14); ctx.stroke();
+      ctx.fillStyle = theme.scoreText;
+      ctx.font = '13px system-ui, sans-serif';
+      ctx.globalAlpha = 0.7;
+      ctx.fillText('Double Jump • Day/Night Mode • Speed Increases', cx, cy + 45);
+      ctx.globalAlpha = 1;
+
+    } else if (s.phase === 'dead') {
+      ctx.fillStyle = '#ef4444';
+      ctx.font = 'bold 36px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('GAME OVER', cx, cy - 28);
+
+      ctx.fillStyle = theme.scoreText;
+      ctx.font = '600 18px system-ui, sans-serif';
+      ctx.fillText(`Score: ${Math.floor(s.score)}`, cx - 80, cy + 12);
+      ctx.fillText(`Best: ${hiRef.current}`, cx + 80, cy + 12);
+
+      ctx.strokeStyle = theme.scoreText;
+      ctx.globalAlpha = 0.3;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(cx - 60, cy + 18); ctx.lineTo(cx + 60, cy + 18); ctx.stroke();
+      ctx.globalAlpha = 1;
 
       if (Math.floor(s.score) === hiRef.current && hiRef.current > 0) {
         ctx.fillStyle = '#fbbf24';
-        ctx.font = '13px system-ui, sans-serif';
-        ctx.fillText('🏅 New High Score!', cx, cy + 32);
+        ctx.font = '14px system-ui, sans-serif';
+        ctx.fillText('⭐ New High Score!', cx, cy + 38);
       }
 
-      // Restart prompt
-      ctx.fillStyle = 'rgba(108,99,255,0.7)';
-      roundRect(ctx, cx - 80, cy + 42, 160, 32, 8);
+      ctx.fillStyle = theme.accent;
+      roundRect(ctx, cx - 90, cy + 50, 180, 36, 8);
       ctx.fill();
-      ctx.fillStyle = '#fff';
-      ctx.font = '500 14px system-ui, sans-serif';
-      ctx.fillText('Space / Tap to Restart', cx, cy + 62);
+      ctx.fillStyle = theme.sky;
+      ctx.font = '600 15px system-ui, sans-serif';
+      ctx.fillText('Space / Tap to Restart', cx, cy + 72);
     }
   }
 
@@ -668,79 +663,48 @@ export function TRexGame() {
     return () => { if (rafRef.current) cancelAnimationFrame(rafRef.current); };
   }, []);
 
-  // ─── Input ─────────────────────────────────────────────────────────────────
+  // ─── Input ────────────────────────────────────────────────────────────────
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.code === 'Space' || e.code === 'ArrowUp') {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.code === 'Space') {
         e.preventDefault();
         startOrJump();
       }
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+
+    const handleTouchStart = () => startOrJump();
+
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('touchstart', handleTouchStart);
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('touchstart', handleTouchStart);
+    };
   }, []);
 
-  // ─── Render ────────────────────────────────────────────────────────────────
-  const speedPercent = Math.min(100, ((uiSpeed - BASE_SPEED) / 6) * 100);
-
   return (
-    <div className="flex flex-col items-center gap-0 select-none font-sans">
-      {/* HUD Bar */}
-      <div className="w-full max-w-[800px] flex items-center justify-between px-4 py-2.5 bg-gray-950/90 border border-gray-800 rounded-t-xl backdrop-blur">
-        <div className="flex items-center gap-3">
-          <span className="text-[10px] uppercase tracking-widest text-gray-500 font-semibold">Score</span>
-          <span className="text-white font-mono text-lg font-bold tabular-nums">
-            {String(uiScore).padStart(6, '0')}
-          </span>
-        </div>
-
-        {/* Speed bar */}
-        <div className="flex items-center gap-2">
-          <span className="text-[10px] uppercase tracking-widest text-gray-500 font-semibold">Speed</span>
-          <div className="w-28 h-1.5 bg-gray-800 rounded-full overflow-hidden">
-            <div
-              className="h-full rounded-full transition-all duration-300"
-              style={{
-                width: `${speedPercent}%`,
-                background: speedPercent > 70 ? '#ef4444' : speedPercent > 40 ? '#f59e0b' : '#6c63ff',
-              }}
-            />
-          </div>
-          <span className="text-gray-400 font-mono text-xs tabular-nums">{uiSpeed.toFixed(1)}×</span>
-        </div>
-
-        <div className="flex items-center gap-3">
-          <span className="text-[10px] uppercase tracking-widest text-gray-500 font-semibold">Best</span>
-          <span className="text-amber-400 font-mono text-lg font-bold tabular-nums">
-            {String(uiHi).padStart(6, '0')}
-          </span>
-        </div>
-      </div>
-
-      {/* Canvas */}
+    <div className="flex flex-col items-center justify-center gap-4">
       <canvas
         ref={canvasRef}
         width={W}
         height={H}
-        onClick={startOrJump}
-        className="w-full max-w-[800px] cursor-pointer block border-x border-gray-800"
-        style={{ touchAction: 'none', imageRendering: 'pixelated' }}
-        onTouchStart={(e) => { e.preventDefault(); startOrJump(); }}
+        className="border-2 border-neutral-300 dark:border-neutral-700 rounded-lg shadow-lg"
+        style={{ cursor: 'pointer' }}
       />
-
-      {/* Footer bar */}
-      <div className="w-full max-w-[800px] flex items-center justify-between px-4 py-2 bg-gray-950/90 border border-gray-800 rounded-b-xl">
-        <div className="flex items-center gap-4">
-          <kbd className="text-[11px] bg-gray-800 text-gray-300 px-2 py-0.5 rounded font-mono border border-gray-700">Space</kbd>
-          <span className="text-gray-500 text-xs">or tap canvas to jump</span>
+      <div className="flex items-center gap-8 text-neutral-700 dark:text-neutral-300">
+        <div>
+          <p className="text-sm font-medium text-neutral-500 dark:text-neutral-400">Score</p>
+          <p className="text-2xl font-bold">{uiScore}</p>
         </div>
-        <div className="flex items-center gap-1.5">
-          <div className={`w-2 h-2 rounded-full ${uiPhase === 'running' ? 'bg-green-400 animate-pulse' : uiPhase === 'dead' ? 'bg-red-400' : 'bg-gray-600'}`} />
-          <span className="text-[11px] text-gray-500 uppercase tracking-wider font-semibold">
-            {uiPhase === 'running' ? 'Running' : uiPhase === 'dead' ? 'Dead' : 'Idle'}
-          </span>
+        <div>
+          <p className="text-sm font-medium text-neutral-500 dark:text-neutral-400">Best</p>
+          <p className="text-2xl font-bold">{uiHi}</p>
         </div>
-        <span className="text-gray-600 text-xs hidden sm:block">🌙 Night mode at 300pts</span>
+        <div>
+          <p className="text-sm font-medium text-neutral-500 dark:text-neutral-400">Speed</p>
+          <p className="text-2xl font-bold">{uiSpeed}x</p>
+        </div>
       </div>
     </div>
   );

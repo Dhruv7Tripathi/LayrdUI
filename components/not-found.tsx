@@ -295,7 +295,7 @@
 // }
 'use client';
 
-import Link from 'next/link';
+// import Link from 'next/link';
 import { TRexGame } from '@/components/layout/t-rex';
 import Navbar from '@/components/layout/navbar';
 import { Footer } from '@/components/layout/footer';
@@ -333,9 +333,9 @@ export default function NotFound() {
           </div> */}
 
             {/* Game Canvas */}
-            <div className="flex justify-center">
+            {/* <div className="flex justify-center">
               <TRexGame />
-            </div>
+            </div> */}
           </div>
 
           {/* Actions */}
